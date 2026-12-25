@@ -1,0 +1,3632 @@
+Source,Temperature_C,Humidity_pct,Ammonia_ppm,THI,Label
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Kaggle_Egg_Production,30.5,48.5,15.9,27.93,Heat Stress
+Kaggle_Egg_Production,30.5,52.9,16.4,28.15,Heat Stress
+Kaggle_Egg_Production,32.0,50.8,13.1,29.32,Heat Stress
+Kaggle_Egg_Production,31.0,47.1,14.2,28.28,Heat Stress
+Kaggle_Egg_Production,29.5,50.5,15.7,27.18,Heat Stress
+Kaggle_Egg_Production,28.5,52.3,13.6,26.42,Normal
+Kaggle_Egg_Production,30.5,51.6,14.7,28.08,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,14.4,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,52.3,17.6,27.1,Heat Stress
+Kaggle_Egg_Production,29.3,52.5,15.0,27.11,Heat Stress
+Kaggle_Egg_Production,29.3,49.7,15.0,26.98,Normal
+Kaggle_Egg_Production,29.2,51.4,15.9,26.97,Normal
+Kaggle_Egg_Production,29.2,54.3,15.7,27.1,Heat Stress
+Kaggle_Egg_Production,29.2,53.5,14.6,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,51.7,16.0,26.98,Normal
+Kaggle_Egg_Production,29.2,50.6,17.9,26.93,Normal
+Kaggle_Egg_Production,29.2,50.7,14.0,26.94,Normal
+Kaggle_Egg_Production,29.1,53.1,13.8,26.96,Normal
+Kaggle_Egg_Production,29.1,54.1,14.3,27.01,Heat Stress
+Kaggle_Egg_Production,29.1,51.9,15.4,26.91,Normal
+Kaggle_Egg_Production,29.1,51.1,15.8,26.87,Normal
+Kaggle_Egg_Production,29.1,50.0,17.1,26.82,Normal
+Kaggle_Egg_Production,29.1,48.8,16.3,26.77,Normal
+Kaggle_Egg_Production,29.1,50.4,14.6,26.84,Normal
+Kaggle_Egg_Production,29.0,50.5,13.7,26.76,Normal
+Kaggle_Egg_Production,29.0,50.9,14.9,26.78,Normal
+Kaggle_Egg_Production,29.0,50.5,15.5,26.76,Normal
+Kaggle_Egg_Production,29.0,49.7,15.0,26.72,Normal
+Kaggle_Egg_Production,29.0,51.0,15.0,26.78,Normal
+Kaggle_Egg_Production,29.0,48.6,16.6,26.67,Normal
+Kaggle_Egg_Production,29.0,50.0,16.4,26.74,Normal
+Kaggle_Egg_Production,29.0,51.5,14.2,26.8,Normal
+Kaggle_Egg_Production,29.2,53.5,15.3,27.07,Heat Stress
+Kaggle_Egg_Production,29.3,51.7,15.0,27.07,Heat Stress
+Kaggle_Egg_Production,29.2,53.1,14.8,27.05,Heat Stress
+Kaggle_Egg_Production,29.2,50.6,13.7,26.93,Normal
+Kaggle_Egg_Production,29.0,50.5,14.2,26.76,Normal
+Kaggle_Egg_Production,29.3,50.7,15.9,27.02,Heat Stress
+Kaggle_Egg_Production,29.5,48.2,15.6,27.08,Heat Stress
+Kaggle_Egg_Production,31.0,51.0,13.8,28.48,Heat Stress
+Kaggle_Egg_Production,31.0,52.4,14.1,28.55,Heat Stress
+Kaggle_Egg_Production,30.0,48.8,16.2,27.52,Heat Stress
+Kaggle_Egg_Production,31.0,49.1,13.9,28.38,Heat Stress
+Kaggle_Egg_Production,31.0,50.9,14.6,28.47,Heat Stress
+Kaggle_Egg_Production,30.0,47.5,16.3,27.46,Heat Stress
+Kaggle_Egg_Production,30.0,51.2,13.6,27.64,Heat Stress
+Kaggle_Egg_Production,30.5,46.1,14.7,27.81,Heat Stress
+Kaggle_Egg_Production,31.0,48.3,15.2,28.34,Heat Stress
+Kaggle_Egg_Production,31.5,52.1,16.1,28.96,Heat Stress
+Kaggle_Egg_Production,32.0,49.9,13.7,29.27,Heat Stress
+Kaggle_Egg_Production,30.0,50.6,14.0,27.61,Heat Stress
+Kaggle_Egg_Production,29.0,49.8,15.4,26.73,Normal
+Kaggle_Egg_Production,30.0,50.2,13.5,27.59,Heat Stress
+Kaggle_Egg_Production,30.5,48.7,14.8,27.94,Heat Stress
+Kaggle_Egg_Production,29.5,52.7,15.7,27.29,Heat Stress
+Kaggle_Egg_Production,30.5,51.4,13.1,28.07,Heat Stress
+Kaggle_Egg_Production,29.0,49.5,14.4,26.71,Normal
+Kaggle_Egg_Production,29.5,50.7,14.9,27.19,Heat Stress
+Kaggle_Egg_Production,29.5,49.3,16.0,27.13,Heat Stress
+Kaggle_Egg_Production,30.0,51.7,13.4,27.66,Heat Stress
+Kaggle_Egg_Production,30.0,49.6,14.2,27.56,Heat Stress
+Mendeley_Broiler_Summer,32.5,68.2,0.3,30.72,Heat Stress
+Mendeley_Broiler_Summer,33.0,64.9,0.2,30.98,Heat Stress
+Mendeley_Broiler_Summer,34.0,61.0,0.0,31.63,Heat Stress
+Mendeley_Broiler_Summer,33.6,61.2,0.8,31.29,Heat Stress
+Mendeley_Broiler_Summer,33.4,60.0,0.9,31.04,Heat Stress
+Mendeley_Broiler_Summer,33.3,57.8,2.1,30.83,Heat Stress
+Mendeley_Broiler_Summer,33.8,56.9,1.6,31.21,Heat Stress
+Mendeley_Broiler_Summer,33.8,58.3,2.2,31.29,Heat Stress
+Mendeley_Broiler_Summer,33.8,56.4,2.5,31.18,Heat Stress
+Mendeley_Broiler_Summer,33.7,58.1,2.5,31.19,Heat Stress
+Mendeley_Broiler_Summer,33.8,58.5,2.8,31.3,Heat Stress
+Mendeley_Broiler_Summer,33.9,61.1,2.8,31.55,Heat Stress
+Mendeley_Broiler_Summer,34.9,57.7,2.7,32.21,Heat Stress
+Mendeley_Broiler_Summer,34.3,60.2,2.8,31.84,Heat Stress
+Mendeley_Broiler_Summer,33.8,61.0,2.6,31.45,Heat Stress
+Mendeley_Broiler_Summer,35.8,60.2,3.2,33.16,Heat Stress
+Mendeley_Broiler_Summer,33.3,56.3,3.7,30.74,Heat Stress
+Mendeley_Broiler_Summer,33.5,59.6,3.0,31.11,Heat Stress
+Mendeley_Broiler_Summer,32.8,64.1,1.8,30.75,Heat Stress
+Mendeley_Broiler_Summer,32.4,60.1,2.0,30.17,Heat Stress
+Mendeley_Broiler_Summer,32.6,62.1,2.6,30.46,Heat Stress
+Mendeley_Broiler_Summer,32.7,60.5,1.4,30.46,Heat Stress
+Mendeley_Broiler_Summer,32.2,58.8,0.8,29.93,Heat Stress
+Mendeley_Broiler_Summer,32.3,63.6,0.7,30.28,Heat Stress
+Mendeley_Broiler_Summer,32.8,66.0,1.0,30.86,Heat Stress
+Mendeley_Broiler_Summer,31.6,64.7,0.0,29.72,Heat Stress
+Mendeley_Broiler_Summer,32.0,66.2,0.5,30.16,Heat Stress
+Mendeley_Broiler_Summer,32.9,64.2,0.6,30.85,Heat Stress
+Mendeley_Broiler_Summer,33.6,65.9,0.4,31.57,Heat Stress
+Mendeley_Broiler_Summer,32.6,62.9,1.0,30.51,Heat Stress
+Mendeley_Broiler_Summer,33.5,63.6,0.0,31.34,Heat Stress
+Mendeley_Broiler_Summer,33.5,64.0,0.7,31.37,Heat Stress
+Mendeley_Broiler_Summer,33.3,63.5,1.2,31.16,Heat Stress
+Mendeley_Broiler_Summer,33.0,62.7,1.8,30.85,Heat Stress
+Mendeley_Broiler_Summer,33.9,60.8,2.2,31.53,Heat Stress
+Mendeley_Broiler_Summer,34.2,56.6,2.6,31.54,Heat Stress
+Mendeley_Broiler_Summer,34.2,60.0,2.8,31.74,Heat Stress
+Mendeley_Broiler_Summer,33.5,58.3,2.6,31.03,Heat Stress
+Mendeley_Broiler_Summer,34.0,57.2,2.6,31.4,Heat Stress
+Mendeley_Broiler_Summer,34.3,57.1,2.7,31.65,Heat Stress
+Mendeley_Broiler_Summer,34.4,56.0,3.3,31.67,Heat Stress
+Mendeley_Broiler_Summer,34.0,58.2,2.4,31.46,Heat Stress
+Mendeley_Broiler_Summer,33.9,61.1,3.6,31.55,Heat Stress
+Mendeley_Broiler_Summer,33.5,58.1,2.7,31.02,Heat Stress
+Mendeley_Broiler_Summer,33.6,62.0,2.9,31.34,Heat Stress
+Mendeley_Broiler_Summer,32.5,62.1,3.1,30.37,Heat Stress
+Mendeley_Broiler_Summer,33.0,61.7,2.1,30.79,Heat Stress
+Mendeley_Broiler_Summer,33.2,59.0,2.6,30.81,Heat Stress
+Mendeley_Broiler_Summer,33.0,66.6,1.7,31.07,Heat Stress
+Mendeley_Broiler_Summer,34.9,66.6,1.6,32.78,Heat Stress
+Mendeley_Broiler_Summer,32.9,63.3,0.9,30.8,Heat Stress
+Mendeley_Broiler_Summer,32.1,67.3,1.1,30.31,Heat Stress
+Mendeley_Broiler_Summer,32.5,65.3,0.2,30.55,Heat Stress
+Mendeley_Broiler_Summer,31.7,66.0,0.6,29.88,Heat Stress
+Mendeley_Broiler_Summer,32.8,66.0,0.0,30.86,Heat Stress
+Mendeley_Broiler_Summer,32.7,70.8,0.0,31.04,Heat Stress
+Mendeley_Broiler_Summer,32.3,71.4,0.5,30.71,Heat Stress
+Mendeley_Broiler_Summer,32.3,67.6,0.8,30.5,Heat Stress
+Mendeley_Broiler_Summer,33.2,65.9,0.7,31.21,Heat Stress
+Mendeley_Broiler_Summer,32.9,60.5,0.6,30.63,Heat Stress
+Mendeley_Broiler_Summer,33.4,62.5,1.5,31.19,Heat Stress
+Mendeley_Broiler_Summer,33.9,65.0,0.6,31.78,Heat Stress
+Mendeley_Broiler_Summer,34.0,58.8,2.0,31.5,Heat Stress
+Mendeley_Broiler_Summer,33.8,57.9,1.5,31.27,Heat Stress
+Mendeley_Broiler_Summer,33.5,56.3,2.9,30.91,Heat Stress
+Mendeley_Broiler_Summer,34.1,54.9,2.7,31.35,Heat Stress
+Mendeley_Broiler_Summer,33.8,54.8,2.5,31.08,Heat Stress
+Mendeley_Broiler_Summer,33.9,55.8,2.8,31.23,Heat Stress
+Mendeley_Broiler_Summer,34.2,53.9,3.6,31.37,Heat Stress
+Mendeley_Broiler_Summer,33.7,55.5,2.8,31.04,Heat Stress
+Mendeley_Broiler_Summer,32.8,55.3,2.9,30.25,Heat Stress
+Mendeley_Broiler_Summer,33.2,59.5,3.7,30.84,Heat Stress
+Mendeley_Broiler_Summer,32.8,59.7,2.4,30.5,Heat Stress
+Mendeley_Broiler_Summer,33.1,50.0,2.5,30.2,Heat Stress
+Mendeley_Broiler_Summer,32.7,51.8,1.9,29.97,Heat Stress
+Mendeley_Broiler_Summer,33.1,61.0,1.7,30.84,Heat Stress
+Mendeley_Broiler_Summer,32.5,67.8,1.6,30.69,Heat Stress
+Mendeley_Broiler_Summer,32.4,65.2,1.0,30.46,Heat Stress
+Mendeley_Broiler_Summer,32.4,65.8,0.8,30.49,Heat Stress
+Mendeley_Broiler_Summer,32.3,64.4,1.1,30.32,Heat Stress
+Mendeley_Broiler_Summer,32.3,63.6,0.9,30.28,Heat Stress
+Mendeley_Broiler_Summer,32.2,66.4,0.3,30.35,Heat Stress
+Mendeley_Broiler_Summer,32.7,64.3,0.6,30.67,Heat Stress
+Mendeley_Broiler_Summer,32.3,65.7,0.8,30.4,Heat Stress
+Mendeley_Broiler_Summer,32.3,67.0,0.2,30.47,Heat Stress
+Mendeley_Broiler_Summer,32.0,64.0,0.5,30.04,Heat Stress
+Mendeley_Broiler_Summer,32.8,62.1,0.8,30.64,Heat Stress
+Mendeley_Broiler_Summer,32.8,65.6,1.1,30.84,Heat Stress
+Mendeley_Broiler_Summer,33.4,65.3,1.3,31.36,Heat Stress
+Mendeley_Broiler_Summer,32.9,61.5,2.1,30.69,Heat Stress
+Mendeley_Broiler_Summer,34.0,60.2,1.8,31.58,Heat Stress
+Mendeley_Broiler_Summer,33.8,57.3,2.1,31.23,Heat Stress
+Mendeley_Broiler_Summer,33.7,54.8,2.7,31.0,Heat Stress
+Mendeley_Broiler_Summer,33.2,55.7,2.4,30.62,Heat Stress
+Mendeley_Broiler_Summer,33.1,54.0,2.1,30.43,Heat Stress
+Mendeley_Broiler_Summer,33.6,56.7,3.4,31.02,Heat Stress
+Mendeley_Broiler_Summer,33.5,55.5,2.9,30.87,Heat Stress
+Mendeley_Broiler_Summer,33.1,59.3,3.1,30.74,Heat Stress
+Mendeley_Broiler_Summer,33.4,58.3,3.7,30.94,Heat Stress
+Mendeley_Broiler_Summer,35.7,59.3,3.6,33.01,Heat Stress
+Mendeley_Broiler_Summer,32.3,59.0,3.4,30.02,Heat Stress
+Mendeley_Broiler_Summer,32.5,59.8,3.0,30.24,Heat Stress
+Mendeley_Broiler_Summer,32.1,65.0,1.8,30.18,Heat Stress
+Mendeley_Broiler_Summer,31.7,66.7,1.9,29.91,Heat Stress
+Mendeley_Broiler_Summer,31.5,63.4,1.2,29.56,Heat Stress
+Mendeley_Broiler_Summer,31.5,66.4,1.9,29.72,Heat Stress
+Mendeley_Broiler_Summer,31.8,64.8,1.7,29.9,Heat Stress
+Mendeley_Broiler_Summer,32.0,64.8,1.0,30.08,Heat Stress
+Mendeley_Broiler_Summer,31.6,64.6,0.1,29.71,Heat Stress
+Mendeley_Broiler_Summer,31.8,63.9,0.4,29.85,Heat Stress
+Mendeley_Broiler_Summer,32.5,65.9,0.3,30.59,Heat Stress
+Mendeley_Broiler_Summer,31.2,66.1,0.3,29.43,Heat Stress
+Mendeley_Broiler_Summer,32.0,65.7,0.4,30.13,Heat Stress
+Mendeley_Broiler_Summer,32.5,62.8,0.5,30.41,Heat Stress
+Mendeley_Broiler_Summer,32.7,51.4,0.7,29.94,Heat Stress
+Mendeley_Broiler_Summer,31.4,53.1,0.7,28.93,Heat Stress
+Mendeley_Broiler_Summer,32.3,55.8,0.9,29.85,Heat Stress
+Mendeley_Broiler_Summer,32.2,50.4,1.5,29.46,Heat Stress
+Mendeley_Broiler_Summer,32.7,53.4,1.7,30.06,Heat Stress
+Mendeley_Broiler_Summer,33.1,49.8,2.4,30.19,Heat Stress
+Mendeley_Broiler_Summer,32.9,49.0,2.4,29.98,Heat Stress
+Mendeley_Broiler_Summer,33.4,49.2,2.5,30.41,Heat Stress
+Mendeley_Broiler_Summer,33.3,44.3,2.5,30.04,Heat Stress
+Mendeley_Broiler_Summer,32.8,45.4,2.9,29.69,Heat Stress
+Mendeley_Broiler_Summer,33.0,45.0,2.6,29.83,Heat Stress
+Mendeley_Broiler_Summer,32.6,44.8,3.3,29.49,Heat Stress
+Mendeley_Broiler_Summer,33.1,46.0,3.5,29.97,Heat Stress
+Mendeley_Broiler_Summer,32.8,46.4,3.5,29.74,Heat Stress
+Mendeley_Broiler_Summer,32.7,49.3,3.1,29.82,Heat Stress
+Mendeley_Broiler_Summer,32.4,48.4,2.7,29.52,Heat Stress
+Mendeley_Broiler_Summer,32.2,48.8,3.3,29.37,Heat Stress
+Mendeley_Broiler_Summer,34.0,52.3,3.1,31.1,Heat Stress
+Mendeley_Broiler_Summer,33.3,52.5,2.3,30.52,Heat Stress
+Mendeley_Broiler_Summer,31.6,51.0,1.9,28.99,Heat Stress
+Mendeley_Broiler_Summer,31.7,56.5,1.9,29.37,Heat Stress
+Mendeley_Broiler_Summer,30.8,53.1,1.4,28.42,Heat Stress
+Mendeley_Broiler_Summer,31.7,55.6,0.9,29.32,Heat Stress
+Mendeley_Broiler_Summer,31.4,55.9,0.7,29.08,Heat Stress
+Mendeley_Broiler_Summer,30.4,58.3,0.5,28.33,Heat Stress
+Mendeley_Broiler_Summer,30.7,59.3,0.0,28.64,Heat Stress
+Mendeley_Broiler_Summer,30.8,58.0,0.0,28.66,Heat Stress
+Mendeley_Broiler_Summer,30.9,54.8,0.9,28.59,Heat Stress
+Mendeley_Broiler_Summer,31.6,54.1,0.9,29.15,Heat Stress
+Mendeley_Broiler_Summer,31.4,55.3,0.2,29.04,Heat Stress
+Mendeley_Broiler_Summer,31.5,54.0,0.5,29.06,Heat Stress
+Mendeley_Broiler_Summer,32.1,54.8,0.5,29.62,Heat Stress
+Mendeley_Broiler_Summer,31.6,52.5,1.1,29.07,Heat Stress
+Mendeley_Broiler_Summer,32.5,51.3,1.0,29.77,Heat Stress
+Mendeley_Broiler_Summer,32.2,51.6,1.6,29.53,Heat Stress
+Mendeley_Broiler_Summer,32.4,46.8,2.0,29.43,Heat Stress
+Mendeley_Broiler_Summer,32.9,49.4,2.3,30.0,Heat Stress
+Mendeley_Broiler_Summer,33.4,48.1,2.6,30.34,Heat Stress
+Mendeley_Broiler_Summer,33.0,49.6,2.7,30.09,Heat Stress
+Mendeley_Broiler_Summer,32.7,48.8,3.3,29.8,Heat Stress
+Mendeley_Broiler_Summer,33.1,48.9,4.0,30.14,Heat Stress
+Mendeley_Broiler_Summer,32.7,42.6,3.7,29.44,Heat Stress
+Mendeley_Broiler_Summer,33.1,46.9,3.8,30.02,Heat Stress
+Mendeley_Broiler_Summer,33.0,45.8,3.5,29.87,Heat Stress
+Mendeley_Broiler_Summer,32.8,50.9,3.4,30.0,Heat Stress
+Mendeley_Broiler_Summer,32.8,50.5,3.4,29.98,Heat Stress
+Mendeley_Broiler_Summer,32.9,48.4,4.1,29.94,Heat Stress
+Mendeley_Broiler_Summer,32.9,51.6,2.7,30.12,Heat Stress
+Mendeley_Broiler_Summer,32.1,56.5,3.0,29.71,Heat Stress
+Mendeley_Broiler_Summer,32.0,55.7,2.2,29.58,Heat Stress
+Mendeley_Broiler_Summer,31.9,52.9,2.2,29.34,Heat Stress
+Mendeley_Broiler_Summer,32.1,58.8,2.4,29.84,Heat Stress
+Mendeley_Broiler_Summer,31.5,54.0,2.0,29.06,Heat Stress
+Mendeley_Broiler_Summer,31.7,55.6,1.0,29.32,Heat Stress
+Mendeley_Broiler_Summer,31.3,56.5,1.6,29.02,Heat Stress
+Mendeley_Broiler_Summer,30.9,58.4,1.2,28.77,Heat Stress
+Mendeley_Broiler_Summer,30.4,56.0,0.7,28.22,Heat Stress
+Mendeley_Broiler_Summer,30.7,54.5,0.8,28.4,Heat Stress
+Mendeley_Broiler_Summer,31.0,52.6,0.5,28.56,Heat Stress
+Mendeley_Broiler_Summer,31.3,52.6,7.1,28.82,Heat Stress
+Mendeley_Broiler_Summer,31.9,50.4,2.0,29.21,Heat Stress
+Mendeley_Broiler_Summer,31.3,51.0,2.2,28.73,Heat Stress
+Mendeley_Broiler_Summer,31.4,50.8,2.1,28.81,Heat Stress
+Mendeley_Broiler_Summer,32.4,50.8,1.8,29.65,Heat Stress
+Mendeley_Broiler_Summer,32.9,50.2,2.7,30.04,Heat Stress
+Mendeley_Broiler_Summer,32.7,50.2,2.7,29.87,Heat Stress
+Mendeley_Broiler_Summer,32.8,46.6,3.0,29.75,Heat Stress
+Mendeley_Broiler_Summer,32.6,48.6,2.6,29.7,Heat Stress
+Mendeley_Broiler_Summer,32.4,47.4,3.6,29.46,Heat Stress
+Mendeley_Broiler_Summer,32.1,49.9,3.8,29.35,Heat Stress
+Mendeley_Broiler_Summer,32.5,49.8,2.8,29.68,Heat Stress
+Mendeley_Broiler_Summer,32.9,51.1,3.7,30.1,Heat Stress
+Mendeley_Broiler_Summer,32.1,50.7,4.4,29.39,Heat Stress
+Mendeley_Broiler_Summer,31.8,62.6,3.1,29.78,Heat Stress
+Mendeley_Broiler_Summer,31.5,55.1,3.5,29.12,Heat Stress
+Mendeley_Broiler_Summer,31.5,55.7,3.6,29.15,Heat Stress
+Mendeley_Broiler_Summer,31.4,54.1,2.9,28.98,Heat Stress
+Mendeley_Broiler_Summer,31.6,55.4,2.5,29.22,Heat Stress
+Mendeley_Broiler_Summer,30.7,50.1,1.5,28.18,Heat Stress
+Mendeley_Broiler_Summer,31.1,53.9,1.9,28.71,Heat Stress
+Mendeley_Broiler_Summer,30.5,54.6,1.5,28.23,Heat Stress
+Mendeley_Broiler_Summer,30.7,56.1,1.9,28.48,Heat Stress
+Mendeley_Broiler_Summer,31.0,59.1,1.6,28.9,Heat Stress
+Mendeley_Broiler_Summer,30.5,57.6,1.3,28.38,Heat Stress
+Mendeley_Broiler_Summer,30.6,57.5,0.9,28.47,Heat Stress
+Mendeley_Broiler_Summer,31.0,56.4,0.9,28.76,Heat Stress
+Mendeley_Broiler_Summer,30.5,56.3,0.5,28.32,Heat Stress
+Mendeley_Broiler_Summer,31.0,53.8,0.8,28.62,Heat Stress
+Mendeley_Broiler_Summer,30.8,54.1,1.2,28.47,Heat Stress
+Mendeley_Broiler_Summer,31.5,50.7,1.4,28.89,Heat Stress
+Mendeley_Broiler_Summer,31.3,48.8,1.3,28.62,Heat Stress
+Mendeley_Broiler_Summer,31.9,51.4,2.3,29.26,Heat Stress
+Mendeley_Broiler_Summer,32.4,49.7,2.8,29.59,Heat Stress
+Mendeley_Broiler_Summer,32.2,49.1,2.1,29.39,Heat Stress
+Mendeley_Broiler_Summer,32.1,47.0,2.8,29.19,Heat Stress
+Mendeley_Broiler_Summer,32.2,48.3,4.0,29.35,Heat Stress
+Mendeley_Broiler_Summer,32.0,49.8,2.7,29.26,Heat Stress
+Mendeley_Broiler_Summer,32.0,49.6,3.9,29.25,Heat Stress
+Mendeley_Broiler_Summer,31.6,46.3,3.9,28.74,Heat Stress
+Mendeley_Broiler_Summer,31.4,46.0,4.0,28.55,Heat Stress
+Mendeley_Broiler_Summer,32.2,43.4,4.4,29.08,Heat Stress
+Mendeley_Broiler_Summer,31.6,46.2,3.9,28.73,Heat Stress
+Mendeley_Broiler_Summer,32.8,48.2,3.7,29.85,Heat Stress
+Mendeley_Broiler_Summer,31.7,46.9,3.3,28.85,Heat Stress
+Mendeley_Broiler_Summer,30.7,49.6,2.9,28.15,Heat Stress
+Mendeley_Broiler_Summer,30.9,50.3,2.9,28.36,Heat Stress
+Mendeley_Broiler_Summer,30.9,52.8,2.6,28.49,Heat Stress
+Mendeley_Broiler_Summer,31.2,52.5,2.4,28.73,Heat Stress
+Mendeley_Broiler_Summer,30.5,55.5,2.5,28.28,Heat Stress
+Mendeley_Broiler_Summer,30.6,52.0,1.7,28.19,Heat Stress
+Mendeley_Broiler_Summer,33.1,55.0,1.8,30.49,Heat Stress
+Mendeley_Broiler_Summer,30.1,53.9,1.3,27.86,Heat Stress
+Mendeley_Broiler_Summer,30.7,55.9,0.7,28.47,Heat Stress
+Mendeley_Broiler_Summer,30.5,54.2,0.0,28.21,Heat Stress
+Mendeley_Broiler_Summer,31.0,54.7,0.4,28.67,Heat Stress
+Mendeley_Broiler_Summer,31.3,51.7,2.4,28.77,Heat Stress
+Mendeley_Broiler_Summer,31.4,45.5,3.0,28.53,Heat Stress
+Mendeley_Broiler_Summer,32.0,50.4,3.8,29.29,Heat Stress
+Mendeley_Broiler_Summer,31.6,45.3,3.0,28.68,Heat Stress
+Mendeley_Broiler_Summer,31.4,44.2,3.8,28.46,Heat Stress
+Mendeley_Broiler_Summer,31.0,45.4,4.0,28.19,Heat Stress
+Mendeley_Broiler_Summer,33.8,45.5,5.9,30.52,Heat Stress
+Mendeley_Broiler_Summer,33.7,48.3,5.9,30.61,Heat Stress
+Mendeley_Broiler_Summer,33.3,47.6,11.8,30.23,Heat Stress
+Mendeley_Broiler_Summer,33.5,50.6,16.9,30.58,Heat Stress
+Mendeley_Broiler_Summer,29.2,56.9,1.4,27.22,Heat Stress
+Mendeley_Broiler_Summer,29.8,56.4,2.4,27.72,Heat Stress
+Mendeley_Broiler_Summer,31.0,57.0,1.7,28.79,Heat Stress
+Mendeley_Broiler_Summer,31.1,57.2,1.8,28.88,Heat Stress
+Mendeley_Broiler_Summer,29.9,55.9,1.9,27.78,Heat Stress
+Mendeley_Broiler_Summer,29.6,55.4,2.1,27.5,Heat Stress
+Mendeley_Broiler_Summer,29.2,62.0,1.0,27.46,Heat Stress
+Mendeley_Broiler_Summer,29.1,57.3,1.2,27.15,Heat Stress
+Mendeley_Broiler_Summer,29.5,55.6,1.0,27.42,Heat Stress
+Mendeley_Broiler_Summer,29.8,57.4,0.8,27.77,Heat Stress
+Mendeley_Broiler_Summer,30.1,56.5,1.4,27.98,Heat Stress
+Mendeley_Broiler_Summer,30.0,58.9,0.8,28.01,Heat Stress
+Mendeley_Broiler_Summer,30.0,51.4,2.3,27.65,Heat Stress
+Mendeley_Broiler_Summer,30.8,51.1,2.7,28.31,Heat Stress
+Mendeley_Broiler_Summer,31.4,50.5,2.3,28.79,Heat Stress
+Mendeley_Broiler_Summer,31.1,51.7,2.9,28.6,Heat Stress
+Mendeley_Broiler_Summer,31.0,50.6,2.6,28.46,Heat Stress
+Mendeley_Broiler_Summer,31.0,52.1,3.4,28.54,Heat Stress
+Mendeley_Broiler_Summer,30.9,49.2,3.9,28.3,Heat Stress
+Mendeley_Broiler_Summer,31.4,54.1,3.6,28.98,Heat Stress
+Mendeley_Broiler_Summer,31.2,49.5,3.6,28.57,Heat Stress
+Mendeley_Broiler_Summer,31.4,49.2,4.4,28.72,Heat Stress
+Mendeley_Broiler_Summer,31.6,46.4,4.4,28.74,Heat Stress
+Mendeley_Broiler_Summer,31.4,47.0,3.8,28.61,Heat Stress
+Mendeley_Broiler_Summer,31.1,48.0,3.5,28.41,Heat Stress
+Mendeley_Broiler_Summer,30.6,49.2,4.1,28.05,Heat Stress
+Mendeley_Broiler_Summer,31.2,51.7,4.7,28.68,Heat Stress
+Mendeley_Broiler_Summer,30.6,54.3,3.3,28.3,Heat Stress
+Mendeley_Broiler_Summer,30.5,53.3,3.4,28.17,Heat Stress
+Mendeley_Broiler_Summer,30.3,54.5,3.1,28.06,Heat Stress
+Mendeley_Broiler_Summer,30.2,55.5,3.1,28.02,Heat Stress
+Mendeley_Broiler_Summer,30.3,57.1,2.4,28.19,Heat Stress
+Mendeley_Broiler_Summer,28.9,58.7,2.4,27.04,Heat Stress
+Mendeley_Broiler_Summer,29.5,57.2,1.2,27.5,Heat Stress
+Mendeley_Broiler_Summer,30.0,55.8,0.9,27.86,Heat Stress
+Mendeley_Broiler_Summer,29.5,55.1,1.9,27.4,Heat Stress
+Mendeley_Broiler_Summer,29.7,58.7,2.0,27.74,Heat Stress
+Mendeley_Broiler_Summer,29.8,55.4,1.9,27.67,Heat Stress
+Mendeley_Broiler_Summer,28.9,56.8,1.5,26.96,Normal
+Mendeley_Broiler_Summer,30.1,55.8,1.6,27.95,Heat Stress
+Mendeley_Broiler_Summer,29.3,58.2,1.2,27.37,Heat Stress
+Mendeley_Broiler_Summer,30.1,51.9,1.9,27.76,Heat Stress
+Mendeley_Broiler_Summer,29.8,52.7,2.2,27.54,Heat Stress
+Mendeley_Broiler_Summer,30.4,54.5,2.7,28.14,Heat Stress
+Mendeley_Broiler_Summer,30.2,50.7,3.0,27.79,Heat Stress
+Mendeley_Broiler_Summer,30.7,50.6,3.8,28.2,Heat Stress
+Mendeley_Broiler_Summer,30.7,49.4,3.3,28.14,Heat Stress
+Mendeley_Broiler_Summer,32.8,48.4,3.1,29.86,Heat Stress
+Mendeley_Broiler_Summer,30.3,49.3,3.5,27.8,Heat Stress
+Mendeley_Broiler_Summer,30.9,48.7,3.6,28.28,Heat Stress
+Mendeley_Broiler_Summer,31.1,48.6,3.5,28.44,Heat Stress
+Mendeley_Broiler_Summer,30.6,47.2,4.6,27.95,Heat Stress
+Mendeley_Broiler_Summer,31.3,49.8,4.0,28.67,Heat Stress
+Mendeley_Broiler_Summer,31.3,47.1,4.0,28.53,Heat Stress
+Mendeley_Broiler_Summer,30.4,51.9,3.5,28.01,Heat Stress
+Mendeley_Broiler_Summer,30.8,54.7,3.3,28.5,Heat Stress
+Mendeley_Broiler_Summer,30.4,54.6,3.8,28.15,Heat Stress
+Mendeley_Broiler_Summer,32.2,53.5,5.3,29.63,Heat Stress
+Mendeley_Broiler_Summer,31.6,57.7,5.0,29.34,Heat Stress
+Mendeley_Broiler_Summer,29.9,53.6,3.2,27.67,Heat Stress
+Mendeley_Broiler_Summer,29.6,60.2,3.0,27.72,Heat Stress
+Mendeley_Broiler_Summer,28.8,55.5,2.6,26.81,Normal
+Mendeley_Broiler_Summer,29.0,57.6,1.4,27.08,Heat Stress
+Mendeley_Broiler_Summer,29.6,55.6,2.1,27.51,Heat Stress
+Mendeley_Broiler_Summer,29.6,56.7,1.8,27.56,Heat Stress
+Mendeley_Broiler_Summer,29.5,58.1,2.1,27.54,Heat Stress
+Mendeley_Broiler_Summer,29.3,58.5,1.7,27.38,Heat Stress
+Mendeley_Broiler_Summer,29.1,56.1,1.9,27.1,Heat Stress
+Mendeley_Broiler_Summer,28.9,54.0,1.2,26.83,Normal
+Mendeley_Broiler_Summer,29.4,53.7,2.6,27.25,Heat Stress
+Mendeley_Broiler_Summer,29.7,53.0,1.6,27.47,Heat Stress
+Mendeley_Broiler_Summer,29.9,49.9,2.5,27.49,Heat Stress
+Mendeley_Broiler_Summer,30.4,52.3,2.3,28.03,Heat Stress
+Mendeley_Broiler_Summer,30.7,49.7,3.0,28.16,Heat Stress
+Mendeley_Broiler_Summer,31.0,49.0,3.6,28.38,Heat Stress
+Mendeley_Broiler_Summer,32.5,49.2,4.5,29.65,Heat Stress
+Mendeley_Broiler_Summer,30.6,46.3,4.1,27.9,Heat Stress
+Mendeley_Broiler_Summer,30.2,47.1,3.7,27.61,Heat Stress
+Mendeley_Broiler_Summer,30.6,48.3,4.3,28.0,Heat Stress
+Mendeley_Broiler_Summer,31.0,45.9,4.1,28.22,Heat Stress
+Mendeley_Broiler_Summer,30.4,45.6,4.3,27.7,Heat Stress
+Mendeley_Broiler_Summer,30.1,51.0,3.9,27.72,Heat Stress
+Mendeley_Broiler_Summer,30.4,48.4,4.6,27.84,Heat Stress
+Mendeley_Broiler_Summer,30.2,50.8,3.6,27.79,Heat Stress
+Mendeley_Broiler_Summer,29.6,53.2,3.7,27.39,Heat Stress
+Mendeley_Broiler_Summer,29.0,53.8,2.8,26.91,Normal
+Mendeley_Broiler_Summer,29.8,54.9,3.1,27.65,Heat Stress
+Mendeley_Broiler_Summer,29.0,55.1,3.6,26.97,Normal
+Mendeley_Broiler_Summer,29.2,51.3,2.8,26.97,Normal
+Mendeley_Broiler_Summer,29.0,54.9,2.7,26.96,Normal
+Mendeley_Broiler_Summer,29.0,61.0,2.7,27.23,Heat Stress
+Mendeley_Broiler_Summer,28.4,61.6,1.9,26.73,Normal
+Mendeley_Broiler_Summer,28.1,54.4,1.7,26.16,Normal
+Mendeley_Broiler_Summer,27.7,57.2,2.0,25.94,Normal
+Mendeley_Broiler_Summer,29.1,57.1,1.5,27.15,Heat Stress
+Mendeley_Broiler_Summer,28.2,56.6,1.4,26.34,Normal
+Mendeley_Broiler_Summer,29.1,54.2,2.0,27.01,Heat Stress
+Mendeley_Broiler_Summer,29.0,53.7,1.5,26.9,Normal
+Mendeley_Broiler_Summer,28.9,51.5,2.0,26.72,Normal
+Mendeley_Broiler_Summer,29.9,49.2,2.4,27.46,Heat Stress
+Mendeley_Broiler_Summer,29.9,48.4,2.6,27.42,Heat Stress
+Mendeley_Broiler_Summer,29.2,44.8,2.5,26.67,Normal
+Mendeley_Broiler_Summer,29.7,44.8,3.9,27.08,Heat Stress
+Mendeley_Broiler_Summer,30.3,45.0,3.2,27.59,Heat Stress
+Mendeley_Broiler_Summer,30.2,44.8,4.7,27.5,Heat Stress
+Mendeley_Broiler_Summer,29.5,43.1,3.9,26.84,Normal
+Mendeley_Broiler_Summer,29.6,46.2,4.8,27.06,Heat Stress
+Mendeley_Broiler_Summer,30.3,45.8,4.3,27.63,Heat Stress
+Mendeley_Broiler_Summer,30.4,47.7,4.4,27.81,Heat Stress
+Mendeley_Broiler_Summer,30.6,49.3,4.5,28.05,Heat Stress
+Mendeley_Broiler_Summer,30.1,47.8,4.2,27.56,Heat Stress
+Mendeley_Broiler_Summer,29.8,45.7,4.3,27.21,Heat Stress
+Mendeley_Broiler_Summer,29.2,51.4,4.4,26.97,Normal
+Mendeley_Broiler_Summer,29.2,53.7,3.8,27.08,Heat Stress
+Mendeley_Broiler_Summer,29.9,50.6,3.6,27.53,Heat Stress
+Mendeley_Broiler_Summer,28.8,53.8,2.4,26.74,Normal
+Mendeley_Broiler_Summer,28.8,54.5,2.8,26.77,Normal
+Mendeley_Broiler_Summer,29.5,58.2,2.5,27.54,Heat Stress
+Mendeley_Broiler_Summer,28.9,54.9,2.1,26.87,Normal
+Mendeley_Broiler_Summer,28.0,57.8,1.4,26.22,Normal
+Mendeley_Broiler_Summer,27.6,60.4,1.2,25.98,Normal
+Mendeley_Broiler_Summer,28.4,58.3,1.9,26.59,Normal
+Mendeley_Broiler_Summer,28.1,60.0,1.6,26.4,Normal
+Mendeley_Broiler_Summer,27.1,60.0,2.4,25.53,Normal
+Mendeley_Broiler_Summer,28.0,58.8,1.7,26.26,Normal
+Mendeley_Broiler_Summer,28.3,58.4,1.1,26.51,Normal
+Mendeley_Broiler_Summer,28.2,58.0,1.6,26.4,Normal
+Mendeley_Broiler_Summer,28.5,52.0,3.0,26.4,Normal
+Mendeley_Broiler_Summer,28.9,47.4,2.5,26.54,Normal
+Mendeley_Broiler_Summer,29.4,50.6,2.8,27.1,Heat Stress
+Mendeley_Broiler_Summer,29.6,47.9,4.0,27.15,Heat Stress
+Mendeley_Broiler_Summer,29.6,45.2,3.4,27.02,Heat Stress
+Mendeley_Broiler_Summer,30.2,44.7,4.2,27.49,Heat Stress
+Mendeley_Broiler_Summer,29.9,46.3,3.5,27.32,Heat Stress
+Mendeley_Broiler_Summer,30.2,48.4,4.6,27.67,Heat Stress
+Mendeley_Broiler_Summer,30.8,48.2,4.2,28.17,Heat Stress
+Mendeley_Broiler_Summer,31.7,47.3,4.7,28.87,Heat Stress
+Mendeley_Broiler_Summer,32.1,47.1,4.1,29.2,Heat Stress
+Mendeley_Broiler_Summer,28.3,46.7,4.0,26.0,Normal
+Mendeley_Broiler_Summer,29.0,51.6,3.9,26.81,Normal
+Mendeley_Broiler_Summer,28.1,54.0,3.4,26.15,Normal
+Mendeley_Broiler_Summer,28.7,55.8,2.7,26.74,Normal
+Mendeley_Broiler_Summer,28.0,53.4,3.2,26.04,Normal
+Mendeley_Broiler_Summer,28.3,57.2,2.4,26.46,Normal
+Mendeley_Broiler_Summer,27.8,57.0,2.4,26.01,Normal
+Mendeley_Broiler_Summer,27.8,56.8,2.7,26.01,Normal
+Mendeley_Broiler_Summer,27.2,56.5,1.8,25.47,Normal
+Mendeley_Broiler_Summer,27.4,55.4,2.0,25.6,Normal
+Mendeley_Broiler_Summer,28.0,56.4,2.2,26.16,Normal
+Mendeley_Broiler_Summer,27.7,55.3,1.4,25.86,Normal
+Mendeley_Broiler_Summer,27.8,55.3,1.6,25.94,Normal
+Mendeley_Broiler_Summer,27.3,55.5,1.9,25.52,Normal
+Mendeley_Broiler_Summer,27.9,55.2,1.7,26.03,Normal
+Mendeley_Broiler_Summer,28.4,56.8,2.0,26.53,Normal
+Mendeley_Broiler_Summer,28.6,54.4,2.4,26.59,Normal
+Mendeley_Broiler_Summer,28.5,53.0,2.6,26.45,Normal
+Mendeley_Broiler_Summer,28.2,48.7,3.3,26.01,Normal
+Mendeley_Broiler_Summer,29.3,48.4,3.8,26.92,Normal
+Mendeley_Broiler_Summer,29.5,48.7,3.4,27.1,Heat Stress
+Mendeley_Broiler_Summer,29.1,46.0,3.8,26.64,Normal
+Mendeley_Broiler_Summer,29.2,44.2,3.9,26.64,Normal
+Mendeley_Broiler_Summer,29.0,47.1,4.0,26.61,Normal
+Mendeley_Broiler_Summer,29.0,43.7,4.6,26.45,Normal
+Mendeley_Broiler_Summer,28.5,50.5,4.7,26.34,Normal
+Mendeley_Broiler_Summer,29.3,52.5,4.5,27.11,Heat Stress
+Mendeley_Broiler_Summer,29.1,50.5,4.6,26.84,Normal
+Mendeley_Broiler_Summer,29.1,48.1,5.1,26.73,Normal
+Mendeley_Broiler_Summer,29.1,51.2,4.4,26.88,Normal
+Mendeley_Broiler_Summer,28.6,52.8,3.3,26.52,Normal
+Mendeley_Broiler_Summer,28.4,51.5,3.4,26.3,Normal
+Mendeley_Broiler_Summer,28.5,50.3,3.5,26.33,Normal
+Mendeley_Broiler_Summer,28.3,52.9,3.1,26.27,Normal
+Mendeley_Broiler_Summer,27.9,54.9,3.0,26.01,Normal
+Mendeley_Broiler_Summer,26.9,58.7,3.0,25.3,Normal
+Mendeley_Broiler_Summer,26.5,57.7,3.2,24.91,Normal
+Mendeley_Broiler_Summer,26.7,57.1,2.9,25.06,Normal
+Mendeley_Broiler_Summer,27.4,58.3,2.8,25.72,Normal
+Mendeley_Broiler_Summer,27.5,51.6,1.8,25.53,Normal
+Mendeley_Broiler_Summer,28.2,56.9,2.1,26.36,Normal
+Mendeley_Broiler_Summer,28.2,53.2,2.1,26.2,Normal
+Mendeley_Broiler_Summer,27.3,54.7,2.9,25.49,Normal
+Mendeley_Broiler_Summer,28.0,57.3,1.7,26.2,Normal
+Mendeley_Broiler_Summer,27.7,55.4,5.3,25.86,Normal
+Mendeley_Broiler_Summer,28.3,54.2,8.9,26.33,Normal
+Mendeley_Broiler_Summer,28.0,53.8,13.1,26.05,Normal
+Mendeley_Broiler_Summer,28.0,53.0,14.2,26.02,Normal
+Mendeley_Broiler_Summer,28.1,49.4,10.6,25.95,Normal
+Mendeley_Broiler_Summer,28.4,48.5,6.3,26.16,Normal
+Mendeley_Broiler_Summer,29.5,46.7,4.2,27.01,Heat Stress
+Mendeley_Broiler_Summer,29.0,47.3,3.9,26.61,Normal
+Mendeley_Broiler_Summer,29.0,48.2,3.9,26.66,Normal
+Mendeley_Broiler_Summer,28.8,48.1,4.7,26.48,Normal
+Mendeley_Broiler_Summer,28.8,45.5,4.7,26.37,Normal
+Mendeley_Broiler_Summer,29.0,44.7,5.2,26.5,Normal
+Mendeley_Broiler_Summer,29.1,46.8,5.0,26.68,Normal
+Mendeley_Broiler_Summer,28.8,47.2,5.3,26.44,Normal
+Mendeley_Broiler_Summer,28.2,44.1,4.8,25.81,Normal
+Mendeley_Broiler_Summer,28.8,44.4,4.8,26.32,Normal
+Mendeley_Broiler_Summer,28.8,46.0,4.1,26.39,Normal
+Mendeley_Broiler_Summer,28.6,51.2,4.9,26.45,Normal
+Mendeley_Broiler_Summer,28.3,52.7,3.8,26.26,Normal
+Mendeley_Broiler_Summer,28.1,48.1,3.5,25.9,Normal
+Mendeley_Broiler_Summer,27.5,52.2,3.2,25.56,Normal
+Mendeley_Broiler_Summer,29.5,58.4,2.1,27.55,Heat Stress
+Mendeley_Broiler_Summer,26.9,69.6,2.5,25.72,Normal
+Mendeley_Broiler_Summer,27.4,56.8,2.6,25.66,Normal
+Mendeley_Broiler_Summer,27.8,56.7,2.2,26.0,Normal
+Mendeley_Broiler_Summer,27.7,56.5,1.6,25.91,Normal
+Mendeley_Broiler_Summer,27.1,54.1,2.0,25.29,Normal
+Mendeley_Broiler_Summer,27.5,57.5,2.1,25.77,Normal
+Mendeley_Broiler_Summer,26.9,58.8,2.0,25.3,Normal
+Mendeley_Broiler_Summer,27.3,58.3,2.2,25.63,Normal
+Mendeley_Broiler_Summer,27.6,57.3,2.3,25.85,Normal
+Mendeley_Broiler_Summer,27.4,53.2,2.1,25.51,Normal
+Mendeley_Broiler_Summer,27.3,53.2,2.7,25.43,Normal
+Mendeley_Broiler_Summer,27.7,52.3,2.6,25.73,Normal
+Mendeley_Broiler_Summer,27.3,55.9,2.7,25.54,Normal
+Mendeley_Broiler_Summer,28.6,47.4,3.0,26.28,Normal
+Mendeley_Broiler_Summer,28.1,46.0,3.9,25.81,Normal
+Mendeley_Broiler_Summer,28.6,44.1,4.1,26.14,Normal
+Mendeley_Broiler_Summer,29.1,46.7,4.6,26.67,Normal
+Mendeley_Broiler_Summer,28.5,50.0,5.4,26.31,Normal
+Mendeley_Broiler_Summer,28.9,50.1,4.8,26.66,Normal
+Mendeley_Broiler_Summer,28.0,47.2,7.1,25.77,Normal
+Mendeley_Broiler_Summer,28.3,49.5,10.5,26.12,Normal
+Mendeley_Broiler_Summer,28.2,48.7,15.3,26.01,Normal
+Mendeley_Broiler_Summer,28.1,54.0,11.2,26.15,Normal
+Mendeley_Broiler_Summer,28.0,54.7,5.8,26.09,Normal
+Mendeley_Broiler_Summer,27.3,52.4,4.0,25.4,Normal
+Mendeley_Broiler_Summer,26.5,55.3,3.9,24.82,Normal
+Mendeley_Broiler_Summer,27.1,53.7,3.6,25.28,Normal
+Mendeley_Broiler_Summer,26.7,56.2,3.4,25.03,Normal
+Mendeley_Broiler_Summer,27.1,55.1,3.3,25.33,Normal
+Mendeley_Broiler_Summer,26.7,58.9,3.0,25.13,Normal
+Mendeley_Broiler_Summer,26.2,67.4,2.7,25.01,Normal
+Mendeley_Broiler_Summer,27.0,59.1,2.0,25.4,Normal
+Mendeley_Broiler_Summer,26.2,53.1,2.6,24.48,Normal
+Mendeley_Broiler_Summer,26.2,49.6,2.7,24.36,Normal
+Mendeley_Broiler_Summer,27.0,53.4,1.7,25.18,Normal
+Mendeley_Broiler_Summer,27.2,53.0,2.1,25.34,Normal
+Mendeley_Broiler_Summer,27.1,50.7,2.6,25.16,Normal
+Mendeley_Broiler_Summer,27.3,52.7,2.9,25.41,Normal
+Mendeley_Broiler_Summer,29.6,50.3,2.3,27.26,Heat Stress
+Mendeley_Broiler_Summer,29.5,53.1,2.9,27.3,Heat Stress
+Mendeley_Broiler_Summer,27.3,50.0,3.2,25.3,Normal
+Mendeley_Broiler_Summer,28.6,47.5,4.0,26.29,Normal
+Mendeley_Broiler_Summer,28.0,50.3,4.9,25.9,Normal
+Mendeley_Broiler_Summer,28.2,47.1,3.9,25.94,Normal
+Mendeley_Broiler_Summer,28.3,47.2,5.1,26.02,Normal
+Mendeley_Broiler_Summer,28.3,48.4,5.0,26.08,Normal
+Mendeley_Broiler_Summer,28.1,45.6,5.5,25.79,Normal
+Mendeley_Broiler_Summer,28.5,47.6,4.9,26.21,Normal
+Mendeley_Broiler_Summer,27.8,48.8,4.9,25.67,Normal
+Mendeley_Broiler_Summer,28.1,45.7,4.4,25.79,Normal
+Mendeley_Broiler_Summer,27.5,48.1,4.3,25.39,Normal
+Mendeley_Broiler_Summer,27.1,53.5,4.2,25.27,Normal
+Mendeley_Broiler_Summer,26.6,51.1,4.8,24.75,Normal
+Mendeley_Broiler_Summer,26.9,51.7,4.2,25.03,Normal
+Mendeley_Broiler_Summer,26.7,55.4,3.4,25.0,Normal
+Mendeley_Broiler_Summer,26.6,52.6,3.0,24.81,Normal
+Mendeley_Broiler_Summer,26.6,55.0,3.3,24.9,Normal
+Mendeley_Broiler_Summer,26.6,57.1,2.0,24.98,Normal
+Mendeley_Broiler_Summer,27.6,58.6,3.0,25.91,Normal
+Mendeley_Broiler_Summer,26.2,58.8,1.8,24.69,Normal
+Mendeley_Broiler_Summer,26.9,58.0,2.4,25.27,Normal
+Mendeley_Broiler_Summer,26.9,57.4,2.0,25.25,Normal
+Mendeley_Broiler_Summer,27.4,57.2,2.0,25.68,Normal
+Mendeley_Broiler_Summer,26.4,57.4,2.4,24.82,Normal
+Mendeley_Broiler_Summer,26.9,53.7,2.3,25.11,Normal
+Mendeley_Broiler_Summer,27.0,52.6,3.5,25.15,Normal
+Mendeley_Broiler_Summer,26.6,54.1,2.6,24.86,Normal
+Mendeley_Broiler_Summer,27.1,51.3,2.5,25.18,Normal
+Mendeley_Broiler_Summer,27.3,53.6,3.8,25.44,Normal
+Mendeley_Broiler_Summer,28.6,53.6,3.4,26.56,Normal
+Mendeley_Broiler_Summer,28.1,50.9,4.4,26.01,Normal
+Mendeley_Broiler_Summer,28.8,49.3,4.5,26.54,Normal
+Mendeley_Broiler_Summer,28.4,48.3,4.5,26.16,Normal
+Mendeley_Broiler_Summer,28.2,51.4,4.8,26.12,Normal
+Mendeley_Broiler_Summer,27.9,48.6,4.6,25.75,Normal
+Mendeley_Broiler_Summer,28.3,51.8,4.8,26.22,Normal
+Mendeley_Broiler_Summer,28.1,48.5,4.4,25.91,Normal
+Mendeley_Broiler_Summer,28.2,50.2,5.4,26.07,Normal
+Mendeley_Broiler_Summer,28.3,47.1,4.7,26.02,Normal
+Mendeley_Broiler_Summer,27.4,47.8,5.1,25.3,Normal
+Mendeley_Broiler_Summer,27.4,50.8,4.5,25.42,Normal
+Mendeley_Broiler_Summer,27.1,53.0,4.7,25.25,Normal
+Mendeley_Broiler_Summer,26.8,53.6,4.5,25.02,Normal
+Mendeley_Broiler_Summer,26.7,55.7,3.1,25.01,Normal
+Mendeley_Broiler_Summer,26.9,57.1,3.7,25.24,Normal
+Mendeley_Broiler_Summer,26.7,56.2,3.6,25.03,Normal
+Mendeley_Broiler_Summer,27.0,57.3,3.2,25.33,Normal
+Mendeley_Broiler_Summer,26.5,57.8,2.2,24.92,Normal
+Mendeley_Broiler_Summer,26.4,57.6,2.5,24.82,Normal
+Mendeley_Broiler_Summer,26.4,56.9,2.3,24.8,Normal
+Mendeley_Broiler_Summer,26.5,60.0,2.1,25.0,Normal
+Mendeley_Broiler_Summer,26.5,54.6,1.7,24.8,Normal
+Mendeley_Broiler_Summer,26.5,52.1,2.5,24.7,Normal
+Mendeley_Broiler_Summer,26.3,51.5,3.2,24.51,Normal
+Mendeley_Broiler_Summer,26.5,51.9,3.4,24.7,Normal
+Mendeley_Broiler_Summer,27.2,53.7,2.8,25.36,Normal
+Mendeley_Broiler_Summer,26.6,51.3,3.4,24.76,Normal
+Mendeley_Broiler_Summer,27.0,45.9,3.1,24.89,Normal
+Mendeley_Broiler_Summer,27.1,46.9,4.2,25.01,Normal
+Mendeley_Broiler_Summer,27.2,47.2,4.4,25.1,Normal
+Mendeley_Broiler_Summer,27.3,46.7,4.3,25.17,Normal
+Mendeley_Broiler_Summer,27.6,47.2,5.2,25.44,Normal
+Mendeley_Broiler_Summer,27.6,46.5,6.0,25.41,Normal
+Mendeley_Broiler_Summer,27.9,45.2,5.9,25.61,Normal
+Mendeley_Broiler_Summer,27.9,47.8,5.2,25.72,Normal
+Mendeley_Broiler_Summer,27.8,48.6,4.5,25.66,Normal
+Mendeley_Broiler_Summer,27.9,49.3,4.9,25.78,Normal
+Mendeley_Broiler_Summer,28.2,52.6,4.4,26.17,Normal
+Mendeley_Broiler_Summer,27.0,52.2,4.4,25.13,Normal
+Mendeley_Broiler_Summer,26.6,50.9,5.0,24.74,Normal
+Mendeley_Broiler_Summer,26.9,58.9,3.3,25.31,Normal
+Mendeley_Broiler_Summer,26.0,58.6,4.2,24.51,Normal
+Mendeley_Broiler_Summer,26.0,58.1,4.0,24.49,Normal
+Mendeley_Broiler_Summer,26.1,57.2,3.1,24.55,Normal
+Mendeley_Broiler_Summer,25.4,59.8,1.9,24.03,Normal
+Mendeley_Broiler_Summer,25.7,60.7,3.1,24.32,Normal
+Mendeley_Broiler_Summer,25.1,59.6,2.5,23.76,Normal
+Mendeley_Broiler_Summer,26.0,61.8,2.5,24.63,Normal
+Mendeley_Broiler_Summer,26.3,58.4,2.6,24.77,Normal
+Mendeley_Broiler_Summer,25.3,57.6,2.7,23.87,Normal
+Mendeley_Broiler_Summer,26.5,58.3,2.8,24.94,Normal
+Mendeley_Broiler_Summer,26.5,56.4,3.2,24.86,Normal
+Mendeley_Broiler_Summer,26.4,54.1,2.5,24.69,Normal
+Mendeley_Broiler_Summer,26.9,52.8,3.3,25.07,Normal
+Mendeley_Broiler_Summer,27.2,50.6,3.5,25.24,Normal
+Mendeley_Broiler_Summer,26.9,53.8,4.4,25.11,Normal
+Mendeley_Broiler_Summer,27.6,53.6,4.1,25.7,Normal
+Mendeley_Broiler_Summer,27.7,47.7,4.2,25.54,Normal
+Mendeley_Broiler_Summer,27.5,47.6,4.4,25.37,Normal
+Mendeley_Broiler_Summer,27.1,44.8,5.1,24.93,Normal
+Mendeley_Broiler_Summer,27.8,46.5,5.9,25.58,Normal
+Mendeley_Broiler_Summer,28.2,46.2,5.1,25.9,Normal
+Mendeley_Broiler_Summer,27.4,46.9,4.8,25.26,Normal
+Mendeley_Broiler_Summer,27.7,49.5,5.3,25.62,Normal
+Mendeley_Broiler_Summer,28.7,46.4,5.1,26.32,Normal
+Mendeley_Broiler_Summer,28.1,45.6,4.8,25.79,Normal
+Mendeley_Broiler_Summer,27.1,48.5,4.9,25.07,Normal
+Mendeley_Broiler_Summer,26.5,48.5,5.2,24.57,Normal
+Mendeley_Broiler_Summer,27.1,51.8,4.4,25.2,Normal
+Mendeley_Broiler_Summer,26.6,50.4,4.3,24.72,Normal
+Mendeley_Broiler_Summer,26.2,49.3,4.3,24.35,Normal
+Mendeley_Broiler_Summer,26.4,54.2,4.2,24.7,Normal
+Mendeley_Broiler_Summer,26.4,54.2,4.1,24.7,Normal
+Mendeley_Broiler_Summer,25.2,53.0,3.7,23.63,Normal
+Mendeley_Broiler_Summer,25.8,57.5,3.0,24.3,Normal
+Mendeley_Broiler_Summer,25.3,60.8,3.3,23.98,Normal
+Mendeley_Broiler_Summer,25.2,61.7,2.4,23.92,Normal
+Mendeley_Broiler_Summer,25.8,60.3,2.7,24.4,Normal
+Mendeley_Broiler_Summer,25.9,57.0,2.3,24.37,Normal
+Mendeley_Broiler_Summer,26.0,58.1,2.4,24.49,Normal
+Mendeley_Broiler_Summer,26.0,56.5,3.0,24.44,Normal
+Mendeley_Broiler_Summer,25.7,55.9,3.1,24.16,Normal
+Mendeley_Broiler_Summer,26.9,55.8,2.4,25.19,Normal
+Mendeley_Broiler_Summer,25.9,55.2,3.5,24.3,Normal
+Mendeley_Broiler_Summer,26.9,54.5,3.6,25.14,Normal
+Mendeley_Broiler_Summer,27.2,55.8,2.9,25.45,Normal
+Mendeley_Broiler_Summer,26.7,48.9,3.8,24.75,Normal
+Mendeley_Broiler_Summer,26.8,48.9,4.5,24.84,Normal
+Mendeley_Broiler_Summer,26.7,45.5,5.0,24.62,Normal
+Mendeley_Broiler_Summer,27.2,51.6,5.4,25.28,Normal
+Mendeley_Broiler_Summer,27.2,45.3,6.0,25.03,Normal
+Mendeley_Broiler_Summer,26.6,51.1,5.1,24.75,Normal
+Mendeley_Broiler_Summer,26.0,54.3,4.0,24.36,Normal
+Mendeley_Broiler_Summer,26.2,55.7,4.3,24.58,Normal
+Mendeley_Broiler_Summer,26.5,52.7,4.1,24.73,Normal
+Mendeley_Broiler_Summer,26.2,54.5,4.1,24.54,Normal
+Mendeley_Broiler_Summer,25.6,53.5,3.7,23.99,Normal
+Mendeley_Broiler_Summer,26.0,58.6,2.9,24.51,Normal
+Mendeley_Broiler_Summer,25.5,59.6,2.9,24.11,Normal
+Mendeley_Broiler_Summer,25.5,58.7,3.7,24.08,Normal
+Mendeley_Broiler_Summer,25.0,58.5,2.8,23.64,Normal
+Mendeley_Broiler_Summer,25.5,59.6,3.1,24.11,Normal
+Mendeley_Broiler_Summer,25.2,56.2,2.4,23.73,Normal
+Mendeley_Broiler_Summer,26.0,55.6,2.9,24.4,Normal
+Mendeley_Broiler_Summer,26.3,53.9,3.1,24.6,Normal
+Mendeley_Broiler_Summer,26.1,53.6,2.9,24.42,Normal
+Mendeley_Broiler_Summer,26.4,55.0,3.4,24.73,Normal
+Mendeley_Broiler_Summer,26.5,49.7,3.9,24.61,Normal
+Mendeley_Broiler_Summer,26.4,48.2,3.8,24.47,Normal
+Mendeley_Broiler_Summer,27.3,47.9,4.5,25.22,Normal
+Mendeley_Broiler_Summer,26.8,46.1,4.7,24.73,Normal
+Mendeley_Broiler_Summer,27.0,49.4,5.0,25.02,Normal
+Mendeley_Broiler_Summer,26.8,48.1,5.9,24.8,Normal
+Mendeley_Broiler_Summer,27.2,47.9,5.9,25.13,Normal
+Mendeley_Broiler_Summer,27.1,49.5,6.8,25.11,Normal
+Mendeley_Broiler_Summer,27.1,54.0,11.5,25.29,Normal
+Mendeley_Broiler_Summer,27.0,52.9,13.2,25.16,Normal
+Mendeley_Broiler_Summer,27.1,52.2,11.9,25.22,Normal
+Mendeley_Broiler_Summer,26.3,51.1,5.0,24.5,Normal
+Mendeley_Broiler_Summer,26.4,52.2,5.6,24.62,Normal
+Mendeley_Broiler_Summer,26.8,56.2,5.4,25.12,Normal
+Mendeley_Broiler_Summer,27.0,55.1,4.5,25.25,Normal
+Mendeley_Broiler_Summer,26.0,57.9,4.9,24.49,Normal
+Mendeley_Broiler_Summer,25.9,53.1,4.8,24.23,Normal
+Mendeley_Broiler_Summer,25.3,56.2,4.7,23.82,Normal
+Mendeley_Broiler_Summer,26.1,55.4,3.8,24.48,Normal
+Mendeley_Broiler_Summer,25.2,57.1,3.7,23.76,Normal
+Mendeley_Broiler_Summer,25.0,56.9,3.2,23.58,Normal
+Mendeley_Broiler_Summer,24.2,57.4,3.4,22.91,Normal
+Mendeley_Broiler_Summer,25.1,57.8,2.6,23.7,Normal
+Mendeley_Broiler_Summer,25.3,56.1,2.6,23.82,Normal
+Mendeley_Broiler_Summer,25.7,58.6,3.0,24.25,Normal
+Mendeley_Broiler_Summer,25.4,58.4,3.0,23.98,Normal
+Mendeley_Broiler_Summer,26.1,54.6,2.8,24.45,Normal
+Mendeley_Broiler_Summer,25.9,53.5,2.9,24.24,Normal
+Mendeley_Broiler_Summer,26.1,49.8,3.0,24.28,Normal
+Mendeley_Broiler_Summer,26.3,50.2,4.4,24.46,Normal
+Mendeley_Broiler_Summer,25.2,54.7,3.6,23.68,Normal
+Mendeley_Broiler_Summer,25.8,50.0,4.9,24.03,Normal
+Mendeley_Broiler_Summer,25.7,49.2,4.4,23.92,Normal
+Mendeley_Broiler_Summer,27.0,47.8,4.7,24.96,Normal
+Mendeley_Broiler_Summer,29.3,45.3,6.5,26.77,Normal
+Mendeley_Broiler_Summer,29.0,42.6,6.9,26.4,Normal
+Mendeley_Broiler_Summer,26.9,43.6,4.9,24.71,Normal
+Mendeley_Broiler_Summer,26.7,45.0,4.6,24.6,Normal
+Mendeley_Broiler_Summer,27.3,45.1,5.3,25.1,Normal
+Mendeley_Broiler_Summer,27.1,47.2,6.2,25.02,Normal
+Mendeley_Broiler_Summer,26.6,49.3,4.9,24.68,Normal
+Mendeley_Broiler_Summer,26.9,49.6,5.7,24.95,Normal
+Mendeley_Broiler_Summer,26.2,48.4,5.9,24.31,Normal
+Mendeley_Broiler_Summer,26.8,48.4,4.5,24.82,Normal
+Mendeley_Broiler_Summer,26.1,45.1,5.3,24.11,Normal
+Mendeley_Broiler_Summer,26.1,50.4,5.1,24.3,Normal
+Mendeley_Broiler_Summer,25.4,53.0,4.8,23.8,Normal
+Mendeley_Broiler_Summer,24.8,53.8,3.9,23.31,Normal
+Mendeley_Broiler_Summer,25.0,53.7,4.3,23.48,Normal
+Mendeley_Broiler_Summer,25.1,56.6,3.1,23.66,Normal
+Mendeley_Broiler_Summer,25.3,54.0,3.3,23.75,Normal
+Mendeley_Broiler_Summer,24.5,54.3,3.2,23.07,Normal
+Mendeley_Broiler_Summer,24.9,52.3,2.8,23.35,Normal
+Mendeley_Broiler_Summer,24.8,54.2,2.5,23.32,Normal
+Mendeley_Broiler_Summer,25.5,53.6,2.5,23.9,Normal
+Mendeley_Broiler_Summer,25.3,56.0,3.5,23.81,Normal
+Mendeley_Broiler_Summer,25.1,55.4,2.4,23.62,Normal
+Mendeley_Broiler_Summer,25.1,55.4,3.8,23.62,Normal
+Mendeley_Broiler_Summer,25.7,55.0,3.2,24.12,Normal
+Mendeley_Broiler_Summer,25.8,51.7,4.1,24.09,Normal
+Mendeley_Broiler_Summer,26.0,50.5,4.0,24.22,Normal
+Mendeley_Broiler_Summer,26.3,49.4,4.4,24.43,Normal
+Mendeley_Broiler_Summer,25.6,49.7,3.9,23.85,Normal
+Mendeley_Broiler_Summer,27.1,47.6,4.9,25.04,Normal
+Mendeley_Broiler_Summer,26.5,48.0,5.7,24.55,Normal
+Mendeley_Broiler_Summer,28.5,44.5,7.6,26.07,Normal
+Mendeley_Broiler_Summer,28.6,46.8,6.9,26.26,Normal
+Mendeley_Broiler_Summer,27.3,48.3,5.8,25.23,Normal
+Mendeley_Broiler_Summer,26.4,49.9,5.3,24.54,Normal
+Mendeley_Broiler_Summer,26.1,50.3,5.8,24.3,Normal
+Mendeley_Broiler_Summer,25.9,50.2,5.8,24.12,Normal
+Mendeley_Broiler_Summer,25.9,50.5,5.8,24.14,Normal
+Mendeley_Broiler_Summer,28.9,53.0,7.0,26.79,Normal
+Mendeley_Broiler_Summer,28.2,54.9,7.3,26.27,Normal
+Mendeley_Broiler_Summer,27.5,49.9,6.1,25.47,Normal
+Mendeley_Broiler_Summer,27.2,50.9,6.8,25.25,Normal
+Mendeley_Broiler_Summer,27.2,53.0,6.4,25.34,Normal
+Mendeley_Broiler_Summer,25.0,53.8,4.3,23.48,Normal
+Mendeley_Broiler_Summer,24.1,57.2,4.0,22.81,Normal
+Mendeley_Broiler_Summer,24.6,59.7,3.4,23.33,Normal
+Mendeley_Broiler_Summer,25.2,59.5,2.7,23.84,Normal
+Mendeley_Broiler_Summer,28.4,57.2,3.4,26.54,Normal
+Mendeley_Broiler_Summer,28.6,62.5,3.1,26.95,Normal
+Mendeley_Broiler_Summer,27.3,57.3,2.7,25.59,Normal
+Mendeley_Broiler_Summer,25.4,59.0,3.2,24.0,Normal
+Mendeley_Broiler_Summer,24.9,57.0,2.7,23.5,Normal
+Mendeley_Broiler_Summer,25.7,53.0,3.0,24.05,Normal
+Mendeley_Broiler_Summer,25.2,55.8,2.9,23.72,Normal
+Mendeley_Broiler_Summer,25.3,50.7,3.9,23.63,Normal
+Mendeley_Broiler_Summer,25.6,56.6,4.3,24.09,Normal
+Mendeley_Broiler_Summer,25.6,50.8,5.1,23.89,Normal
+Mendeley_Broiler_Summer,26.1,49.9,5.1,24.28,Normal
+Mendeley_Broiler_Summer,26.6,50.5,5.0,24.73,Normal
+Mendeley_Broiler_Summer,26.9,45.5,5.2,24.79,Normal
+Mendeley_Broiler_Summer,26.0,49.9,5.9,24.2,Normal
+Mendeley_Broiler_Summer,25.8,47.4,5.6,23.94,Normal
+Mendeley_Broiler_Summer,26.0,47.6,6.2,24.12,Normal
+Mendeley_Broiler_Summer,24.9,48.8,5.6,23.23,Normal
+Mendeley_Broiler_Summer,25.9,47.6,6.0,24.03,Normal
+Mendeley_Broiler_Summer,25.3,47.6,5.7,23.53,Normal
+Mendeley_Broiler_Summer,24.8,47.2,4.6,23.1,Normal
+Mendeley_Broiler_Summer,25.7,52.8,5.6,24.05,Normal
+Mendeley_Broiler_Summer,24.8,53.8,3.9,23.31,Normal
+Mendeley_Broiler_Summer,24.6,52.9,4.3,23.11,Normal
+Mendeley_Broiler_Summer,24.5,56.5,4.3,23.14,Normal
+Mendeley_Broiler_Summer,24.8,52.8,3.6,23.28,Normal
+Mendeley_Broiler_Summer,23.8,57.5,4.4,22.56,Normal
+Mendeley_Broiler_Summer,24.0,57.4,3.9,22.73,Normal
+Mendeley_Broiler_Summer,24.4,58.3,2.9,23.11,Normal
+Mendeley_Broiler_Summer,24.9,58.2,3.1,23.54,Normal
+Mendeley_Broiler_Summer,24.4,58.9,3.5,23.13,Normal
+Mendeley_Broiler_Summer,24.9,55.3,3.5,23.45,Normal
+Mendeley_Broiler_Summer,24.3,53.4,3.5,22.87,Normal
+Mendeley_Broiler_Summer,24.7,53.0,3.6,23.2,Normal
+Mendeley_Broiler_Summer,24.9,48.7,3.6,23.23,Normal
+Mendeley_Broiler_Summer,25.0,50.9,3.8,23.39,Normal
+Mendeley_Broiler_Summer,25.7,51.6,3.9,24.0,Normal
+Mendeley_Broiler_Summer,26.1,47.6,5.1,24.2,Normal
+Mendeley_Broiler_Summer,26.2,49.8,5.8,24.36,Normal
+Mendeley_Broiler_Summer,26.4,47.2,5.5,24.44,Normal
+Mendeley_Broiler_Summer,26.1,47.7,6.0,24.2,Normal
+Mendeley_Broiler_Summer,26.1,45.9,4.9,24.14,Normal
+Mendeley_Broiler_Summer,26.1,44.6,5.8,24.09,Normal
+Mendeley_Broiler_Summer,26.0,44.3,5.3,24.0,Normal
+Mendeley_Broiler_Summer,25.9,43.3,5.9,23.88,Normal
+Mendeley_Broiler_Summer,25.9,51.3,5.9,24.16,Normal
+Mendeley_Broiler_Summer,25.7,56.6,5.8,24.18,Normal
+Mendeley_Broiler_Summer,26.0,54.4,5.4,24.36,Normal
+Mendeley_Broiler_Summer,25.3,55.6,5.7,23.8,Normal
+Mendeley_Broiler_Summer,26.0,52.2,5.3,24.28,Normal
+Mendeley_Broiler_Summer,24.9,50.4,4.6,23.29,Normal
+Mendeley_Broiler_Summer,26.1,52.1,4.8,24.36,Normal
+Mendeley_Broiler_Summer,24.5,55.6,4.3,23.11,Normal
+Mendeley_Broiler_Summer,25.4,52.6,4.0,23.78,Normal
+Mendeley_Broiler_Summer,24.8,59.0,3.8,23.48,Normal
+Mendeley_Broiler_Summer,24.3,56.3,4.0,22.96,Normal
+Mendeley_Broiler_Summer,23.8,55.4,4.0,22.5,Normal
+Mendeley_Broiler_Summer,24.2,55.7,3.4,22.85,Normal
+Mendeley_Broiler_Summer,24.7,54.2,3.9,23.24,Normal
+Mendeley_Broiler_Summer,24.5,50.6,3.9,22.95,Normal
+Mendeley_Broiler_Summer,24.3,47.8,3.1,22.7,Normal
+Mendeley_Broiler_Summer,24.5,50.6,3.6,22.95,Normal
+Mendeley_Broiler_Summer,25.4,50.3,3.2,23.71,Normal
+Mendeley_Broiler_Summer,25.3,47.8,4.2,23.54,Normal
+Mendeley_Broiler_Summer,25.5,46.5,4.4,23.66,Normal
+Mendeley_Broiler_Summer,25.9,43.2,5.0,23.88,Normal
+Mendeley_Broiler_Summer,25.5,46.3,5.1,23.65,Normal
+Mendeley_Broiler_Summer,26.2,45.6,6.1,24.21,Normal
+Mendeley_Broiler_Summer,25.9,49.1,5.8,24.09,Normal
+Mendeley_Broiler_Summer,26.2,54.8,5.3,24.55,Normal
+Mendeley_Broiler_Summer,25.8,58.2,5.2,24.32,Normal
+Mendeley_Broiler_Summer,25.0,52.8,5.9,23.45,Normal
+Mendeley_Broiler_Summer,25.6,46.9,6.0,23.76,Normal
+Mendeley_Broiler_Summer,25.2,46.7,5.6,23.42,Normal
+Mendeley_Broiler_Summer,25.4,48.9,6.4,23.66,Normal
+Mendeley_Broiler_Summer,27.5,51.2,6.1,25.52,Normal
+Mendeley_Broiler_Summer,28.8,54.6,4.9,26.77,Normal
+Mendeley_Broiler_Summer,27.0,55.2,5.6,25.25,Normal
+Mendeley_Broiler_Summer,25.0,54.4,4.8,23.5,Normal
+Mendeley_Broiler_Summer,24.7,54.4,5.0,23.24,Normal
+Mendeley_Broiler_Summer,24.3,56.4,4.1,22.96,Normal
+Mendeley_Broiler_Summer,23.3,59.1,3.8,22.17,Normal
+Mendeley_Broiler_Summer,24.9,57.8,3.6,23.53,Normal
+Mendeley_Broiler_Summer,24.5,56.8,3.4,23.15,Normal
+Mendeley_Broiler_Summer,24.4,58.8,3.4,23.12,Normal
+Mendeley_Broiler_Summer,23.3,55.3,3.4,22.07,Normal
+Mendeley_Broiler_Summer,23.6,58.6,3.3,22.42,Normal
+Mendeley_Broiler_Summer,24.3,55.5,4.2,22.93,Normal
+Mendeley_Broiler_Summer,24.1,49.9,4.8,22.59,Normal
+Mendeley_Broiler_Summer,24.2,47.8,4.1,22.61,Normal
+Mendeley_Broiler_Summer,24.9,50.6,4.0,23.29,Normal
+Mendeley_Broiler_Summer,27.7,50.1,4.0,25.64,Normal
+Mendeley_Broiler_Summer,25.0,50.0,4.9,23.36,Normal
+Mendeley_Broiler_Summer,25.5,52.4,5.4,23.86,Normal
+Mendeley_Broiler_Summer,25.9,54.6,6.1,24.28,Normal
+Mendeley_Broiler_Summer,25.8,47.6,5.7,23.95,Normal
+Mendeley_Broiler_Summer,25.8,47.7,6.8,23.95,Normal
+Mendeley_Broiler_Summer,25.9,48.6,6.3,24.07,Normal
+Mendeley_Broiler_Summer,26.2,47.9,6.6,24.29,Normal
+Mendeley_Broiler_Summer,25.0,47.0,7.1,23.26,Normal
+Mendeley_Broiler_Summer,25.1,51.7,5.6,23.5,Normal
+Mendeley_Broiler_Summer,24.8,52.5,6.6,23.27,Normal
+Mendeley_Broiler_Summer,25.5,54.7,5.5,23.94,Normal
+Mendeley_Broiler_Summer,23.8,54.5,5.4,22.47,Normal
+Mendeley_Broiler_Summer,23.5,54.4,5.6,22.21,Normal
+Mendeley_Broiler_Summer,24.1,55.3,4.6,22.76,Normal
+Mendeley_Broiler_Summer,23.7,53.9,4.4,22.37,Normal
+Mendeley_Broiler_Summer,23.1,58.0,5.3,21.97,Normal
+Mendeley_Broiler_Summer,23.3,59.3,4.4,22.18,Normal
+Mendeley_Broiler_Summer,23.7,57.3,3.7,22.47,Normal
+Mendeley_Broiler_Summer,24.0,55.4,3.5,22.67,Normal
+Mendeley_Broiler_Summer,23.9,61.0,4.0,22.75,Normal
+Mendeley_Broiler_Summer,23.5,57.9,3.3,22.31,Normal
+Mendeley_Broiler_Summer,24.1,57.2,3.9,22.81,Normal
+Mendeley_Broiler_Summer,24.7,55.6,3.9,23.28,Normal
+Mendeley_Broiler_Summer,23.9,52.1,3.6,22.49,Normal
+Mendeley_Broiler_Summer,23.8,52.2,3.7,22.41,Normal
+Mendeley_Broiler_Summer,24.3,55.5,4.3,22.93,Normal
+Mendeley_Broiler_Summer,23.9,51.4,4.4,22.47,Normal
+Mendeley_Broiler_Summer,25.0,50.6,3.9,23.38,Normal
+Mendeley_Broiler_Summer,25.2,51.3,4.6,23.57,Normal
+Mendeley_Broiler_Summer,23.9,45.2,4.9,22.29,Normal
+Mendeley_Broiler_Summer,24.2,45.7,5.6,22.55,Normal
+Mendeley_Broiler_Summer,25.1,44.3,6.2,23.25,Normal
+Mendeley_Broiler_Summer,25.4,45.8,6.1,23.55,Normal
+Mendeley_Broiler_Summer,25.6,49.6,5.9,23.85,Normal
+Mendeley_Broiler_Summer,25.6,51.4,5.5,23.91,Normal
+Mendeley_Broiler_Summer,25.1,48.0,5.9,23.38,Normal
+Mendeley_Broiler_Summer,25.1,49.0,6.2,23.41,Normal
+Mendeley_Broiler_Summer,24.8,53.6,5.3,23.3,Normal
+Mendeley_Broiler_Summer,24.3,49.2,6.3,22.74,Normal
+Mendeley_Broiler_Summer,23.9,54.3,5.5,22.55,Normal
+Mendeley_Broiler_Summer,23.7,52.7,5.1,22.34,Normal
+Mendeley_Broiler_Summer,23.6,54.2,4.4,22.29,Normal
+Mendeley_Broiler_Summer,23.6,56.4,4.6,22.36,Normal
+Mendeley_Broiler_Summer,23.5,56.5,4.5,22.27,Normal
+Mendeley_Broiler_Summer,23.0,57.0,3.4,21.85,Normal
+Mendeley_Broiler_Summer,22.8,57.1,3.9,21.68,Normal
+Mendeley_Broiler_Summer,22.8,55.1,2.9,21.63,Normal
+Mendeley_Broiler_Summer,23.1,59.7,3.5,22.01,Normal
+Mendeley_Broiler_Summer,22.9,52.8,4.2,21.66,Normal
+Mendeley_Broiler_Summer,22.6,53.1,4.3,21.41,Normal
+Mendeley_Broiler_Summer,22.7,50.2,3.5,21.42,Normal
+Mendeley_Broiler_Summer,23.3,47.9,4.0,21.86,Normal
+Mendeley_Broiler_Summer,24.3,48.8,4.0,22.73,Normal
+Mendeley_Broiler_Summer,24.9,49.9,4.3,23.27,Normal
+Mendeley_Broiler_Summer,24.5,47.8,4.2,22.87,Normal
+Mendeley_Broiler_Summer,25.1,50.5,4.1,23.46,Normal
+Mendeley_Broiler_Summer,24.4,47.9,4.9,22.78,Normal
+Mendeley_Broiler_Summer,24.3,49.6,5.4,22.75,Normal
+Mendeley_Broiler_Summer,25.3,49.5,5.9,23.59,Normal
+Mendeley_Broiler_Summer,25.6,43.1,6.1,23.62,Normal
+Mendeley_Broiler_Summer,25.0,45.5,6.4,23.21,Normal
+Mendeley_Broiler_Summer,25.0,46.2,6.3,23.23,Normal
+Mendeley_Broiler_Summer,24.4,47.3,6.5,22.77,Normal
+Mendeley_Broiler_Summer,24.3,42.0,6.7,22.52,Normal
+Mendeley_Broiler_Summer,24.4,47.7,6.3,22.78,Normal
+Mendeley_Broiler_Summer,24.0,50.3,6.0,22.52,Normal
+Mendeley_Broiler_Summer,24.8,50.3,6.5,23.2,Normal
+Mendeley_Broiler_Summer,23.9,51.5,6.0,22.47,Normal
+Mendeley_Broiler_Summer,24.5,50.2,5.7,22.94,Normal
+Mendeley_Broiler_Summer,24.4,53.9,6.2,22.97,Normal
+Mendeley_Broiler_Summer,23.8,54.5,5.4,22.47,Normal
+Mendeley_Broiler_Summer,23.3,55.7,4.9,22.08,Normal
+Mendeley_Broiler_Summer,22.8,54.3,5.0,21.61,Normal
+Mendeley_Broiler_Summer,23.5,56.3,4.7,22.27,Normal
+Mendeley_Broiler_Summer,23.0,57.6,4.6,21.87,Normal
+Mendeley_Broiler_Summer,23.1,59.2,4.7,22.0,Normal
+Mendeley_Broiler_Summer,23.3,60.0,3.7,22.2,Normal
+Mendeley_Broiler_Summer,23.0,59.2,4.2,21.91,Normal
+Mendeley_Broiler_Summer,23.7,52.4,4.0,22.33,Normal
+Mendeley_Broiler_Summer,22.2,54.8,3.7,21.11,Normal
+Mendeley_Broiler_Summer,23.5,54.6,4.1,22.22,Normal
+Mendeley_Broiler_Summer,23.6,53.8,4.3,22.28,Normal
+Mendeley_Broiler_Summer,23.5,53.1,5.1,22.18,Normal
+Mendeley_Broiler_Summer,23.7,50.3,4.6,22.27,Normal
+Mendeley_Broiler_Summer,23.8,44.9,5.4,22.19,Normal
+Mendeley_Broiler_Summer,24.3,44.6,6.4,22.6,Normal
+Mendeley_Broiler_Summer,24.8,48.0,6.4,23.12,Normal
+Mendeley_Broiler_Summer,24.5,46.3,5.8,22.82,Normal
+Mendeley_Broiler_Summer,24.9,46.4,6.5,23.16,Normal
+Mendeley_Broiler_Summer,25.1,48.3,6.8,23.39,Normal
+Mendeley_Broiler_Summer,25.5,45.8,6.8,23.63,Normal
+Mendeley_Broiler_Summer,24.5,46.6,6.6,22.83,Normal
+Mendeley_Broiler_Summer,23.9,49.8,6.8,22.42,Normal
+Mendeley_Broiler_Summer,24.0,49.0,6.4,22.48,Normal
+Mendeley_Broiler_Summer,24.4,50.4,6.3,22.86,Normal
+Mendeley_Broiler_Summer,23.5,51.9,6.0,22.14,Normal
+Mendeley_Broiler_Summer,23.7,52.4,5.3,22.33,Normal
+Mendeley_Broiler_Summer,23.4,53.9,4.9,22.11,Normal
+Mendeley_Broiler_Summer,24.0,60.8,4.6,22.83,Normal
+Mendeley_Broiler_Summer,23.0,57.1,5.0,21.86,Normal
+Mendeley_Broiler_Summer,23.7,56.3,3.9,22.44,Normal
+Mendeley_Broiler_Summer,23.0,57.3,4.2,21.86,Normal
+Mendeley_Broiler_Summer,22.8,56.7,4.3,21.67,Normal
+Mendeley_Broiler_Summer,24.5,55.6,4.0,23.11,Normal
+Mendeley_Broiler_Summer,23.6,53.3,3.4,22.27,Normal
+Mendeley_Broiler_Summer,23.2,54.1,4.0,21.95,Normal
+Mendeley_Broiler_Summer,23.2,52.7,4.3,21.91,Normal
+Mendeley_Broiler_Summer,23.0,47.6,4.1,21.6,Normal
+Mendeley_Broiler_Summer,23.0,51.3,4.1,21.7,Normal
+Mendeley_Broiler_Summer,23.5,39.8,5.0,21.8,Normal
+Mendeley_Broiler_Summer,23.5,50.6,5.3,22.11,Normal
+Mendeley_Broiler_Summer,24.2,47.9,5.2,22.62,Normal
+Mendeley_Broiler_Summer,24.1,46.6,6.9,22.49,Normal
+Mendeley_Broiler_Summer,24.9,52.2,5.8,23.34,Normal
+Mendeley_Broiler_Summer,26.6,46.4,6.4,24.57,Normal
+Mendeley_Broiler_Summer,25.1,46.5,6.1,23.33,Normal
+Mendeley_Broiler_Summer,25.3,47.7,6.5,23.53,Normal
+Mendeley_Broiler_Summer,24.5,47.2,6.7,22.85,Normal
+Mendeley_Broiler_Summer,24.3,47.6,6.7,22.69,Normal
+Mendeley_Broiler_Summer,23.5,47.8,6.3,22.03,Normal
+Mendeley_Broiler_Summer,24.3,46.8,6.3,22.67,Normal
+Mendeley_Broiler_Summer,23.8,49.7,7.2,22.33,Normal
+Mendeley_Broiler_Summer,23.9,51.2,7.2,22.46,Normal
+Mendeley_Broiler_Summer,23.8,50.8,6.2,22.37,Normal
+Mendeley_Broiler_Summer,23.9,55.4,4.8,22.59,Normal
+Mendeley_Broiler_Summer,23.2,52.3,5.5,21.9,Normal
+Mendeley_Broiler_Summer,22.5,54.1,5.1,21.35,Normal
+Mendeley_Broiler_Summer,22.4,54.0,4.9,21.26,Normal
+Mendeley_Broiler_Summer,22.9,56.5,4.3,21.75,Normal
+Mendeley_Broiler_Summer,23.3,58.4,4.2,22.15,Normal
+Mendeley_Broiler_Summer,23.0,61.8,3.8,21.98,Normal
+Mendeley_Broiler_Summer,22.3,57.8,3.1,21.27,Normal
+Mendeley_Broiler_Summer,22.6,53.2,3.3,21.41,Normal
+Mendeley_Broiler_Summer,22.5,51.0,4.0,21.27,Normal
+Mendeley_Broiler_Summer,22.6,53.5,3.9,21.42,Normal
+Mendeley_Broiler_Summer,22.8,55.6,4.1,21.64,Normal
+Mendeley_Broiler_Summer,22.7,52.0,4.7,21.46,Normal
+Mendeley_Broiler_Summer,22.6,53.1,4.4,21.41,Normal
+Mendeley_Broiler_Summer,22.6,48.6,4.5,21.29,Normal
+Mendeley_Broiler_Summer,26.1,51.3,5.5,24.33,Normal
+Mendeley_Broiler_Summer,24.1,50.6,5.6,22.61,Normal
+Mendeley_Broiler_Summer,23.5,49.3,5.9,22.07,Normal
+Mendeley_Broiler_Summer,24.0,51.6,6.5,22.56,Normal
+Mendeley_Broiler_Summer,24.6,50.4,5.8,23.03,Normal
+Mendeley_Broiler_Summer,24.6,48.7,6.0,22.98,Normal
+Mendeley_Broiler_Summer,24.8,45.8,6.8,23.05,Normal
+Mendeley_Broiler_Summer,24.1,46.7,6.8,22.5,Normal
+Mendeley_Broiler_Summer,24.0,43.8,7.4,22.33,Normal
+Mendeley_Broiler_Summer,24.4,47.9,6.0,22.78,Normal
+Mendeley_Broiler_Summer,25.2,48.1,6.2,23.46,Normal
+Mendeley_Broiler_Summer,23.8,49.6,6.3,22.33,Normal
+Mendeley_Broiler_Summer,24.4,50.3,5.7,22.86,Normal
+Mendeley_Broiler_Summer,23.6,52.5,6.6,22.25,Normal
+Mendeley_Broiler_Summer,23.3,53.2,6.1,22.01,Normal
+Mendeley_Broiler_Summer,23.2,58.1,6.1,22.06,Normal
+Mendeley_Broiler_Summer,22.8,57.1,5.6,21.68,Normal
+Mendeley_Broiler_Summer,23.0,60.5,5.1,21.95,Normal
+Mendeley_Broiler_Summer,23.2,58.0,4.7,22.05,Normal
+Mendeley_Broiler_Summer,22.4,62.1,4.8,21.46,Normal
+Mendeley_Broiler_Summer,22.8,61.0,4.5,21.78,Normal
+Mendeley_Broiler_Summer,22.5,58.1,4.1,21.45,Normal
+Mendeley_Broiler_Summer,22.6,61.8,4.6,21.63,Normal
+Mendeley_Broiler_Summer,21.8,55.2,4.6,20.77,Dingin
+Mendeley_Broiler_Summer,22.0,53.4,4.3,20.9,Dingin
+Mendeley_Broiler_Winter,30.8,62.6,1.1,28.9,Heat Stress
+Mendeley_Broiler_Winter,30.2,64.2,1.1,28.45,Heat Stress
+Mendeley_Broiler_Winter,30.7,61.9,2.1,28.77,Heat Stress
+Mendeley_Broiler_Winter,31.0,62.7,2.4,29.08,Heat Stress
+Mendeley_Broiler_Winter,31.4,65.5,2.1,29.58,Heat Stress
+Mendeley_Broiler_Winter,31.0,65.2,3.1,29.21,Heat Stress
+Mendeley_Broiler_Winter,31.9,59.1,3.0,29.68,Heat Stress
+Mendeley_Broiler_Winter,31.9,57.9,1.8,29.62,Heat Stress
+Mendeley_Broiler_Winter,31.0,60.5,3.3,28.97,Heat Stress
+Mendeley_Broiler_Winter,31.4,58.2,3.9,29.2,Heat Stress
+Mendeley_Broiler_Winter,31.2,55.3,4.5,28.87,Heat Stress
+Mendeley_Broiler_Winter,31.5,54.5,4.2,29.09,Heat Stress
+Mendeley_Broiler_Winter,31.9,58.3,4.5,29.64,Heat Stress
+Mendeley_Broiler_Winter,31.6,59.8,4.5,29.46,Heat Stress
+Mendeley_Broiler_Winter,31.1,56.5,4.4,28.85,Heat Stress
+Mendeley_Broiler_Winter,32.1,58.1,3.9,29.8,Heat Stress
+Mendeley_Broiler_Winter,31.1,55.5,4.8,28.8,Heat Stress
+Mendeley_Broiler_Winter,30.6,58.2,3.1,28.5,Heat Stress
+Mendeley_Broiler_Winter,30.4,61.6,3.6,28.5,Heat Stress
+Mendeley_Broiler_Winter,30.1,59.8,2.8,28.14,Heat Stress
+Mendeley_Broiler_Winter,30.1,60.5,2.8,28.18,Heat Stress
+Mendeley_Broiler_Winter,30.9,60.9,2.2,28.9,Heat Stress
+Mendeley_Broiler_Winter,29.9,66.7,1.7,28.3,Heat Stress
+Mendeley_Broiler_Winter,31.4,67.2,2.0,29.67,Heat Stress
+Mendeley_Broiler_Winter,30.5,68.2,2.0,28.91,Heat Stress
+Mendeley_Broiler_Winter,30.0,64.9,2.0,28.3,Heat Stress
+Mendeley_Broiler_Winter,30.1,67.3,1.3,28.51,Heat Stress
+Mendeley_Broiler_Winter,30.1,61.5,1.6,28.23,Heat Stress
+Mendeley_Broiler_Winter,29.9,59.3,1.7,27.94,Heat Stress
+Mendeley_Broiler_Winter,30.7,63.9,2.2,28.88,Heat Stress
+Mendeley_Broiler_Winter,30.9,61.3,2.5,28.92,Heat Stress
+Mendeley_Broiler_Winter,30.6,59.2,2.4,28.55,Heat Stress
+Mendeley_Broiler_Winter,31.3,56.7,2.2,29.03,Heat Stress
+Mendeley_Broiler_Winter,31.5,56.1,2.9,29.17,Heat Stress
+Mendeley_Broiler_Winter,30.9,55.8,3.2,28.64,Heat Stress
+Mendeley_Broiler_Winter,31.2,55.2,4.1,28.87,Heat Stress
+Mendeley_Broiler_Winter,31.0,58.4,3.3,28.86,Heat Stress
+Mendeley_Broiler_Winter,30.9,54.0,4.0,28.55,Heat Stress
+Mendeley_Broiler_Winter,31.3,51.2,4.6,28.74,Heat Stress
+Mendeley_Broiler_Winter,31.5,53.2,5.6,29.02,Heat Stress
+Mendeley_Broiler_Winter,29.6,59.9,4.9,27.71,Heat Stress
+Mendeley_Broiler_Winter,30.1,61.0,3.5,28.2,Heat Stress
+Mendeley_Broiler_Winter,29.9,58.3,2.2,27.9,Heat Stress
+Mendeley_Broiler_Winter,30.1,60.4,2.5,28.17,Heat Stress
+Mendeley_Broiler_Winter,30.2,58.7,1.9,28.18,Heat Stress
+Mendeley_Broiler_Winter,29.6,60.4,1.8,27.73,Heat Stress
+Mendeley_Broiler_Winter,30.4,65.0,0.4,28.66,Heat Stress
+Mendeley_Broiler_Winter,30.5,59.3,0.8,28.47,Heat Stress
+Mendeley_Broiler_Winter,30.8,61.3,1.7,28.83,Heat Stress
+Mendeley_Broiler_Winter,31.7,58.8,1.4,29.49,Heat Stress
+Mendeley_Broiler_Winter,33.1,59.9,0.8,30.78,Heat Stress
+Mendeley_Broiler_Winter,30.9,57.2,2.1,28.71,Heat Stress
+Mendeley_Broiler_Winter,31.3,62.1,1.8,29.31,Heat Stress
+Mendeley_Broiler_Winter,31.5,58.7,1.1,29.31,Heat Stress
+Mendeley_Broiler_Winter,30.8,54.2,2.4,28.47,Heat Stress
+Mendeley_Broiler_Winter,31.1,54.4,2.7,28.74,Heat Stress
+Mendeley_Broiler_Winter,30.8,52.7,4.4,28.4,Heat Stress
+Mendeley_Broiler_Winter,31.3,56.3,4.6,29.01,Heat Stress
+Mendeley_Broiler_Winter,31.7,54.4,3.9,29.25,Heat Stress
+Mendeley_Broiler_Winter,32.1,49.7,3.8,29.34,Heat Stress
+Mendeley_Broiler_Winter,31.9,54.1,5.5,29.41,Heat Stress
+Mendeley_Broiler_Winter,32.3,52.4,5.1,29.66,Heat Stress
+Mendeley_Broiler_Winter,32.0,57.4,5.8,29.68,Heat Stress
+Mendeley_Broiler_Winter,33.0,55.1,5.6,30.41,Heat Stress
+Mendeley_Broiler_Winter,32.3,55.9,5.7,29.85,Heat Stress
+Mendeley_Broiler_Winter,31.7,58.1,5.4,29.45,Heat Stress
+Mendeley_Broiler_Winter,31.6,61.3,4.3,29.54,Heat Stress
+Mendeley_Broiler_Winter,30.4,58.5,4.3,28.34,Heat Stress
+Mendeley_Broiler_Winter,32.2,58.8,3.9,29.93,Heat Stress
+Mendeley_Broiler_Winter,30.5,60.1,3.1,28.51,Heat Stress
+Mendeley_Broiler_Winter,29.9,62.0,3.1,28.07,Heat Stress
+Mendeley_Broiler_Winter,30.1,64.5,3.4,28.37,Heat Stress
+Mendeley_Broiler_Winter,30.7,59.2,3.3,28.64,Heat Stress
+Mendeley_Broiler_Winter,30.1,59.6,2.6,28.13,Heat Stress
+Mendeley_Broiler_Winter,29.8,64.8,0.7,28.12,Heat Stress
+Mendeley_Broiler_Winter,29.6,62.6,1.1,27.84,Heat Stress
+Mendeley_Broiler_Winter,29.8,61.4,1.2,27.96,Heat Stress
+Mendeley_Broiler_Winter,29.8,64.9,1.2,28.12,Heat Stress
+Mendeley_Broiler_Winter,29.8,60.0,1.7,27.89,Heat Stress
+Mendeley_Broiler_Winter,30.2,61.7,1.1,28.32,Heat Stress
+Mendeley_Broiler_Winter,30.2,61.4,2.0,28.31,Heat Stress
+Mendeley_Broiler_Winter,30.2,57.6,2.1,28.12,Heat Stress
+Mendeley_Broiler_Winter,30.3,57.9,3.0,28.22,Heat Stress
+Mendeley_Broiler_Winter,29.9,53.7,3.4,27.68,Heat Stress
+Mendeley_Broiler_Winter,30.2,54.1,4.1,27.95,Heat Stress
+Mendeley_Broiler_Winter,31.0,57.3,4.4,28.8,Heat Stress
+Mendeley_Broiler_Winter,30.9,58.0,4.6,28.75,Heat Stress
+Mendeley_Broiler_Winter,31.4,50.4,4.6,28.79,Heat Stress
+Mendeley_Broiler_Winter,31.2,55.2,6.3,28.87,Heat Stress
+Mendeley_Broiler_Winter,31.4,56.0,5.1,29.08,Heat Stress
+Mendeley_Broiler_Winter,31.4,56.9,6.2,29.13,Heat Stress
+Mendeley_Broiler_Winter,30.8,57.9,6.5,28.66,Heat Stress
+Mendeley_Broiler_Winter,31.1,61.6,5.1,29.11,Heat Stress
+Mendeley_Broiler_Winter,30.7,59.3,5.4,28.64,Heat Stress
+Mendeley_Broiler_Winter,30.1,65.3,4.8,28.41,Heat Stress
+Mendeley_Broiler_Winter,30.8,65.9,4.6,29.07,Heat Stress
+Mendeley_Broiler_Winter,30.3,63.0,3.9,28.48,Heat Stress
+Mendeley_Broiler_Winter,30.6,63.4,3.5,28.76,Heat Stress
+Mendeley_Broiler_Winter,30.1,57.8,3.6,28.05,Heat Stress
+Mendeley_Broiler_Winter,29.9,62.5,3.0,28.1,Heat Stress
+Mendeley_Broiler_Winter,29.5,61.8,2.7,27.71,Heat Stress
+Mendeley_Broiler_Winter,29.7,58.4,2.3,27.73,Heat Stress
+Mendeley_Broiler_Winter,30.3,66.1,1.9,28.63,Heat Stress
+Mendeley_Broiler_Winter,29.9,61.7,2.1,28.06,Heat Stress
+Mendeley_Broiler_Winter,31.4,64.6,2.0,29.53,Heat Stress
+Mendeley_Broiler_Winter,30.0,63.6,1.8,28.24,Heat Stress
+Mendeley_Broiler_Winter,31.6,58.6,1.5,29.39,Heat Stress
+Mendeley_Broiler_Winter,30.6,52.3,2.1,28.2,Heat Stress
+Mendeley_Broiler_Winter,29.9,47.6,0.9,27.38,Heat Stress
+Mendeley_Broiler_Winter,29.3,46.8,1.9,26.84,Normal
+Mendeley_Broiler_Winter,30.1,46.4,1.9,27.49,Heat Stress
+Mendeley_Broiler_Winter,30.1,48.8,3.6,27.61,Heat Stress
+Mendeley_Broiler_Winter,30.2,46.5,3.0,27.58,Heat Stress
+Mendeley_Broiler_Winter,30.4,46.5,4.5,27.75,Heat Stress
+Mendeley_Broiler_Winter,31.1,44.3,4.7,28.22,Heat Stress
+Mendeley_Broiler_Winter,31.1,47.4,4.8,28.38,Heat Stress
+Mendeley_Broiler_Winter,30.2,47.6,4.7,27.63,Heat Stress
+Mendeley_Broiler_Winter,30.0,42.7,5.1,27.23,Heat Stress
+Mendeley_Broiler_Winter,30.0,46.2,5.4,27.4,Heat Stress
+Mendeley_Broiler_Winter,30.2,41.4,4.9,27.33,Heat Stress
+Mendeley_Broiler_Winter,29.7,48.0,5.5,27.23,Heat Stress
+Mendeley_Broiler_Winter,30.4,44.6,5.6,27.65,Heat Stress
+Mendeley_Broiler_Winter,28.2,46.9,5.1,25.93,Normal
+Mendeley_Broiler_Winter,27.8,51.7,5.0,25.79,Normal
+Mendeley_Broiler_Winter,28.0,47.0,4.8,25.77,Normal
+Mendeley_Broiler_Winter,29.6,45.9,3.8,27.05,Heat Stress
+Mendeley_Broiler_Winter,29.2,44.9,4.1,26.67,Normal
+Mendeley_Broiler_Winter,29.1,45.8,3.5,26.63,Normal
+Mendeley_Broiler_Winter,29.2,50.6,2.2,26.93,Normal
+Mendeley_Broiler_Winter,29.0,59.7,1.7,27.18,Heat Stress
+Mendeley_Broiler_Winter,29.4,50.9,2.4,27.12,Heat Stress
+Mendeley_Broiler_Winter,28.5,53.0,2.0,26.45,Normal
+Mendeley_Broiler_Winter,29.6,53.2,1.5,27.39,Heat Stress
+Mendeley_Broiler_Winter,29.6,51.0,2.1,27.29,Heat Stress
+Mendeley_Broiler_Winter,29.3,46.5,2.3,26.83,Normal
+Mendeley_Broiler_Winter,30.0,49.4,2.1,27.55,Heat Stress
+Mendeley_Broiler_Winter,29.9,50.3,1.8,27.51,Heat Stress
+Mendeley_Broiler_Winter,29.9,49.2,1.8,27.46,Heat Stress
+Mendeley_Broiler_Winter,29.4,45.2,3.6,26.85,Normal
+Mendeley_Broiler_Winter,29.5,45.9,5.0,26.97,Normal
+Mendeley_Broiler_Winter,29.7,49.9,4.0,27.32,Heat Stress
+Mendeley_Broiler_Winter,30.5,40.7,4.2,27.54,Heat Stress
+Mendeley_Broiler_Winter,30.1,47.2,4.6,27.53,Heat Stress
+Mendeley_Broiler_Winter,30.4,48.8,5.0,27.86,Heat Stress
+Mendeley_Broiler_Winter,30.3,47.7,5.8,27.72,Heat Stress
+Mendeley_Broiler_Winter,30.5,44.7,5.5,27.74,Heat Stress
+Mendeley_Broiler_Winter,29.8,42.2,5.4,27.04,Heat Stress
+Mendeley_Broiler_Winter,30.5,45.9,5.8,27.8,Heat Stress
+Mendeley_Broiler_Winter,32.3,50.2,5.4,29.54,Heat Stress
+Mendeley_Broiler_Winter,30.0,50.8,5.6,27.62,Heat Stress
+Mendeley_Broiler_Winter,29.9,51.3,4.8,27.56,Heat Stress
+Mendeley_Broiler_Winter,29.3,50.9,4.2,27.03,Heat Stress
+Mendeley_Broiler_Winter,29.4,49.5,3.7,27.05,Heat Stress
+Mendeley_Broiler_Winter,28.5,52.8,2.4,26.44,Normal
+Mendeley_Broiler_Winter,28.1,54.5,2.7,26.17,Normal
+Mendeley_Broiler_Winter,28.4,51.2,3.3,26.28,Normal
+Mendeley_Broiler_Winter,29.0,50.5,2.7,26.76,Normal
+Mendeley_Broiler_Winter,29.0,52.4,3.0,26.85,Normal
+Mendeley_Broiler_Winter,28.6,52.4,3.0,26.5,Normal
+Mendeley_Broiler_Winter,28.5,52.0,2.3,26.4,Normal
+Mendeley_Broiler_Winter,28.2,48.0,1.8,25.98,Normal
+Mendeley_Broiler_Winter,28.6,51.7,1.5,26.47,Normal
+Mendeley_Broiler_Winter,28.8,46.3,1.6,26.4,Normal
+Mendeley_Broiler_Winter,29.7,51.7,2.1,27.41,Heat Stress
+Mendeley_Broiler_Winter,29.8,48.4,3.8,27.34,Heat Stress
+Mendeley_Broiler_Winter,28.7,49.0,2.8,26.44,Normal
+Mendeley_Broiler_Winter,29.3,48.0,3.6,26.9,Normal
+Mendeley_Broiler_Winter,30.5,45.1,3.7,27.76,Heat Stress
+Mendeley_Broiler_Winter,29.0,48.4,4.2,26.66,Normal
+Mendeley_Broiler_Winter,29.7,48.7,4.2,27.27,Heat Stress
+Mendeley_Broiler_Winter,29.4,51.4,6.4,27.14,Heat Stress
+Mendeley_Broiler_Winter,29.8,48.4,5.4,27.34,Heat Stress
+Mendeley_Broiler_Winter,30.6,48.0,6.2,27.99,Heat Stress
+Mendeley_Broiler_Winter,30.7,45.3,6.2,27.94,Heat Stress
+Mendeley_Broiler_Winter,29.5,45.6,5.3,26.95,Normal
+Mendeley_Broiler_Winter,30.5,48.7,5.3,27.94,Heat Stress
+Mendeley_Broiler_Winter,29.9,46.8,5.6,27.34,Heat Stress
+Mendeley_Broiler_Winter,29.7,46.5,5.5,27.16,Heat Stress
+Mendeley_Broiler_Winter,29.3,42.4,5.8,26.64,Normal
+Mendeley_Broiler_Winter,29.6,45.2,5.0,27.02,Heat Stress
+Mendeley_Broiler_Winter,29.7,48.1,5.7,27.24,Heat Stress
+Mendeley_Broiler_Winter,28.3,47.4,5.7,26.03,Normal
+Mendeley_Broiler_Winter,27.3,49.0,3.9,25.26,Normal
+Mendeley_Broiler_Winter,28.5,52.6,3.6,26.43,Normal
+Mendeley_Broiler_Winter,28.9,53.5,2.9,26.81,Normal
+Mendeley_Broiler_Winter,28.8,50.6,2.4,26.59,Normal
+Mendeley_Broiler_Winter,29.5,51.0,2.5,27.21,Heat Stress
+Mendeley_Broiler_Winter,28.7,51.3,2.4,26.54,Normal
+Mendeley_Broiler_Winter,28.7,49.3,2.5,26.45,Normal
+Mendeley_Broiler_Winter,28.9,52.9,2.5,26.78,Normal
+Mendeley_Broiler_Winter,28.3,49.9,1.7,26.14,Normal
+Mendeley_Broiler_Winter,28.1,52.6,2.7,26.09,Normal
+Mendeley_Broiler_Winter,28.0,51.6,2.9,25.96,Normal
+Mendeley_Broiler_Winter,29.0,49.7,1.8,26.72,Normal
+Mendeley_Broiler_Winter,28.8,48.0,3.0,26.48,Normal
+Mendeley_Broiler_Winter,28.9,51.2,2.5,26.71,Normal
+Mendeley_Broiler_Winter,29.0,53.6,4.6,26.9,Normal
+Mendeley_Broiler_Winter,29.4,46.3,4.4,26.9,Normal
+Mendeley_Broiler_Winter,30.1,43.8,5.8,27.36,Heat Stress
+Mendeley_Broiler_Winter,29.9,46.5,6.2,27.33,Heat Stress
+Mendeley_Broiler_Winter,29.4,44.5,6.3,26.82,Normal
+Mendeley_Broiler_Winter,29.8,47.0,6.4,27.27,Heat Stress
+Mendeley_Broiler_Winter,29.3,53.2,6.2,27.14,Heat Stress
+Mendeley_Broiler_Winter,29.6,49.9,6.6,27.24,Heat Stress
+Mendeley_Broiler_Winter,29.1,54.5,5.9,27.03,Heat Stress
+Mendeley_Broiler_Winter,29.0,48.1,6.7,26.65,Normal
+Mendeley_Broiler_Winter,27.8,50.0,6.0,25.72,Normal
+Mendeley_Broiler_Winter,28.3,51.1,5.1,26.19,Normal
+Mendeley_Broiler_Winter,28.2,48.3,4.4,25.99,Normal
+Mendeley_Broiler_Winter,28.9,50.5,4.4,26.67,Normal
+Mendeley_Broiler_Winter,26.0,54.2,5.4,24.35,Normal
+Mendeley_Broiler_Winter,26.1,53.2,5.5,24.4,Normal
+Mendeley_Broiler_Winter,26.4,57.5,4.6,24.82,Normal
+Mendeley_Broiler_Winter,27.9,51.4,2.6,25.87,Normal
+Mendeley_Broiler_Winter,28.7,51.8,2.1,26.56,Normal
+Mendeley_Broiler_Winter,27.7,55.0,1.8,25.84,Normal
+Mendeley_Broiler_Winter,28.2,50.3,2.8,26.07,Normal
+Mendeley_Broiler_Winter,27.9,51.3,2.2,25.86,Normal
+Mendeley_Broiler_Winter,28.2,51.3,1.7,26.12,Normal
+Mendeley_Broiler_Winter,28.1,51.7,3.4,26.05,Normal
+Mendeley_Broiler_Winter,27.3,50.3,3.0,25.31,Normal
+Mendeley_Broiler_Winter,28.0,45.2,3.8,25.69,Normal
+Mendeley_Broiler_Winter,28.2,47.2,4.0,25.94,Normal
+Mendeley_Broiler_Winter,28.7,48.3,4.7,26.41,Normal
+Mendeley_Broiler_Winter,28.5,50.0,3.9,26.31,Normal
+Mendeley_Broiler_Winter,29.3,49.3,4.7,26.96,Normal
+Mendeley_Broiler_Winter,29.5,47.5,5.3,27.04,Heat Stress
+Mendeley_Broiler_Winter,29.4,45.7,6.0,26.88,Normal
+Mendeley_Broiler_Winter,29.4,43.5,5.2,26.77,Normal
+Mendeley_Broiler_Winter,29.4,42.2,5.9,26.71,Normal
+Mendeley_Broiler_Winter,29.5,46.7,6.7,27.01,Heat Stress
+Mendeley_Broiler_Winter,29.5,43.7,6.5,26.86,Normal
+Mendeley_Broiler_Winter,29.6,50.7,5.8,27.28,Heat Stress
+Mendeley_Broiler_Winter,29.0,47.1,6.1,26.61,Normal
+Mendeley_Broiler_Winter,29.1,44.1,5.6,26.55,Normal
+Mendeley_Broiler_Winter,29.4,49.2,5.1,27.04,Heat Stress
+Mendeley_Broiler_Winter,28.8,46.9,4.3,26.43,Normal
+Mendeley_Broiler_Winter,28.5,49.2,4.7,26.28,Normal
+Mendeley_Broiler_Winter,27.4,50.4,4.3,25.4,Normal
+Mendeley_Broiler_Winter,28.2,48.4,4.4,25.99,Normal
+Mendeley_Broiler_Winter,27.5,48.2,3.4,25.4,Normal
+Mendeley_Broiler_Winter,28.0,49.7,3.2,25.88,Normal
+Mendeley_Broiler_Winter,27.9,46.8,1.3,25.67,Normal
+Mendeley_Broiler_Winter,28.4,50.6,2.3,26.26,Normal
+Mendeley_Broiler_Winter,27.8,47.0,2.1,25.6,Normal
+Mendeley_Broiler_Winter,26.9,45.7,1.8,24.8,Normal
+Mendeley_Broiler_Winter,27.4,50.7,2.7,25.41,Normal
+Mendeley_Broiler_Winter,28.5,51.6,3.4,26.38,Normal
+Mendeley_Broiler_Winter,27.5,50.8,4.2,25.5,Normal
+Mendeley_Broiler_Winter,28.3,46.4,4.1,25.99,Normal
+Mendeley_Broiler_Winter,28.2,47.2,5.2,25.94,Normal
+Mendeley_Broiler_Winter,28.3,41.4,5.6,25.77,Normal
+Mendeley_Broiler_Winter,27.6,39.4,5.6,25.12,Normal
+Mendeley_Broiler_Winter,29.3,39.7,5.8,26.51,Normal
+Mendeley_Broiler_Winter,29.3,40.2,5.6,26.54,Normal
+Mendeley_Broiler_Winter,28.9,30.5,6.6,25.78,Normal
+Mendeley_Broiler_Winter,28.2,41.4,5.1,25.69,Normal
+Mendeley_Broiler_Winter,29.0,46.0,6.5,26.56,Normal
+Mendeley_Broiler_Winter,28.9,43.2,6.6,26.35,Normal
+Mendeley_Broiler_Winter,28.7,43.1,5.8,26.18,Normal
+Mendeley_Broiler_Winter,28.7,47.0,5.2,26.35,Normal
+Mendeley_Broiler_Winter,28.2,47.2,6.1,25.94,Normal
+Mendeley_Broiler_Winter,27.3,51.4,5.6,25.36,Normal
+Mendeley_Broiler_Winter,28.0,53.6,4.7,26.04,Normal
+Mendeley_Broiler_Winter,27.6,49.4,4.1,25.53,Normal
+Mendeley_Broiler_Winter,27.3,48.1,3.6,25.22,Normal
+Mendeley_Broiler_Winter,27.3,49.5,2.6,25.28,Normal
+Mendeley_Broiler_Winter,27.1,49.3,2.9,25.1,Normal
+Mendeley_Broiler_Winter,27.6,49.7,2.8,25.54,Normal
+Mendeley_Broiler_Winter,26.6,54.6,1.5,24.88,Normal
+Mendeley_Broiler_Winter,26.9,57.0,3.0,25.23,Normal
+Mendeley_Broiler_Winter,28.9,52.1,2.6,26.75,Normal
+Mendeley_Broiler_Winter,27.7,57.8,2.8,25.96,Normal
+Mendeley_Broiler_Winter,28.1,53.0,3.3,26.1,Normal
+Mendeley_Broiler_Winter,27.6,49.6,3.4,25.54,Normal
+Mendeley_Broiler_Winter,27.9,49.2,4.2,25.77,Normal
+Mendeley_Broiler_Winter,27.9,48.4,3.7,25.74,Normal
+Mendeley_Broiler_Winter,28.3,45.4,4.2,25.95,Normal
+Mendeley_Broiler_Winter,26.8,49.1,4.7,24.84,Normal
+Mendeley_Broiler_Winter,26.0,45.1,5.1,24.03,Normal
+Mendeley_Broiler_Winter,26.0,42.4,4.5,23.93,Normal
+Mendeley_Broiler_Winter,27.6,43.4,6.1,25.28,Normal
+Mendeley_Broiler_Winter,25.6,43.4,6.5,23.63,Normal
+Mendeley_Broiler_Winter,25.9,46.3,6.8,23.99,Normal
+Mendeley_Broiler_Winter,28.3,43.7,6.9,25.87,Normal
+Mendeley_Broiler_Winter,28.8,49.9,7.2,26.56,Normal
+Mendeley_Broiler_Winter,28.7,44.2,6.3,26.23,Normal
+Mendeley_Broiler_Winter,28.0,48.0,6.8,25.81,Normal
+Mendeley_Broiler_Winter,27.6,50.3,6.6,25.57,Normal
+Mendeley_Broiler_Winter,26.9,51.4,6.1,25.02,Normal
+Mendeley_Broiler_Winter,27.5,52.3,6.2,25.56,Normal
+Mendeley_Broiler_Winter,28.0,50.0,6.0,25.89,Normal
+Mendeley_Broiler_Winter,26.6,48.2,5.5,24.64,Normal
+Mendeley_Broiler_Winter,27.6,54.9,5.2,25.75,Normal
+Mendeley_Broiler_Winter,26.4,54.3,4.2,24.7,Normal
+Mendeley_Broiler_Winter,26.6,53.0,3.4,24.82,Normal
+Mendeley_Broiler_Winter,26.3,56.7,4.3,24.7,Normal
+Mendeley_Broiler_Winter,26.9,57.5,3.2,25.25,Normal
+Mendeley_Broiler_Winter,27.4,52.8,2.6,25.5,Normal
+Mendeley_Broiler_Winter,27.0,50.5,3.7,25.07,Normal
+Mendeley_Broiler_Winter,26.7,52.1,3.7,24.87,Normal
+Mendeley_Broiler_Winter,27.0,51.4,3.2,25.1,Normal
+Mendeley_Broiler_Winter,27.2,50.4,3.5,25.23,Normal
+Mendeley_Broiler_Winter,27.5,52.5,3.3,25.57,Normal
+Mendeley_Broiler_Winter,27.0,51.9,4.1,25.12,Normal
+Mendeley_Broiler_Winter,27.5,50.5,5.5,25.49,Normal
+Mendeley_Broiler_Winter,27.9,47.1,5.1,25.69,Normal
+Mendeley_Broiler_Winter,27.3,46.9,5.8,25.18,Normal
+Mendeley_Broiler_Winter,27.5,48.0,5.9,25.39,Normal
+Mendeley_Broiler_Winter,27.6,51.2,5.9,25.6,Normal
+Mendeley_Broiler_Winter,28.0,43.7,6.7,25.63,Normal
+Mendeley_Broiler_Winter,27.9,45.0,7.0,25.6,Normal
+Mendeley_Broiler_Winter,26.5,41.4,7.6,24.3,Normal
+Mendeley_Broiler_Winter,26.0,46.0,9.0,24.06,Normal
+Mendeley_Broiler_Winter,27.1,48.4,6.0,25.07,Normal
+Mendeley_Broiler_Winter,27.4,47.9,6.2,25.3,Normal
+Mendeley_Broiler_Winter,27.2,50.1,5.3,25.22,Normal
+Mendeley_Broiler_Winter,26.3,52.3,4.3,24.54,Normal
+Mendeley_Broiler_Winter,27.2,51.7,4.1,25.28,Normal
+Mendeley_Broiler_Winter,26.5,49.5,3.7,24.61,Normal
+Mendeley_Broiler_Winter,26.4,53.2,3.8,24.66,Normal
+Mendeley_Broiler_Winter,27.2,52.7,2.9,25.32,Normal
+Mendeley_Broiler_Winter,27.3,53.7,3.4,25.45,Normal
+Mendeley_Broiler_Winter,27.4,54.6,2.5,25.57,Normal
+Mendeley_Broiler_Winter,26.4,52.7,2.7,24.64,Normal
+Mendeley_Broiler_Winter,26.2,51.2,3.9,24.41,Normal
+Mendeley_Broiler_Winter,26.9,51.6,3.3,25.02,Normal
+Mendeley_Broiler_Winter,26.7,49.7,4.3,24.78,Normal
+Mendeley_Broiler_Winter,26.8,49.7,4.6,24.87,Normal
+Mendeley_Broiler_Winter,27.0,48.3,4.8,24.98,Normal
+Mendeley_Broiler_Winter,27.3,43.4,5.4,25.04,Normal
+Mendeley_Broiler_Winter,27.5,48.6,5.5,25.41,Normal
+Mendeley_Broiler_Winter,27.8,42.8,5.6,25.42,Normal
+Mendeley_Broiler_Winter,26.9,43.7,6.3,24.72,Normal
+Mendeley_Broiler_Winter,27.7,46.4,6.3,25.49,Normal
+Mendeley_Broiler_Winter,27.2,48.2,6.5,25.14,Normal
+Mendeley_Broiler_Winter,27.8,49.3,7.0,25.69,Normal
+Mendeley_Broiler_Winter,27.8,44.7,7.0,25.5,Normal
+Mendeley_Broiler_Winter,27.4,46.8,6.4,25.26,Normal
+Mendeley_Broiler_Winter,27.4,49.9,6.5,25.38,Normal
+Mendeley_Broiler_Winter,27.5,46.1,6.7,25.31,Normal
+Mendeley_Broiler_Winter,26.4,53.5,6.5,24.67,Normal
+Mendeley_Broiler_Winter,27.0,47.9,6.4,24.96,Normal
+Mendeley_Broiler_Winter,26.1,43.0,6.0,24.03,Normal
+Mendeley_Broiler_Winter,26.7,42.3,5.7,24.5,Normal
+Mendeley_Broiler_Winter,26.9,52.6,4.3,25.06,Normal
+Mendeley_Broiler_Winter,26.2,52.6,5.2,24.47,Normal
+Mendeley_Broiler_Winter,26.1,52.0,3.3,24.36,Normal
+Mendeley_Broiler_Winter,26.3,57.2,3.8,24.72,Normal
+Mendeley_Broiler_Winter,26.4,52.9,3.1,24.65,Normal
+Mendeley_Broiler_Winter,26.1,54.7,4.0,24.46,Normal
+Mendeley_Broiler_Winter,26.2,52.4,3.8,24.46,Normal
+Mendeley_Broiler_Winter,26.3,54.3,3.2,24.61,Normal
+Mendeley_Broiler_Winter,26.1,53.6,3.0,24.42,Normal
+Mendeley_Broiler_Winter,26.9,52.2,3.4,25.05,Normal
+Mendeley_Broiler_Winter,26.8,49.9,3.1,24.87,Normal
+Mendeley_Broiler_Winter,26.3,48.0,2.9,24.38,Normal
+Mendeley_Broiler_Winter,25.9,46.3,3.3,23.99,Normal
+Mendeley_Broiler_Winter,26.7,43.8,3.8,24.56,Normal
+Mendeley_Broiler_Winter,25.9,45.6,5.5,23.96,Normal
+Mendeley_Broiler_Winter,27.2,46.2,6.2,25.07,Normal
+Mendeley_Broiler_Winter,27.5,41.6,7.9,25.13,Normal
+Mendeley_Broiler_Winter,27.3,42.6,11.7,25.0,Normal
+Mendeley_Broiler_Winter,26.9,39.3,13.8,24.55,Normal
+Mendeley_Broiler_Winter,26.6,45.8,12.5,24.55,Normal
+Mendeley_Broiler_Winter,27.2,40.8,9.3,24.85,Normal
+Mendeley_Broiler_Winter,27.2,44.1,7.9,24.98,Normal
+Mendeley_Broiler_Winter,26.9,44.2,7.2,24.74,Normal
+Mendeley_Broiler_Winter,27.3,44.2,6.1,25.07,Normal
+Mendeley_Broiler_Winter,26.3,49.3,5.8,24.43,Normal
+Mendeley_Broiler_Winter,26.6,50.6,6.9,24.73,Normal
+Mendeley_Broiler_Winter,26.4,50.5,5.5,24.56,Normal
+Mendeley_Broiler_Winter,26.2,48.5,4.6,24.32,Normal
+Mendeley_Broiler_Winter,25.0,51.4,4.6,23.4,Normal
+Mendeley_Broiler_Winter,25.1,49.5,3.7,23.42,Normal
+Mendeley_Broiler_Winter,25.7,45.2,3.4,23.78,Normal
+Mendeley_Broiler_Winter,25.3,51.9,3.1,23.67,Normal
+Mendeley_Broiler_Winter,26.7,49.7,3.1,24.78,Normal
+Mendeley_Broiler_Winter,25.3,51.7,3.6,23.67,Normal
+Mendeley_Broiler_Winter,25.7,50.0,3.1,23.95,Normal
+Mendeley_Broiler_Winter,25.4,50.4,3.6,23.71,Normal
+Mendeley_Broiler_Winter,25.5,50.4,4.4,23.79,Normal
+Mendeley_Broiler_Winter,26.1,44.5,5.9,24.09,Normal
+Mendeley_Broiler_Winter,26.5,39.2,4.0,24.22,Normal
+Mendeley_Broiler_Winter,26.4,43.6,6.5,24.3,Normal
+Mendeley_Broiler_Winter,26.4,40.7,6.1,24.19,Normal
+Mendeley_Broiler_Winter,27.2,46.1,6.6,25.06,Normal
+Mendeley_Broiler_Winter,26.9,44.4,6.8,24.75,Normal
+Mendeley_Broiler_Winter,26.7,44.3,7.7,24.58,Normal
+Mendeley_Broiler_Winter,26.0,44.7,7.1,24.01,Normal
+Mendeley_Broiler_Winter,26.4,50.3,7.0,24.55,Normal
+Mendeley_Broiler_Winter,26.1,55.8,6.8,24.5,Normal
+Mendeley_Broiler_Winter,26.5,53.8,5.8,24.77,Normal
+Mendeley_Broiler_Winter,25.6,50.7,5.9,23.89,Normal
+Mendeley_Broiler_Winter,26.0,54.1,6.2,24.35,Normal
+Mendeley_Broiler_Winter,25.3,52.9,5.4,23.71,Normal
+Mendeley_Broiler_Winter,25.5,48.0,4.3,23.71,Normal
+Mendeley_Broiler_Winter,25.6,51.4,5.2,23.91,Normal
+Mendeley_Broiler_Winter,24.9,53.4,3.9,23.38,Normal
+Mendeley_Broiler_Winter,24.6,53.5,3.6,23.13,Normal
+Mendeley_Broiler_Winter,24.6,49.6,3.7,23.01,Normal
+Mendeley_Broiler_Winter,25.1,52.9,4.1,23.54,Normal
+Mendeley_Broiler_Winter,24.7,51.4,3.8,23.15,Normal
+Mendeley_Broiler_Winter,24.7,59.1,3.7,23.39,Normal
+Mendeley_Broiler_Winter,24.6,60.5,3.6,23.35,Normal
+Mendeley_Broiler_Winter,24.5,60.3,3.8,23.26,Normal
+Mendeley_Broiler_Winter,24.5,54.3,4.3,23.07,Normal
+Mendeley_Broiler_Winter,25.3,57.6,5.2,23.87,Normal
+Mendeley_Broiler_Winter,25.9,52.7,4.6,24.21,Normal
+Mendeley_Broiler_Winter,25.5,47.1,4.9,23.68,Normal
+Mendeley_Broiler_Winter,26.1,47.8,5.9,24.21,Normal
+Mendeley_Broiler_Winter,26.1,45.2,6.2,24.11,Normal
+Mendeley_Broiler_Winter,26.0,47.4,6.3,24.11,Normal
+Mendeley_Broiler_Winter,24.8,44.7,6.9,23.02,Normal
+Mendeley_Broiler_Winter,25.8,43.1,6.4,23.79,Normal
+Mendeley_Broiler_Winter,26.9,46.6,7.2,24.83,Normal
+Mendeley_Broiler_Winter,26.5,49.2,7.3,24.59,Normal
+Mendeley_Broiler_Winter,26.4,45.1,7.2,24.36,Normal
+Mendeley_Broiler_Winter,26.2,45.7,6.8,24.21,Normal
+Mendeley_Broiler_Winter,25.5,48.5,7.1,23.73,Normal
+Mendeley_Broiler_Winter,25.5,51.4,6.6,23.83,Normal
+Mendeley_Broiler_Winter,23.4,45.0,4.9,21.87,Normal
+Mendeley_Broiler_Winter,24.0,53.1,5.3,22.6,Normal
+Mendeley_Broiler_Winter,25.0,51.6,5.4,23.41,Normal
+Mendeley_Broiler_Winter,24.2,53.1,4.4,22.78,Normal
+Mendeley_Broiler_Winter,24.7,52.5,4.2,23.18,Normal
+Mendeley_Broiler_Winter,24.8,56.0,3.3,23.38,Normal
+Mendeley_Broiler_Winter,24.5,55.5,3.9,23.11,Normal
+Mendeley_Broiler_Winter,25.6,53.1,4.5,23.97,Normal
+Mendeley_Broiler_Winter,25.5,54.1,3.9,23.92,Normal
+Mendeley_Broiler_Winter,25.3,56.3,2.5,23.82,Normal
+Mendeley_Broiler_Winter,25.3,53.9,2.8,23.74,Normal
+Mendeley_Broiler_Winter,24.8,54.3,3.4,23.33,Normal
+Mendeley_Broiler_Winter,26.0,54.7,4.5,24.37,Normal
+Mendeley_Broiler_Winter,25.4,56.1,4.8,23.9,Normal
+Mendeley_Broiler_Winter,26.4,54.7,5.6,24.71,Normal
+Mendeley_Broiler_Winter,26.3,48.6,5.6,24.4,Normal
+Mendeley_Broiler_Winter,26.5,46.5,6.1,24.49,Normal
+Mendeley_Broiler_Winter,26.0,48.1,6.1,24.13,Normal
+Mendeley_Broiler_Winter,25.6,49.3,6.8,23.84,Normal
+Mendeley_Broiler_Winter,26.1,47.8,6.5,24.21,Normal
+Mendeley_Broiler_Winter,25.7,50.6,7.4,23.97,Normal
+Mendeley_Broiler_Winter,25.5,50.8,7.7,23.81,Normal
+Mendeley_Broiler_Winter,26.1,51.1,7.6,24.33,Normal
+Mendeley_Broiler_Winter,25.9,51.2,7.7,24.16,Normal
+Mendeley_Broiler_Winter,25.6,52.6,7.6,23.95,Normal
+Mendeley_Broiler_Winter,25.1,49.1,7.2,23.41,Normal
+Mendeley_Broiler_Winter,24.7,48.1,5.4,23.04,Normal
+Mendeley_Broiler_Winter,24.6,53.7,5.2,23.14,Normal
+Mendeley_Broiler_Winter,24.8,56.5,4.9,23.4,Normal
+Mendeley_Broiler_Winter,24.5,49.6,4.8,22.92,Normal
+Mendeley_Broiler_Winter,22.9,51.5,6.3,21.62,Normal
+Mendeley_Broiler_Winter,22.5,53.1,4.9,21.32,Normal
+Mendeley_Broiler_Winter,22.1,57.3,5.5,21.08,Normal
+Mendeley_Broiler_Winter,23.4,54.4,5.1,22.13,Normal
+Mendeley_Broiler_Winter,24.4,52.8,3.5,22.94,Normal
+Mendeley_Broiler_Winter,23.8,57.7,3.8,22.57,Normal
+Mendeley_Broiler_Winter,24.2,49.0,3.3,22.65,Normal
+Mendeley_Broiler_Winter,24.4,47.0,4.4,22.76,Normal
+Mendeley_Broiler_Winter,24.4,42.1,4.8,22.61,Normal
+Mendeley_Broiler_Winter,25.1,48.6,5.9,23.4,Normal
+Mendeley_Broiler_Winter,25.2,46.4,4.8,23.41,Normal
+Mendeley_Broiler_Winter,25.5,44.3,5.5,23.58,Normal
+Mendeley_Broiler_Winter,25.8,49.2,6.5,24.0,Normal
+Mendeley_Broiler_Winter,25.5,50.8,6.9,23.81,Normal
+Mendeley_Broiler_Winter,25.3,44.2,7.1,23.41,Normal
+Mendeley_Broiler_Winter,25.7,46.9,8.0,23.84,Normal
+Mendeley_Broiler_Winter,25.8,45.2,8.6,23.86,Normal
+Mendeley_Broiler_Winter,25.5,46.5,8.0,23.66,Normal
+Mendeley_Broiler_Winter,25.7,45.8,7.4,23.8,Normal
+Mendeley_Broiler_Winter,25.4,50.9,8.1,23.73,Normal
+Mendeley_Broiler_Winter,24.5,54.1,8.0,23.06,Normal
+Mendeley_Broiler_Winter,24.0,51.5,6.8,22.56,Normal
+Mendeley_Broiler_Winter,24.4,48.5,5.9,22.8,Normal
+Mendeley_Broiler_Winter,24.2,50.5,5.7,22.7,Normal
+Mendeley_Broiler_Winter,24.4,55.0,6.2,23.0,Normal
+Mendeley_Broiler_Winter,23.4,53.5,4.8,22.1,Normal
+Mendeley_Broiler_Winter,23.3,52.4,5.1,21.99,Normal
+Mendeley_Broiler_Winter,24.1,52.1,4.0,22.66,Normal
+Mendeley_Broiler_Winter,24.1,48.5,4.0,22.55,Normal
+Mendeley_Broiler_Winter,23.8,54.4,3.8,22.47,Normal
+Mendeley_Broiler_Winter,24.5,50.2,3.9,22.94,Normal
+Mendeley_Broiler_Winter,24.4,51.9,4.1,22.91,Normal
+Mendeley_Broiler_Winter,23.4,50.3,4.1,22.01,Normal
+Mendeley_Broiler_Winter,23.7,47.3,4.2,22.18,Normal
+Mendeley_Broiler_Winter,23.8,46.5,4.6,22.24,Normal
+Mendeley_Broiler_Winter,24.2,47.3,5.3,22.6,Normal
+Mendeley_Broiler_Winter,24.8,44.9,5.7,23.02,Normal
+Mendeley_Broiler_Winter,25.6,41.4,6.4,23.57,Normal
+Mendeley_Broiler_Winter,25.0,45.1,7.0,23.2,Normal
+Mendeley_Broiler_Winter,26.0,45.8,8.2,24.05,Normal
+Mendeley_Broiler_Winter,25.8,43.4,7.2,23.8,Normal
+Mendeley_Broiler_Winter,25.9,44.8,7.6,23.93,Normal
+Mendeley_Broiler_Winter,24.9,44.1,8.0,23.08,Normal
+Mendeley_Broiler_Winter,25.7,48.3,8.8,23.89,Normal
+Mendeley_Broiler_Winter,25.6,45.6,7.8,23.71,Normal
+Mendeley_Broiler_Winter,25.8,48.7,7.7,23.99,Normal
+Mendeley_Broiler_Winter,25.1,43.9,7.2,23.24,Normal
+Mendeley_Broiler_Winter,24.6,51.7,6.9,23.07,Normal
+Mendeley_Broiler_Winter,24.8,50.4,7.0,23.2,Normal
+Mendeley_Broiler_Winter,24.5,52.0,6.5,23.0,Normal
+Mendeley_Broiler_Winter,24.1,50.9,6.1,22.62,Normal
+Mendeley_Broiler_Winter,23.3,54.6,6.3,22.05,Normal
+Mendeley_Broiler_Winter,24.2,51.7,11.0,22.73,Normal
+Mendeley_Broiler_Winter,24.6,51.4,20.1,23.06,Stres Amonia
+Mendeley_Broiler_Winter,24.4,50.0,16.7,22.85,Normal
+Mendeley_Broiler_Winter,24.3,51.3,6.1,22.81,Normal
+Mendeley_Broiler_Winter,24.2,50.8,5.0,22.71,Normal
+Mendeley_Broiler_Winter,24.6,50.3,4.1,23.03,Normal
+Mendeley_Broiler_Winter,24.9,49.0,4.6,23.24,Normal
+Mendeley_Broiler_Winter,23.8,46.3,3.6,22.24,Normal
+Mendeley_Broiler_Winter,24.2,45.3,4.9,22.54,Normal
+Mendeley_Broiler_Winter,24.9,54.3,5.3,23.41,Normal
+Mendeley_Broiler_Winter,24.7,49.3,6.2,23.08,Normal
+Mendeley_Broiler_Winter,25.1,48.7,5.9,23.4,Normal
+Mendeley_Broiler_Winter,25.1,44.0,6.3,23.24,Normal
+Mendeley_Broiler_Winter,24.9,50.3,7.4,23.28,Normal
+Mendeley_Broiler_Winter,24.9,40.5,7.4,22.96,Normal
+Mendeley_Broiler_Winter,25.1,45.0,8.0,23.28,Normal
+Mendeley_Broiler_Winter,24.4,44.7,7.9,22.69,Normal
+Mendeley_Broiler_Winter,25.0,47.2,8.2,23.26,Normal
+Mendeley_Broiler_Winter,24.7,45.3,7.4,22.95,Normal
+Mendeley_Broiler_Winter,24.6,42.0,8.6,22.77,Normal
+Mendeley_Broiler_Winter,24.5,50.3,7.8,22.94,Normal
+Mendeley_Broiler_Winter,24.7,52.6,6.5,23.19,Normal
+Mendeley_Broiler_Winter,23.5,52.0,6.6,22.15,Normal
+Mendeley_Broiler_Winter,22.8,52.2,6.2,21.56,Normal
+Mendeley_Broiler_Winter,23.7,52.8,4.9,22.34,Normal
+Mendeley_Broiler_Winter,23.9,52.9,5.4,22.51,Normal
+Mendeley_Broiler_Winter,23.6,55.0,4.7,22.32,Normal
+Mendeley_Broiler_Winter,23.5,54.4,5.0,22.21,Normal
+Mendeley_Broiler_Winter,23.2,54.3,4.2,21.95,Normal
+Mendeley_Broiler_Winter,23.4,51.0,4.8,22.03,Normal
+Mendeley_Broiler_Winter,23.9,49.6,3.9,22.42,Normal
+Mendeley_Broiler_Winter,23.0,49.5,4.4,21.65,Normal
+Mendeley_Broiler_Winter,23.7,52.4,5.0,22.33,Normal
+Mendeley_Broiler_Winter,24.0,51.5,5.4,22.56,Normal
+Mendeley_Broiler_Winter,24.0,48.5,5.6,22.47,Normal
+Mendeley_Broiler_Winter,24.5,47.3,6.0,22.85,Normal
+Mendeley_Broiler_Winter,24.5,50.6,5.8,22.95,Normal
+Mendeley_Broiler_Winter,24.2,48.4,6.4,22.63,Normal
+Mendeley_Broiler_Winter,24.6,52.9,6.8,23.11,Normal
+Mendeley_Broiler_Winter,24.9,47.8,8.1,23.2,Normal
+Mendeley_Broiler_Winter,24.0,45.6,8.9,22.38,Normal
+Mendeley_Broiler_Winter,25.3,39.9,7.7,23.27,Normal
+Mendeley_Broiler_Winter,23.9,47.2,7.8,22.35,Normal
+Mendeley_Broiler_Winter,23.2,47.5,7.9,21.77,Normal
+Mendeley_Broiler_Winter,23.3,44.7,7.2,21.77,Normal
+Mendeley_Broiler_Winter,23.8,48.3,7.4,22.29,Normal
+Mendeley_Broiler_Winter,23.8,49.8,6.7,22.34,Normal
+Mendeley_Broiler_Winter,23.8,43.4,6.4,22.15,Normal
+Mendeley_Broiler_Winter,23.3,49.0,6.5,21.89,Normal
+Mendeley_Broiler_Winter,23.3,48.8,5.1,21.89,Normal
+Mendeley_Broiler_Winter,24.2,49.3,4.8,22.66,Normal
+Mendeley_Broiler_Winter,23.0,47.2,4.1,21.59,Normal
+Mendeley_Broiler_Winter,22.3,55.5,4.7,21.21,Normal
+Mendeley_Broiler_Winter,23.9,51.3,3.8,22.47,Normal
+Mendeley_Broiler_Winter,23.1,50.4,5.4,21.76,Normal
+Mendeley_Broiler_Winter,23.8,53.5,5.5,22.44,Normal
+Mendeley_Broiler_Winter,24.0,51.2,5.1,22.55,Normal
+Mendeley_Broiler_Winter,24.1,49.5,5.0,22.58,Normal
+Mendeley_Broiler_Winter,24.2,46.9,5.0,22.59,Normal
+Mendeley_Broiler_Winter,24.2,50.6,6.2,22.7,Normal
+Mendeley_Broiler_Winter,23.8,49.7,6.1,22.33,Normal
+Mendeley_Broiler_Winter,24.1,50.3,7.4,22.61,Normal
+Mendeley_Broiler_Winter,24.6,50.4,6.7,23.03,Normal
+Mendeley_Broiler_Winter,24.3,45.3,6.7,22.62,Normal
+Mendeley_Broiler_Winter,24.6,48.3,8.0,22.97,Normal
+Mendeley_Broiler_Winter,23.9,43.6,9.1,22.24,Normal
+Mendeley_Broiler_Winter,24.2,43.8,8.0,22.49,Normal
+Mendeley_Broiler_Winter,24.2,45.2,8.1,22.54,Normal
+Mendeley_Broiler_Winter,24.3,49.6,8.5,22.75,Normal
+Mendeley_Broiler_Winter,24.4,50.2,9.0,22.86,Normal
+Mendeley_Broiler_Winter,24.3,53.0,8.1,22.86,Normal
+Mendeley_Broiler_Winter,24.0,47.8,7.2,22.45,Normal
+Mendeley_Broiler_Winter,23.9,50.5,7.2,22.44,Normal
+Mendeley_Broiler_Winter,23.9,51.3,6.4,22.47,Normal
+Mendeley_Broiler_Winter,23.3,50.5,5.9,21.93,Normal
+Mendeley_Broiler_Winter,22.7,52.6,5.8,21.48,Normal
+Mendeley_Broiler_Winter,23.3,49.1,5.4,21.9,Normal
+Mendeley_Broiler_Winter,23.5,48.1,4.9,22.04,Normal
+Mendeley_Broiler_Winter,23.7,53.3,3.6,22.35,Normal
+Mendeley_Broiler_Winter,23.7,56.1,3.6,22.43,Normal
+Mendeley_Broiler_Winter,23.2,51.1,4.6,21.87,Normal
+Mendeley_Broiler_Winter,23.6,51.0,8.6,22.2,Normal
+Mendeley_Broiler_Winter,23.6,53.6,19.5,22.28,Normal
+Mendeley_Broiler_Winter,23.4,50.9,16.3,22.03,Normal
+Mendeley_Broiler_Winter,23.2,49.3,8.9,21.82,Normal
+Mendeley_Broiler_Winter,24.3,46.6,7.3,22.66,Normal
+Mendeley_Broiler_Winter,24.1,54.4,6.9,22.73,Normal
+Mendeley_Broiler_Winter,23.9,46.7,7.0,22.33,Normal
+Mendeley_Broiler_Winter,24.3,45.7,7.9,22.63,Normal
+Mendeley_Broiler_Winter,23.8,47.7,8.0,22.28,Normal
+Mendeley_Broiler_Winter,24.1,46.1,8.2,22.48,Normal
+Mendeley_Broiler_Winter,23.4,49.4,9.6,21.99,Normal
+Mendeley_Broiler_Winter,23.8,45.9,8.3,22.22,Normal
+Mendeley_Broiler_Winter,24.1,46.7,7.9,22.5,Normal
+Mendeley_Broiler_Winter,24.4,50.3,7.6,22.86,Normal
+Mendeley_Broiler_Winter,23.9,49.9,7.5,22.42,Normal
+Mendeley_Broiler_Winter,23.6,52.5,7.6,22.25,Normal
+Mendeley_Broiler_Winter,23.6,55.7,6.9,22.34,Normal
+Mendeley_Broiler_Winter,23.3,49.6,6.2,21.91,Normal
+Mendeley_Broiler_Winter,22.4,53.4,6.1,21.24,Normal
+Mendeley_Broiler_Winter,22.8,52.4,4.7,21.56,Normal
+Mendeley_Broiler_Winter,22.4,56.5,4.9,21.32,Normal
+Mendeley_Broiler_Winter,21.9,54.8,4.5,20.85,Dingin
+Mendeley_Broiler_Winter,22.9,55.1,5.1,21.72,Normal
+Mendeley_Broiler_Winter,23.0,58.8,5.3,21.9,Normal
+Mendeley_Broiler_Winter,22.9,49.9,4.5,21.58,Normal
+Mendeley_Broiler_Winter,22.8,47.6,5.3,21.44,Normal
+Mendeley_Broiler_Winter,23.2,40.3,5.7,21.57,Normal
+Mendeley_Broiler_Winter,22.5,40.1,5.8,21.0,Dingin
+Mendeley_Broiler_Winter,23.8,41.5,6.3,22.1,Normal
+Mendeley_Broiler_Winter,23.4,46.9,6.6,21.92,Normal
+Mendeley_Broiler_Winter,23.9,43.0,7.8,22.22,Normal
+Mendeley_Broiler_Winter,23.9,42.7,7.0,22.21,Normal
+Mendeley_Broiler_Winter,24.0,44.0,8.0,22.33,Normal
+Mendeley_Broiler_Winter,24.6,44.7,8.7,22.85,Normal
+Mendeley_Broiler_Winter,23.5,46.7,8.4,22.0,Normal
+Mendeley_Broiler_Winter,23.9,47.5,8.8,22.35,Normal
+Mendeley_Broiler_Winter,24.1,50.6,9.6,22.61,Normal
+Mendeley_Broiler_Winter,23.6,44.0,8.7,22.0,Normal
+Mendeley_Broiler_Winter,24.2,52.8,8.0,22.77,Normal
+Mendeley_Broiler_Winter,23.3,52.1,7.4,21.98,Normal
+Mendeley_Broiler_Winter,22.7,58.1,7.0,21.62,Normal
+Mendeley_Broiler_Winter,23.1,53.5,7.7,21.85,Normal
+Mendeley_Broiler_Winter,22.8,52.8,6.9,21.57,Normal
+Mendeley_Broiler_Winter,22.9,48.3,5.7,21.54,Normal
+Mendeley_Broiler_Winter,22.2,53.1,5.6,21.07,Normal
+Mendeley_Broiler_Winter,22.3,53.5,5.2,21.16,Normal
+Mendeley_Broiler_Winter,22.8,53.9,5.2,21.6,Normal
+Mendeley_Broiler_Winter,21.8,53.3,5.4,20.73,Dingin
+Mendeley_Broiler_Winter,21.1,50.1,4.9,20.06,Dingin
+Mendeley_Broiler_Winter,22.7,50.7,5.2,21.43,Normal
+Mendeley_Broiler_Winter,22.1,49.2,4.5,20.89,Dingin
+Mendeley_Broiler_Winter,23.5,46.1,4.7,21.98,Normal
+Mendeley_Broiler_Winter,22.5,45.6,6.4,21.13,Normal
+Mendeley_Broiler_Winter,23.8,49.3,5.3,22.32,Normal
+Mendeley_Broiler_Winter,23.1,46.0,6.3,21.64,Normal
+Mendeley_Broiler_Winter,23.6,45.4,7.2,22.04,Normal
+Mendeley_Broiler_Winter,23.3,49.8,7.8,21.91,Normal
+Mendeley_Broiler_Winter,23.8,45.0,9.0,22.2,Normal
+Mendeley_Broiler_Winter,23.8,49.7,8.6,22.33,Normal
+Mendeley_Broiler_Winter,23.5,43.9,8.0,21.92,Normal
+Mendeley_Broiler_Winter,22.9,45.2,9.1,21.46,Normal
+Mendeley_Broiler_Winter,23.0,45.9,9.4,21.56,Normal
+Mendeley_Broiler_Winter,23.8,46.5,9.0,22.24,Normal
+Mendeley_Broiler_Winter,23.5,48.6,8.5,22.05,Normal
+Mendeley_Broiler_Winter,22.9,47.6,8.8,21.52,Normal
+Mendeley_Broiler_Winter,22.7,51.4,8.0,21.45,Normal
+Mendeley_Broiler_Winter,21.6,50.1,7.5,20.49,Dingin
+Mendeley_Broiler_Winter,19.7,53.2,6.8,18.93,Dingin
+Mendeley_Broiler_Winter,21.8,46.6,7.3,20.58,Dingin
+Mendeley_Broiler_Winter,22.1,51.8,11.2,20.95,Dingin
+Mendeley_Broiler_Winter,22.6,55.1,14.6,21.46,Normal
+Mendeley_Broiler_Winter,22.1,54.0,12.4,21.0,Normal
+Mendeley_Broiler_Winter,21.9,52.3,6.7,20.79,Dingin
+Mendeley_Broiler_Winter,22.0,51.7,4.2,20.86,Dingin
+Mendeley_Broiler_Winter,22.0,54.7,4.8,20.93,Dingin
+Mendeley_Broiler_Winter,22.3,51.0,5.1,21.1,Normal
+Mendeley_Broiler_Winter,22.0,51.1,5.2,20.85,Dingin
+Mendeley_Broiler_Winter,21.5,52.2,5.2,20.45,Dingin
+Mendeley_Broiler_Winter,22.3,43.5,6.2,20.92,Dingin
+Mendeley_Broiler_Winter,22.7,49.2,6.6,21.39,Normal
+Mendeley_Broiler_Winter,22.7,50.8,7.4,21.43,Normal
+Mendeley_Broiler_Winter,22.4,47.8,7.0,21.11,Normal
+Mendeley_Broiler_Winter,23.3,47.1,8.4,21.84,Normal
+Mendeley_Broiler_Winter,23.9,46.7,8.2,22.33,Normal
+Mendeley_Broiler_Winter,23.1,46.1,7.8,21.65,Normal
+Mendeley_Broiler_Winter,23.4,42.7,8.5,21.8,Normal
+Mendeley_Broiler_Winter,23.4,42.8,8.5,21.8,Normal
+Mendeley_Broiler_Winter,22.8,41.2,9.2,21.27,Normal
+Mendeley_Broiler_Winter,22.9,41.6,9.1,21.36,Normal
+Mendeley_Broiler_Winter,22.5,42.8,8.1,21.06,Normal
+Mendeley_Broiler_Winter,23.2,46.7,8.3,21.75,Normal
+Mendeley_Broiler_Winter,22.5,47.2,7.7,21.17,Normal
+Mendeley_Broiler_Winter,22.8,49.9,7.5,21.5,Normal
+Mendeley_Broiler_Winter,21.9,49.6,6.5,20.73,Dingin
+Mendeley_Broiler_Winter,22.1,50.8,6.6,20.93,Dingin
+Mendeley_Broiler_Winter,22.0,54.7,6.6,20.93,Dingin
+Mendeley_Broiler_Winter,21.8,51.7,6.4,20.69,Dingin
+Mendeley_Broiler_Winter,21.2,55.6,5.2,20.26,Dingin
+Mendeley_Broiler_Winter,21.3,53.0,5.9,20.29,Dingin
+Mendeley_Broiler_Winter,22.0,51.1,5.3,20.85,Dingin
+Mendeley_Broiler_Winter,21.7,49.8,5.6,20.56,Dingin
+Mendeley_Broiler_Winter,22.7,48.8,5.3,21.38,Normal
+Mendeley_Broiler_Winter,22.2,48.2,5.6,20.95,Dingin
+Mendeley_Broiler_Winter,22.4,43.1,6.2,20.99,Dingin
+Mendeley_Broiler_Winter,22.8,45.6,6.4,21.38,Normal
+Mendeley_Broiler_Winter,23.0,44.9,6.8,21.53,Normal
+Mendeley_Broiler_Winter,22.7,47.2,8.3,21.34,Normal
+Mendeley_Broiler_Winter,22.4,41.7,8.5,20.95,Dingin
+Mendeley_Broiler_Winter,22.2,46.6,8.4,20.91,Dingin
+Mendeley_Broiler_Winter,22.8,46.4,9.7,21.4,Normal
+Mendeley_Broiler_Winter,22.3,46.0,9.7,20.98,Dingin
+Mendeley_Broiler_Winter,22.9,47.9,9.5,21.53,Normal
+Mendeley_Broiler_Winter,22.7,48.4,9.5,21.37,Normal
+Mendeley_Broiler_Winter,22.8,47.8,9.0,21.44,Normal
+Mendeley_Broiler_Winter,22.9,51.0,9.8,21.61,Normal
+Mendeley_Broiler_Winter,22.3,46.6,8.4,20.99,Dingin
+Mendeley_Broiler_Winter,22.4,49.4,7.4,21.15,Normal
+Mendeley_Broiler_Winter,21.6,48.1,7.2,20.44,Dingin
+Mendeley_Broiler_Winter,21.7,53.5,7.3,20.65,Dingin
+Mendeley_Broiler_Winter,21.7,51.1,6.8,20.59,Dingin
+Mendeley_Broiler_Winter,21.5,58.4,5.7,20.58,Dingin
+Mendeley_Broiler_Winter,22.0,58.0,6.1,21.01,Normal
+Mendeley_Broiler_Winter,21.2,56.9,5.5,20.29,Dingin
+Mendeley_Broiler_Winter,21.2,53.7,5.6,20.22,Dingin
+Mendeley_Broiler_Winter,20.9,55.5,5.4,20.0,Dingin
+Mendeley_Broiler_Winter,20.9,53.3,5.1,19.96,Dingin
+Mendeley_Broiler_Winter,22.2,53.3,6.0,21.07,Normal
+Mendeley_Broiler_Winter,21.3,53.6,6.3,20.31,Dingin
+Mendeley_Broiler_Winter,21.4,47.1,6.0,20.25,Dingin
+Mendeley_Broiler_Winter,21.3,48.1,5.9,20.19,Dingin
+Mendeley_Broiler_Winter,22.6,47.3,6.8,21.26,Normal
+Mendeley_Broiler_Winter,23.0,48.7,7.1,21.63,Normal
+Mendeley_Broiler_Winter,22.7,44.6,7.5,21.27,Normal
+Mendeley_Broiler_Winter,22.7,44.2,8.1,21.26,Normal
+Mendeley_Broiler_Winter,22.6,42.3,8.7,21.13,Normal
+Mendeley_Broiler_Winter,23.2,43.0,8.8,21.65,Normal
+Mendeley_Broiler_Winter,22.6,43.1,8.9,21.15,Normal
+Mendeley_Broiler_Winter,22.7,45.1,8.5,21.29,Normal
+Mendeley_Broiler_Winter,23.0,47.9,9.3,21.61,Normal
+Mendeley_Broiler_Winter,23.4,47.1,9.0,21.92,Normal
+Mendeley_Broiler_Winter,23.2,48.1,9.0,21.78,Normal
+Mendeley_Broiler_Winter,22.6,46.6,9.4,21.24,Normal
+Mendeley_Broiler_Winter,21.8,52.8,8.3,20.72,Dingin
+Mendeley_Broiler_Winter,21.3,48.5,9.0,20.2,Dingin
+Mendeley_Broiler_Winter,20.9,53.2,7.3,19.96,Dingin
+Mendeley_Broiler_Winter,21.9,49.3,7.8,20.72,Dingin
+Mendeley_Broiler_Winter,21.5,51.4,6.6,20.43,Dingin
+Mendeley_Broiler_Winter,21.1,68.1,6.4,20.44,Dingin
+Mendeley_Broiler_Winter,21.4,57.0,5.8,20.47,Dingin
+Mendeley_Broiler_Winter,20.8,50.8,6.2,19.82,Dingin
+Mendeley_Broiler_Winter,20.9,51.9,7.2,19.93,Dingin
+Mendeley_Broiler_Winter,20.9,49.7,6.0,19.89,Dingin
+Mendeley_Broiler_Winter,21.4,52.8,4.9,20.38,Dingin
+Mendeley_Broiler_Winter,21.3,52.2,6.8,20.28,Dingin
+Mendeley_Broiler_Winter,21.5,48.3,5.3,20.36,Dingin
+Mendeley_Broiler_Winter,20.6,49.7,6.0,19.63,Dingin
+Mendeley_Broiler_Winter,21.9,49.2,5.5,20.72,Dingin
+Mendeley_Broiler_Winter,22.0,47.5,6.9,20.76,Dingin
+Mendeley_Broiler_Winter,22.5,48.1,8.2,21.2,Normal
+Mendeley_Broiler_Winter,21.9,49.1,8.2,20.72,Dingin
+Mendeley_Broiler_Winter,22.2,50.3,8.4,21.0,Dingin
+Mendeley_Broiler_Winter,22.0,47.5,8.1,20.76,Dingin
+Mendeley_Broiler_Winter,22.4,50.0,9.8,21.16,Normal
+Mendeley_Broiler_Winter,22.1,49.9,9.0,20.9,Dingin
+Mendeley_Broiler_Winter,22.4,47.9,10.0,21.11,Normal
+Mendeley_Broiler_Winter,22.6,40.4,9.8,21.08,Normal
+Mendeley_Broiler_Winter,22.1,45.5,9.2,20.8,Dingin
+Mendeley_Broiler_Winter,21.7,45.4,9.2,20.46,Dingin
+Mendeley_Broiler_Winter,21.6,46.3,8.9,20.4,Dingin
+Mendeley_Broiler_Winter,21.9,46.5,7.7,20.66,Dingin
+Mendeley_Broiler_Winter,21.2,47.0,7.3,20.08,Dingin
+Mendeley_Broiler_Winter,21.4,51.1,6.8,20.34,Dingin
+Mendeley_Broiler_Winter,20.3,50.0,6.1,19.39,Dingin
+Mendeley_Broiler_Winter,20.6,52.1,6.6,19.68,Dingin
+Mendeley_Broiler_Winter,20.3,53.5,6.3,19.45,Dingin
+Mendeley_Broiler_Winter,21.0,54.1,5.1,20.06,Dingin
+Mendeley_Broiler_Winter,21.0,55.7,5.5,20.09,Dingin
+Mendeley_Broiler_Winter,21.0,57.7,5.3,20.13,Dingin
+Mendeley_Broiler_Winter,21.7,53.2,7.0,20.64,Dingin
+Mendeley_Broiler_Winter,23.1,52.9,5.9,21.83,Normal
+Mendeley_Broiler_Winter,21.8,51.5,6.7,20.69,Dingin
+Mendeley_Broiler_Winter,20.4,48.6,6.5,19.44,Dingin
+Mendeley_Broiler_Winter,21.1,53.1,6.5,20.13,Dingin
+Mendeley_Broiler_Winter,22.3,53.4,6.7,21.16,Normal
+Mendeley_Broiler_Winter,22.5,47.0,8.0,21.17,Normal
+Mendeley_Broiler_Winter,22.1,43.2,8.3,20.74,Dingin
+Mendeley_Broiler_Winter,21.8,45.6,9.3,20.55,Dingin
+Mendeley_Broiler_Winter,22.4,42.1,8.3,20.96,Dingin
+Mendeley_Broiler_Winter,22.7,46.1,9.4,21.31,Normal
+Mendeley_Broiler_Winter,22.6,46.1,8.9,21.23,Normal
+Mendeley_Broiler_Winter,22.8,43.6,8.8,21.33,Normal
+Mendeley_Broiler_Winter,22.1,45.0,9.1,20.79,Dingin
+Mendeley_Broiler_Winter,22.3,40.5,10.1,20.84,Dingin
+Mendeley_Broiler_Winter,22.3,43.4,9.9,20.91,Dingin
+Mendeley_Broiler_Winter,21.9,40.6,10.1,20.52,Dingin
+Mendeley_Broiler_Winter,21.9,42.0,9.0,20.55,Dingin
+Mendeley_Broiler_Winter,22.1,45.9,8.6,20.81,Dingin
+Mendeley_Broiler_Winter,21.7,45.7,8.8,20.47,Dingin
+Mendeley_Broiler_Winter,20.9,49.2,9.0,19.88,Dingin
+Mendeley_Broiler_Winter,20.6,51.7,7.5,19.67,Dingin
+Mendeley_Broiler_Winter,21.2,54.8,7.4,20.25,Dingin
+Mendeley_Broiler_Winter,21.0,50.3,6.4,19.98,Dingin
+Mendeley_Broiler_Winter,20.0,53.6,6.4,19.19,Dingin
+Mendeley_Broiler_Winter,20.8,50.1,5.7,19.81,Dingin
+Mendeley_Broiler_Winter,20.3,53.1,5.8,19.44,Dingin
+Mendeley_Broiler_Winter,20.0,54.1,5.9,19.2,Dingin
+Mendeley_Broiler_Winter,20.4,53.4,5.8,19.53,Dingin
+Mendeley_Broiler_Winter,20.7,52.9,5.7,19.78,Dingin
+Mendeley_Broiler_Winter,20.9,48.7,6.3,19.87,Dingin
+Mendeley_Broiler_Winter,20.5,52.3,6.0,19.6,Dingin
+Mendeley_Broiler_Winter,21.4,46.5,7.3,20.24,Dingin
+Mendeley_Broiler_Winter,21.2,47.8,6.5,20.1,Dingin
+Mendeley_Broiler_Winter,21.7,46.7,7.6,20.49,Dingin
+Mendeley_Broiler_Winter,21.5,50.4,7.7,20.41,Dingin
+Mendeley_Broiler_Winter,24.1,40.1,9.2,22.3,Normal
+Mendeley_Broiler_Winter,21.5,43.3,8.9,20.25,Dingin
+Mendeley_Broiler_Winter,21.5,43.9,9.4,20.27,Dingin
+Mendeley_Broiler_Winter,22.0,43.1,10.0,20.66,Dingin
+Mendeley_Broiler_Winter,21.9,40.1,9.8,20.51,Dingin
+Mendeley_Broiler_Winter,22.1,42.5,10.4,20.73,Dingin
+Mendeley_Broiler_Winter,21.7,42.4,10.1,20.4,Dingin
+Mendeley_Broiler_Winter,19.9,48.4,7.6,19.02,Dingin
+Mendeley_Broiler_Winter,20.0,52.1,7.7,19.17,Dingin
+Mendeley_Broiler_Winter,20.8,56.1,6.0,19.93,Dingin
+Mendeley_Broiler_Winter,20.3,54.3,6.5,19.46,Dingin
+Mendeley_Broiler_Winter,20.4,55.4,6.7,19.57,Dingin
+Mendeley_Broiler_Winter,19.8,55.3,6.7,19.05,Dingin
+Mendeley_Broiler_Winter,20.3,53.9,7.0,19.46,Dingin
+Mendeley_Broiler_Winter,19.7,53.7,6.5,18.94,Dingin
+Mendeley_Broiler_Winter,20.1,52.2,6.7,19.26,Dingin
+Mendeley_Broiler_Winter,19.8,52.5,7.0,19.0,Dingin
+Mendeley_Broiler_Winter,20.8,53.2,6.6,19.87,Dingin
+Mendeley_Broiler_Winter,20.3,50.6,6.2,19.4,Dingin
+Mendeley_Broiler_Winter,20.6,44.2,6.4,19.53,Dingin
+Mendeley_Broiler_Winter,21.2,44.3,7.6,20.03,Dingin
+Mendeley_Broiler_Winter,21.7,44.7,8.2,20.45,Dingin
+Mendeley_Broiler_Winter,21.2,47.5,8.9,20.09,Dingin
+Mendeley_Broiler_Winter,21.1,42.7,8.6,19.91,Dingin
+Mendeley_Broiler_Winter,21.3,40.2,9.8,20.02,Dingin
+Mendeley_Broiler_Winter,21.7,42.4,9.3,20.4,Dingin
+Mendeley_Broiler_Winter,21.5,41.1,10.5,20.2,Dingin
+Mendeley_Broiler_Winter,21.7,42.9,9.8,20.41,Dingin
+Mendeley_Broiler_Winter,21.5,46.0,10.4,20.31,Dingin
+Mendeley_Broiler_Winter,20.6,49.3,14.5,19.63,Dingin
+Mendeley_Broiler_Winter,21.2,46.9,16.3,20.08,Dingin
+Mendeley_Broiler_Winter,21.1,49.7,17.4,20.06,Dingin
+Mendeley_Broiler_Winter,21.7,46.0,16.6,20.48,Dingin
+Mendeley_Broiler_Winter,20.6,46.9,14.2,19.58,Dingin
+Mendeley_Broiler_Winter,20.5,50.6,10.1,19.57,Dingin
+Mendeley_Broiler_Winter,20.1,52.5,7.5,19.26,Dingin
+Mendeley_Broiler_Winter,19.7,49.5,7.4,18.87,Dingin
+Mendeley_Broiler_Winter,20.2,53.4,6.3,19.36,Dingin
+Mendeley_Broiler_Winter,20.0,57.7,6.3,19.27,Dingin
+Mendeley_Broiler_Winter,19.7,55.2,6.8,18.96,Dingin
+Mendeley_Broiler_Winter,20.4,54.4,6.0,19.55,Dingin
+Mendeley_Broiler_Winter,19.8,51.5,6.3,18.99,Dingin
+Mendeley_Broiler_Winter,19.7,52.7,6.8,18.92,Dingin
+Mendeley_Broiler_Winter,20.1,52.1,6.8,19.25,Dingin
+Mendeley_Broiler_Winter,21.0,47.1,8.0,19.92,Dingin
+Mendeley_Broiler_Winter,21.1,47.7,7.4,20.01,Dingin
+Mendeley_Broiler_Winter,21.5,45.1,7.8,20.29,Dingin
+Mendeley_Broiler_Winter,20.9,44.0,9.4,19.77,Dingin
+Mendeley_Broiler_Winter,21.4,47.2,8.7,20.25,Dingin
+Mendeley_Broiler_Winter,21.3,46.0,10.2,20.14,Dingin
+Mendeley_Broiler_Winter,21.3,41.3,11.2,20.04,Dingin
+Mendeley_Broiler_Winter,21.4,42.1,9.8,20.14,Dingin
+Mendeley_Broiler_Winter,20.6,41.7,10.2,19.48,Dingin
+Mendeley_Broiler_Winter,21.2,43.6,10.4,20.01,Dingin
+Mendeley_Broiler_Winter,21.1,43.0,10.9,19.92,Dingin
+Mendeley_Broiler_Winter,20.7,46.3,10.0,19.65,Dingin
+Mendeley_Broiler_Winter,20.2,50.2,8.8,19.3,Dingin
+Mendeley_Broiler_Winter,20.4,51.3,8.6,19.49,Dingin
+Mendeley_Broiler_Winter,20.3,57.1,8.9,19.52,Dingin
+Mendeley_Broiler_Winter,20.0,56.4,7.4,19.24,Dingin
+Mendeley_Broiler_Winter,20.1,53.1,7.2,19.27,Dingin
+Mendeley_Broiler_Winter,19.8,54.8,6.2,19.04,Dingin
+Mendeley_Broiler_Winter,19.2,55.2,6.3,18.53,Dingin
+Mendeley_Broiler_Winter,19.9,56.6,5.7,19.16,Dingin
+Mendeley_Broiler_Winter,19.9,54.1,5.4,19.12,Dingin
+Mendeley_Broiler_Winter,19.3,48.3,6.4,18.51,Dingin
+Mendeley_Broiler_Winter,20.7,49.5,7.4,19.71,Dingin
+Mendeley_Broiler_Winter,20.9,42.9,7.1,19.75,Dingin
+Mendeley_Broiler_Winter,20.7,64.9,9.2,20.01,Dingin
+Mendeley_Broiler_Winter,21.6,62.2,7.8,20.76,Dingin
+Mendeley_Broiler_Winter,20.8,48.8,9.5,19.78,Dingin
+Mendeley_Broiler_Winter,20.9,47.6,10.8,19.84,Dingin
+Mendeley_Broiler_Winter,21.4,47.6,10.3,20.26,Dingin
+Mendeley_Broiler_Winter,20.5,44.4,10.4,19.45,Dingin
+Mendeley_Broiler_Winter,21.1,46.6,14.9,19.99,Dingin
+Mendeley_Broiler_Winter,21.1,47.6,19.9,20.01,Dingin
+Mendeley_Broiler_Winter,20.8,52.5,15.8,19.86,Dingin
+Mendeley_Broiler_Winter,20.7,47.5,11.5,19.67,Dingin
+Mendeley_Broiler_Winter,20.5,48.6,9.9,19.53,Dingin
+Mendeley_Broiler_Winter,20.0,51.6,9.4,19.16,Dingin
+Mendeley_Broiler_Winter,20.0,51.2,9.2,19.15,Dingin
+Mendeley_Broiler_Winter,19.6,52.9,8.9,18.84,Dingin
+Mendeley_Broiler_Winter,20.1,53.5,8.2,19.28,Dingin
+Mendeley_Broiler_Winter,19.9,54.9,7.6,19.13,Dingin
+Mendeley_Broiler_Winter,21.9,53.2,7.2,20.81,Dingin
+Mendeley_Broiler_Winter,19.3,51.9,6.5,18.57,Dingin
+Mendeley_Broiler_Winter,20.0,53.0,7.2,19.18,Dingin
+Mendeley_Broiler_Winter,20.0,51.2,6.8,19.15,Dingin
+Mendeley_Broiler_Winter,20.2,51.9,7.1,19.34,Dingin
+Mendeley_Broiler_Winter,19.4,51.2,6.8,18.64,Dingin
+Mendeley_Broiler_Winter,19.8,54.3,5.9,19.03,Dingin
+Mendeley_Broiler_Winter,20.7,49.3,7.0,19.71,Dingin
+Mendeley_Broiler_Winter,20.6,48.3,8.2,19.61,Dingin
+Mendeley_Broiler_Winter,20.3,44.0,7.6,19.28,Dingin
+Mendeley_Broiler_Winter,20.8,44.2,8.1,19.69,Dingin
+Mendeley_Broiler_Winter,21.0,43.6,8.4,19.85,Dingin
+Mendeley_Broiler_Winter,20.7,41.5,10.0,19.56,Dingin
+Mendeley_Broiler_Winter,21.0,43.4,10.2,19.84,Dingin
+Mendeley_Broiler_Winter,20.5,47.1,10.7,19.5,Dingin
+Mendeley_Broiler_Winter,20.9,43.3,10.0,19.76,Dingin
+Mendeley_Broiler_Winter,20.8,43.6,11.5,19.68,Dingin
+Mendeley_Broiler_Winter,20.1,47.6,10.5,19.17,Dingin
+Mendeley_Broiler_Winter,19.9,49.0,10.4,19.03,Dingin
+Mendeley_Broiler_Winter,20.2,51.5,8.3,19.33,Dingin
+Mendeley_Broiler_Winter,20.3,52.8,9.1,19.44,Dingin
+Mendeley_Broiler_Winter,20.0,52.6,8.6,19.18,Dingin
+Mendeley_Broiler_Winter,19.7,51.4,8.3,18.9,Dingin
+Mendeley_Broiler_Winter,19.5,56.6,8.7,18.81,Dingin
+Mendeley_Broiler_Winter,19.5,54.8,8.0,18.79,Dingin
+Mendeley_Broiler_Winter,19.0,49.7,7.4,18.28,Dingin
+Mendeley_Broiler_Winter,20.5,51.6,7.5,19.58,Dingin
+Mendeley_Broiler_Winter,18.9,52.9,7.3,18.24,Dingin
+Mendeley_Broiler_Winter,18.6,52.2,7.1,17.98,Dingin
+Mendeley_Broiler_Winter,19.3,49.3,6.9,18.53,Dingin
+Mendeley_Broiler_Winter,19.6,48.5,6.7,18.77,Dingin
+Mendeley_Broiler_Winter,18.9,48.2,7.5,18.18,Dingin
+Mendeley_Broiler_Winter,19.2,44.6,7.6,18.38,Dingin
+Mendeley_Broiler_Winter,19.7,46.5,8.3,18.82,Dingin
+Mendeley_Broiler_Winter,19.9,46.2,8.2,18.98,Dingin
+Mendeley_Broiler_Winter,19.9,49.0,8.2,19.03,Dingin
+Mendeley_Broiler_Winter,20.2,55.2,9.1,19.39,Dingin
+Mendeley_Broiler_Winter,20.7,51.2,9.6,19.75,Dingin
+Mendeley_Broiler_Winter,21.3,43.5,9.6,20.09,Dingin
+Mendeley_Broiler_Winter,19.4,46.8,10.3,18.58,Dingin
+Mendeley_Broiler_Winter,17.7,51.2,10.5,17.2,Dingin
+Mendeley_Broiler_Winter,18.6,48.4,10.2,17.93,Dingin
+Mendeley_Broiler_Winter,20.8,47.5,11.1,19.76,Dingin
+Mendeley_Broiler_Winter,20.8,46.1,10.9,19.73,Dingin
+Mendeley_Broiler_Winter,21.0,47.2,10.5,19.92,Dingin
+Mendeley_Broiler_Winter,20.2,49.9,10.0,19.3,Dingin
+Mendeley_Broiler_Winter,19.6,46.4,9.6,18.74,Dingin
+Mendeley_Broiler_Winter,19.6,50.7,9.6,18.81,Dingin
+Mendeley_Broiler_Winter,18.9,52.2,9.2,18.23,Dingin
+Mendeley_Broiler_Winter,18.8,52.8,8.9,18.16,Dingin
+Mendeley_Broiler_Winter,18.7,53.0,8.0,18.07,Dingin
+Mendeley_Broiler_Winter,18.7,50.3,8.2,18.04,Dingin
+Mendeley_Broiler_Winter,18.9,55.5,8.5,18.28,Dingin
+Mendeley_Broiler_Winter,19.8,48.2,7.0,18.93,Dingin
+Mendeley_Broiler_Winter,18.9,49.7,6.9,18.2,Dingin
+Mendeley_Broiler_Winter,19.5,48.5,6.2,18.69,Dingin
+Mendeley_Broiler_Winter,18.5,51.3,6.4,17.88,Dingin
+Mendeley_Broiler_Winter,19.6,51.8,7.0,18.82,Dingin
+Mendeley_Broiler_Winter,19.1,38.0,7.0,18.2,Dingin
+Mendeley_Broiler_Winter,19.3,49.7,7.3,18.54,Dingin
+Mendeley_Broiler_Winter,19.5,50.7,7.5,18.72,Dingin
+Mendeley_Broiler_Winter,19.5,45.8,8.3,18.64,Dingin
+Mendeley_Broiler_Winter,20.4,48.1,8.4,19.43,Dingin
+Mendeley_Broiler_Winter,20.5,45.1,8.7,19.46,Dingin
+Mendeley_Broiler_Winter,20.4,47.3,9.2,19.42,Dingin
+Mendeley_Broiler_Winter,20.5,50.6,10.9,19.57,Dingin
+Mendeley_Broiler_Winter,20.1,41.2,9.9,19.06,Dingin
+Mendeley_Broiler_Winter,20.4,44.9,11.4,19.38,Dingin
+Mendeley_Broiler_Winter,20.7,44.0,10.2,19.61,Dingin
+Mendeley_Broiler_Winter,20.1,44.4,11.1,19.12,Dingin
+Mendeley_Broiler_Winter,20.9,44.7,11.3,19.79,Dingin
+Mendeley_Broiler_Winter,20.4,49.1,11.4,19.45,Dingin
+Mendeley_Broiler_Winter,20.7,49.1,10.5,19.71,Dingin
+Mendeley_Broiler_Winter,19.2,47.6,10.4,18.42,Dingin
+Mendeley_Broiler_Winter,19.2,45.7,9.3,18.39,Dingin
+Mendeley_Broiler_Winter,18.9,46.0,9.0,18.15,Dingin
+Mendeley_Broiler_Winter,18.3,51.6,8.5,17.71,Dingin
+Mendeley_Broiler_Winter,18.5,55.4,7.3,17.93,Dingin
+Mendeley_Broiler_Winter,19.0,52.3,7.3,18.32,Dingin
+Mendeley_Broiler_Winter,18.8,50.8,7.6,18.13,Dingin
+Mendeley_Broiler_Winter,18.2,55.2,5.9,17.67,Dingin
+Mendeley_Broiler_Winter,19.3,52.5,7.5,18.58,Dingin
+Synthetic_Dingin,20.98,70.36,15.53,20.38,Dingin
+Synthetic_Dingin,20.64,58.3,17.57,19.83,Dingin
+Synthetic_Dingin,20.93,82.51,2.74,20.57,Dingin
+Synthetic_Dingin,19.53,67.98,16.72,19.02,Dingin
+Synthetic_Dingin,20.4,83.8,8.26,20.1,Dingin
+Synthetic_Dingin,18.52,74.41,1.62,18.2,Dingin
+Synthetic_Dingin,21.22,77.11,13.77,20.74,Dingin
+Synthetic_Dingin,19.1,88.97,16.13,18.93,Dingin
+Synthetic_Dingin,21.0,61.81,8.67,20.22,Dingin
+Synthetic_Dingin,17.7,60.4,12.45,17.29,Dingin
+Synthetic_Dingin,20.85,88.86,6.2,20.63,Dingin
+Synthetic_Dingin,19.17,71.43,3.82,18.74,Dingin
+Synthetic_Dingin,18.08,71.65,4.47,17.76,Dingin
+Synthetic_Dingin,20.51,70.3,15.07,19.95,Dingin
+Synthetic_Dingin,20.65,65.93,15.06,19.99,Dingin
+Synthetic_Dingin,21.12,68.56,5.55,20.47,Dingin
+Synthetic_Dingin,20.57,59.89,4.0,19.8,Dingin
+Synthetic_Dingin,17.53,82.54,12.13,17.36,Dingin
+Synthetic_Dingin,20.67,82.33,8.53,20.33,Dingin
+Synthetic_Dingin,20.06,59.89,2.5,19.36,Dingin
+Synthetic_Dingin,20.51,71.49,10.39,19.97,Dingin
+Synthetic_Dingin,20.94,77.22,10.19,20.48,Dingin
+Synthetic_Dingin,20.02,65.64,1.04,19.42,Dingin
+Synthetic_Dingin,19.47,62.51,7.65,18.88,Dingin
+Synthetic_Dingin,21.34,63.19,1.52,20.55,Dingin
+Synthetic_Dingin,18.77,65.28,12.08,18.3,Dingin
+Synthetic_Dingin,20.01,82.44,12.13,19.7,Dingin
+Synthetic_Dingin,19.33,83.49,3.42,19.08,Dingin
+Synthetic_Dingin,17.6,58.15,13.14,17.19,Dingin
+Synthetic_Dingin,19.58,60.64,9.27,18.95,Dingin
+Synthetic_Dingin,18.19,79.37,8.31,17.94,Dingin
+Synthetic_Dingin,19.21,65.55,11.53,18.7,Dingin
+Synthetic_Dingin,19.13,58.07,2.57,18.51,Dingin
+Synthetic_Dingin,18.7,88.92,14.13,18.55,Dingin
+Synthetic_Dingin,20.73,70.73,5.26,20.15,Dingin
+Synthetic_Dingin,17.93,86.59,8.48,17.79,Dingin
+Synthetic_Dingin,18.41,65.71,10.64,17.98,Dingin
+Synthetic_Dingin,18.3,84.98,13.77,18.11,Dingin
+Synthetic_Dingin,20.74,70.12,11.48,20.15,Dingin
+Synthetic_Dingin,20.13,77.74,1.98,19.73,Dingin
+Synthetic_Dingin,19.37,56.46,9.14,18.7,Dingin
+Synthetic_Dingin,18.98,60.06,2.31,18.42,Dingin
+Synthetic_Dingin,20.14,60.97,16.69,19.45,Dingin
+Synthetic_Dingin,20.11,67.14,10.84,19.53,Dingin
+Synthetic_Dingin,17.6,88.55,8.94,17.49,Dingin
+Synthetic_Dingin,21.02,57.9,9.02,20.16,Dingin
+Synthetic_Dingin,19.71,87.82,10.51,19.51,Dingin
+Synthetic_Dingin,19.63,64.34,6.3,19.05,Dingin
+Synthetic_Dingin,19.84,70.36,0.88,19.34,Dingin
+Synthetic_Dingin,21.22,86.37,2.95,20.93,Dingin
+Synthetic_Dingin,19.99,58.8,12.26,19.28,Dingin
+Synthetic_Dingin,18.77,78.08,13.22,18.47,Dingin
+Synthetic_Dingin,20.96,58.77,16.53,20.12,Dingin
+Synthetic_Dingin,18.54,56.31,10.21,17.98,Dingin
+Synthetic_Dingin,19.17,84.04,14.64,18.93,Dingin
+Synthetic_Dingin,18.93,88.35,5.59,18.76,Dingin
+Synthetic_Dingin,19.82,63.96,16.88,19.21,Dingin
+Synthetic_Dingin,18.24,56.57,8.11,17.72,Dingin
+Synthetic_Dingin,18.92,82.02,12.08,18.67,Dingin
+Synthetic_Dingin,19.18,58.31,13.57,18.56,Dingin
+Synthetic_Dingin,18.68,87.79,4.72,18.52,Dingin
+Synthetic_Dingin,18.05,84.09,3.18,17.87,Dingin
+Synthetic_Dingin,18.31,75.98,15.8,18.02,Dingin
+Synthetic_Dingin,18.38,65.86,14.1,17.96,Dingin
+Synthetic_Dingin,17.56,63.04,2.81,17.2,Dingin
+Synthetic_Dingin,20.55,59.26,9.36,19.77,Dingin
+Synthetic_Dingin,20.62,75.34,4.0,20.15,Dingin
+Synthetic_Dingin,21.12,80.04,13.43,20.7,Dingin
+Synthetic_Dingin,18.09,59.33,16.73,17.62,Dingin
+Synthetic_Dingin,19.29,65.53,9.05,18.77,Dingin
+Synthetic_Dingin,20.48,88.45,5.51,20.27,Dingin
+Synthetic_Dingin,21.66,55.87,10.22,20.67,Dingin
+Synthetic_Dingin,20.35,58.71,2.96,19.59,Dingin
+Synthetic_Dingin,19.39,88.82,10.93,19.21,Dingin
+Synthetic_Dingin,21.03,55.62,2.41,20.12,Dingin
+Synthetic_Dingin,21.23,82.89,4.57,20.87,Dingin
+Synthetic_Dingin,19.89,76.21,15.69,19.48,Dingin
+Synthetic_Dingin,20.21,69.44,7.05,19.66,Dingin
+Synthetic_Dingin,19.42,77.82,15.68,19.07,Dingin
+Synthetic_Dingin,19.54,63.67,4.64,18.96,Dingin
+Synthetic_Dingin,20.86,83.58,2.34,20.53,Dingin
+Synthetic_Dingin,17.8,75.81,3.06,17.54,Dingin
+Synthetic_Dingin,21.21,65.86,3.02,20.49,Dingin
+Synthetic_Dingin,21.64,60.79,5.48,20.76,Dingin
+Synthetic_Dingin,18.19,59.04,0.87,17.71,Dingin
+Synthetic_Dingin,17.75,61.11,1.43,17.35,Dingin
+Synthetic_Dingin,20.16,78.83,7.39,19.78,Dingin
+Synthetic_Dingin,18.93,72.66,15.81,18.55,Dingin
+Synthetic_Dingin,21.33,56.52,3.68,20.4,Dingin
+Synthetic_Dingin,18.57,63.73,10.5,18.1,Dingin
+Synthetic_Dingin,19.37,56.72,7.04,18.71,Dingin
+Synthetic_Dingin,19.86,58.56,15.09,19.16,Dingin
+Synthetic_Dingin,17.73,87.37,2.23,17.6,Dingin
+Synthetic_Dingin,21.11,82.28,11.74,20.74,Dingin
+Synthetic_Dingin,21.01,59.71,9.88,20.18,Dingin
+Synthetic_Dingin,19.81,85.02,8.6,19.56,Dingin
+Synthetic_Dingin,19.23,77.38,5.16,18.89,Dingin
+Synthetic_Dingin,18.13,71.73,7.8,17.8,Dingin
+Synthetic_Dingin,18.55,67.86,6.91,18.13,Dingin
+Synthetic_Dingin,18.97,68.28,12.5,18.52,Dingin
+Synthetic_Dingin,18.84,88.21,16.54,18.67,Dingin
+Synthetic_Dingin,19.66,66.49,9.87,19.12,Dingin
+Synthetic_Dingin,21.32,77.84,14.58,20.84,Dingin
+Synthetic_Dingin,19.9,77.15,5.54,19.51,Dingin
+Synthetic_Dingin,20.81,62.08,12.66,20.05,Dingin
+Synthetic_Dingin,21.37,59.62,11.25,20.5,Dingin
+Synthetic_Dingin,17.93,80.4,1.98,17.71,Dingin
+Synthetic_Dingin,21.71,59.81,17.28,20.8,Dingin
+Synthetic_Dingin,21.1,75.78,14.2,20.6,Dingin
+Synthetic_Dingin,21.08,88.11,4.93,20.83,Dingin
+Synthetic_Dingin,20.16,58.33,11.28,19.41,Dingin
+Synthetic_Dingin,18.27,74.77,10.52,17.97,Dingin
+Synthetic_Dingin,19.6,73.29,13.87,19.17,Dingin
+Synthetic_Dingin,21.1,72.23,10.99,20.52,Dingin
+Synthetic_Dingin,21.69,59.19,2.55,20.77,Dingin
+Synthetic_Dingin,17.89,78.03,7.83,17.66,Dingin
+Synthetic_Dingin,20.98,78.49,6.34,20.55,Dingin
+Synthetic_Dingin,19.14,66.01,3.26,18.64,Dingin
+Synthetic_Dingin,18.17,87.76,8.16,18.02,Dingin
+Synthetic_Dingin,19.22,80.54,10.18,18.93,Dingin
+Synthetic_Dingin,19.19,89.53,13.06,19.04,Dingin
+Synthetic_Dingin,21.78,59.15,15.38,20.85,Dingin
+Synthetic_Dingin,20.37,59.27,10.79,19.61,Dingin
+Synthetic_Dingin,20.59,55.43,8.45,19.73,Dingin
+Synthetic_Dingin,21.21,65.34,8.52,20.48,Dingin
+Synthetic_Dingin,19.49,65.57,16.57,18.95,Dingin
+Synthetic_Dingin,21.02,58.87,17.95,20.17,Dingin
+Synthetic_Dingin,21.46,64.94,15.15,20.69,Dingin
+Synthetic_Dingin,17.98,89.97,12.15,17.87,Dingin
+Synthetic_Dingin,20.43,58.17,16.2,19.64,Dingin
+Synthetic_Dingin,17.63,63.43,3.0,17.26,Dingin
+Synthetic_Dingin,21.0,61.94,16.44,20.22,Dingin
+Synthetic_Dingin,20.45,56.27,0.6,19.63,Dingin
+Synthetic_Dingin,17.73,76.21,14.53,17.49,Dingin
+Synthetic_Dingin,18.57,84.73,1.5,18.38,Dingin
+Synthetic_Dingin,21.1,87.47,14.01,20.84,Dingin
+Synthetic_Dingin,20.64,84.33,1.2,20.34,Dingin
+Synthetic_Dingin,18.41,59.37,9.33,17.9,Dingin
+Synthetic_Dingin,20.85,77.05,15.39,20.39,Dingin
+Synthetic_Dingin,18.2,80.71,3.88,17.97,Dingin
+Synthetic_Dingin,18.72,79.85,17.65,18.45,Dingin
+Synthetic_Dingin,20.25,56.91,11.29,19.47,Dingin
+Synthetic_Dingin,17.69,85.95,12.92,17.55,Dingin
+Synthetic_Dingin,18.28,58.21,3.71,17.78,Dingin
+Synthetic_Dingin,20.36,75.03,3.04,19.9,Dingin
+Synthetic_Dingin,21.76,65.55,10.62,20.97,Dingin
+Synthetic_Dingin,20.65,77.72,16.96,20.22,Dingin
+Synthetic_Dingin,18.17,72.79,7.57,17.85,Dingin
+Synthetic_Dingin,19.63,59.17,2.85,18.97,Dingin
+Synthetic_Dingin,18.75,65.66,7.99,18.29,Dingin
+Synthetic_Dingin,20.25,77.21,7.71,19.84,Dingin
+Synthetic_Dingin,19.34,62.62,10.8,18.77,Dingin
+Synthetic_Dingin,18.93,56.26,7.82,18.31,Dingin
+Synthetic_Dingin,19.63,62.9,10.52,19.03,Dingin
+Synthetic_Dingin,20.05,79.57,11.84,19.69,Dingin
+Synthetic_Dingin,20.44,66.07,14.28,19.8,Dingin
+Synthetic_Dingin,19.97,70.1,11.46,19.45,Dingin
+Synthetic_Dingin,19.12,72.95,13.39,18.73,Dingin
+Synthetic_Dingin,19.84,83.0,6.0,19.55,Dingin
+Synthetic_Dingin,21.27,72.29,2.53,20.68,Dingin
+Synthetic_Dingin,17.82,84.47,1.47,17.66,Dingin
+Synthetic_Dingin,18.76,66.69,3.53,18.31,Dingin
+Synthetic_Dingin,18.91,80.99,0.76,18.65,Dingin
+Synthetic_Dingin,21.22,84.98,7.01,20.9,Dingin
+Synthetic_Dingin,18.19,76.03,2.59,17.91,Dingin
+Synthetic_Dingin,19.14,88.55,17.92,18.97,Dingin
+Synthetic_Dingin,20.97,65.88,12.53,20.28,Dingin
+Synthetic_Dingin,20.67,68.57,11.72,20.06,Dingin
+Synthetic_Dingin,17.55,62.32,9.69,17.18,Dingin
+Synthetic_Dingin,18.24,60.81,15.14,17.77,Dingin
+Synthetic_Dingin,19.27,57.8,13.72,18.63,Dingin
+Synthetic_Dingin,19.45,71.43,3.14,19.0,Dingin
+Synthetic_Dingin,18.31,86.75,1.28,18.15,Dingin
+Synthetic_Dingin,18.55,65.22,9.08,18.1,Dingin
+Synthetic_Dingin,20.14,72.27,1.97,19.65,Dingin
+Synthetic_Dingin,18.6,84.53,11.66,18.4,Dingin
+Synthetic_Dingin,20.42,78.46,13.85,20.02,Dingin
+Synthetic_Dingin,17.76,67.83,9.94,17.43,Dingin
+Synthetic_Dingin,19.02,84.56,8.95,18.8,Dingin
+Synthetic_Dingin,20.96,84.82,9.33,20.65,Dingin
+Synthetic_Dingin,19.03,72.46,9.8,18.64,Dingin
+Synthetic_Dingin,17.97,68.95,16.55,17.63,Dingin
+Synthetic_Dingin,20.34,61.21,6.43,19.62,Dingin
+Synthetic_Dingin,18.36,55.87,16.73,17.82,Dingin
+Synthetic_Dingin,19.52,65.76,10.97,18.97,Dingin
+Synthetic_Dingin,17.53,64.73,12.8,17.19,Dingin
+Synthetic_Dingin,20.35,89.36,11.36,20.16,Dingin
+Synthetic_Dingin,19.65,81.65,16.31,19.35,Dingin
+Synthetic_Dingin,20.74,88.71,14.19,20.52,Dingin
+Synthetic_Dingin,21.4,58.99,13.32,20.51,Dingin
+Synthetic_Dingin,19.48,74.36,11.95,19.08,Dingin
+Synthetic_Dingin,20.8,81.25,6.56,20.43,Dingin
+Synthetic_Dingin,18.06,56.43,14.1,17.56,Dingin
+Synthetic_Dingin,19.7,89.49,8.64,19.53,Dingin
+Synthetic_Dingin,17.88,74.44,14.54,17.61,Dingin
+Synthetic_Dingin,19.18,56.7,2.41,18.54,Dingin
+Synthetic_Dingin,20.54,79.96,14.04,20.16,Dingin
+Synthetic_Dingin,21.39,80.88,14.52,20.98,Dingin
+Synthetic_Dingin,17.72,63.21,11.38,17.34,Dingin
+Synthetic_Dingin,21.36,55.16,9.51,20.39,Dingin
+Synthetic_Dingin,20.55,56.04,7.52,19.71,Dingin
+Synthetic_Dingin,21.34,67.18,15.43,20.63,Dingin
+Synthetic_Dingin,18.85,75.66,7.45,18.51,Dingin
+Synthetic_Dingin,18.74,86.03,3.78,18.55,Dingin
+Synthetic_Dingin,17.88,66.97,13.06,17.53,Dingin
+Synthetic_Dingin,21.13,89.96,5.69,20.92,Dingin
+Synthetic_Dingin,19.34,59.79,10.56,18.72,Dingin
+Synthetic_Dingin,19.27,87.04,9.2,19.07,Dingin
+Synthetic_Dingin,18.1,67.79,1.68,17.73,Dingin
+Synthetic_Dingin,18.41,55.62,8.43,17.86,Dingin
+Synthetic_Dingin,20.36,67.02,7.86,19.75,Dingin
+Synthetic_Dingin,18.78,86.39,4.61,18.6,Dingin
+Synthetic_Dingin,18.96,86.82,9.77,18.78,Dingin
+Synthetic_Dingin,20.84,75.68,11.94,20.35,Dingin
+Synthetic_Dingin,18.85,63.45,6.14,18.34,Dingin
+Synthetic_Dingin,18.2,85.6,5.46,18.03,Dingin
+Synthetic_Dingin,20.03,82.72,14.22,19.73,Dingin
+Synthetic_Dingin,19.47,71.67,17.91,19.03,Dingin
+Synthetic_Dingin,20.54,83.51,16.29,20.22,Dingin
+Synthetic_Dingin,21.04,61.48,10.34,20.25,Dingin
+Synthetic_Dingin,17.96,77.85,17.22,17.71,Dingin
+Synthetic_Dingin,19.81,70.15,1.13,19.31,Dingin
+Synthetic_Dingin,21.82,58.61,1.22,20.87,Dingin
+Synthetic_Dingin,18.61,57.29,8.46,18.05,Dingin
+Synthetic_Dingin,19.82,65.94,1.39,19.25,Dingin
+Synthetic_Dingin,18.0,68.46,1.56,17.65,Dingin
+Synthetic_Dingin,20.64,62.25,5.79,19.91,Dingin
+Synthetic_Dingin,19.27,69.58,0.53,18.81,Dingin
+Synthetic_Dingin,18.0,85.2,0.52,17.84,Dingin
+Synthetic_Dingin,19.79,72.13,6.33,19.32,Dingin
+Synthetic_Dingin,19.44,82.32,15.22,19.16,Dingin
+Synthetic_Stres_Amonia,22.82,65.64,28.49,21.93,Stres Amonia
+Synthetic_Stres_Amonia,24.36,77.55,27.99,23.67,Stres Amonia
+Synthetic_Stres_Amonia,23.32,85.7,21.7,22.92,Stres Amonia
+Synthetic_Stres_Amonia,24.23,78.48,25.27,23.57,Stres Amonia
+Synthetic_Stres_Amonia,21.33,59.56,52.16,20.46,Stres Amonia
+Synthetic_Stres_Amonia,21.06,61.21,21.09,20.26,Stres Amonia
+Synthetic_Stres_Amonia,21.77,75.46,28.46,21.21,Stres Amonia
+Synthetic_Stres_Amonia,24.98,74.48,49.73,24.15,Stres Amonia
+Synthetic_Stres_Amonia,21.03,83.16,41.67,20.69,Stres Amonia
+Synthetic_Stres_Amonia,22.14,80.51,49.94,21.67,Stres Amonia
+Synthetic_Stres_Amonia,22.78,85.32,35.91,22.4,Stres Amonia
+Synthetic_Stres_Amonia,25.22,87.49,32.65,24.8,Stres Amonia
+Synthetic_Stres_Amonia,26.69,65.51,47.97,25.38,Stres Amonia
+Synthetic_Stres_Amonia,25.21,62.14,34.49,23.94,Stres Amonia
+Synthetic_Stres_Amonia,23.22,57.58,21.04,22.06,Stres Amonia
+Synthetic_Stres_Amonia,23.43,55.63,25.79,22.18,Stres Amonia
+Synthetic_Stres_Amonia,26.08,78.37,45.85,25.29,Stres Amonia
+Synthetic_Stres_Amonia,23.22,84.37,40.78,22.79,Stres Amonia
+Synthetic_Stres_Amonia,21.88,59.74,44.26,20.95,Stres Amonia
+Synthetic_Stres_Amonia,22.21,71.74,54.71,21.53,Stres Amonia
+Synthetic_Stres_Amonia,21.03,55.55,54.76,20.11,Stres Amonia
+Synthetic_Stres_Amonia,25.09,59.19,51.41,23.74,Stres Amonia
+Synthetic_Stres_Amonia,27.16,72.69,41.76,26.08,Stres Amonia
+Synthetic_Stres_Amonia,22.91,56.67,40.81,21.77,Stres Amonia
+Synthetic_Stres_Amonia,23.06,76.9,49.27,22.44,Stres Amonia
+Synthetic_Stres_Amonia,21.13,74.66,28.09,20.6,Stres Amonia
+Synthetic_Stres_Amonia,27.12,63.37,41.38,25.67,Stres Amonia
+Synthetic_Stres_Amonia,24.87,68.07,43.72,23.84,Stres Amonia
+Synthetic_Stres_Amonia,26.08,73.71,46.54,25.13,Stres Amonia
+Synthetic_Stres_Amonia,27.88,68.84,38.01,26.58,Stres Amonia
+Synthetic_Stres_Amonia,21.09,81.27,38.21,20.7,Stres Amonia
+Synthetic_Stres_Amonia,23.86,58.1,51.14,22.63,Stres Amonia
+Synthetic_Stres_Amonia,23.77,77.53,25.23,23.11,Stres Amonia
+Synthetic_Stres_Amonia,27.73,60.89,26.98,26.11,Stres Amonia
+Synthetic_Stres_Amonia,27.01,85.12,27.43,26.43,Stres Amonia
+Synthetic_Stres_Amonia,24.29,79.21,50.74,23.65,Stres Amonia
+Synthetic_Stres_Amonia,23.65,72.06,45.96,22.85,Stres Amonia
+Synthetic_Stres_Amonia,26.12,80.84,39.95,25.42,Stres Amonia
+Synthetic_Stres_Amonia,21.73,84.83,50.3,21.39,Stres Amonia
+Synthetic_Stres_Amonia,26.59,58.3,27.15,25.01,Stres Amonia
+Synthetic_Stres_Amonia,26.21,55.76,54.27,24.59,Stres Amonia
+Synthetic_Stres_Amonia,23.64,78.74,51.06,23.03,Stres Amonia
+Synthetic_Stres_Amonia,23.76,65.53,41.31,22.76,Stres Amonia
+Synthetic_Stres_Amonia,25.07,68.5,41.06,24.03,Stres Amonia
+Synthetic_Stres_Amonia,27.55,70.43,26.89,26.34,Stres Amonia
+Synthetic_Stres_Amonia,23.64,68.01,24.59,22.72,Stres Amonia
+Synthetic_Stres_Amonia,22.14,77.59,31.88,21.6,Stres Amonia
+Synthetic_Stres_Amonia,27.68,63.04,23.46,26.16,Stres Amonia
+Synthetic_Stres_Amonia,26.27,84.07,29.73,25.69,Stres Amonia
+Synthetic_Stres_Amonia,22.41,61.13,38.27,21.45,Stres Amonia
+Synthetic_Stres_Amonia,24.28,63.56,21.58,23.16,Stres Amonia
+Synthetic_Stres_Amonia,24.37,86.66,42.84,23.96,Stres Amonia
+Synthetic_Stres_Amonia,24.47,58.65,28.84,23.18,Stres Amonia
+Synthetic_Stres_Amonia,23.06,80.24,50.68,22.53,Stres Amonia
+Synthetic_Stres_Amonia,27.31,87.49,54.38,26.81,Stres Amonia
+Synthetic_Stres_Amonia,27.67,57.37,24.82,25.92,Stres Amonia
+Synthetic_Stres_Amonia,23.13,73.25,23.39,22.41,Stres Amonia
+Synthetic_Stres_Amonia,26.92,75.35,38.98,25.96,Stres Amonia
+Synthetic_Stres_Amonia,22.16,63.36,25.61,21.28,Stres Amonia
+Synthetic_Stres_Amonia,26.96,74.28,45.73,25.96,Stres Amonia
+Synthetic_Stres_Amonia,23.07,67.25,34.17,22.19,Stres Amonia
+Synthetic_Stres_Amonia,26.32,80.49,27.24,25.6,Stres Amonia
+Synthetic_Stres_Amonia,27.59,58.98,51.36,25.91,Stres Amonia
+Synthetic_Stres_Amonia,21.7,63.73,49.63,20.88,Stres Amonia
+Synthetic_Stres_Amonia,22.26,68.65,35.75,21.49,Stres Amonia
+Synthetic_Stres_Amonia,22.72,78.44,49.8,22.16,Stres Amonia
+Synthetic_Stres_Amonia,27.12,66.2,38.58,25.79,Stres Amonia
+Synthetic_Stres_Amonia,22.74,63.08,25.64,21.78,Stres Amonia
+Synthetic_Stres_Amonia,27.58,84.3,47.21,26.94,Stres Amonia
+Synthetic_Stres_Amonia,24.62,71.19,38.54,23.71,Stres Amonia
+Synthetic_Stres_Amonia,24.76,69.34,24.61,23.77,Stres Amonia
+Synthetic_Stres_Amonia,21.88,86.42,36.87,21.56,Stres Amonia
+Synthetic_Stres_Amonia,27.67,60.4,39.4,26.04,Stres Amonia
+Synthetic_Stres_Amonia,22.45,63.36,21.05,21.54,Stres Amonia
+Synthetic_Stres_Amonia,21.83,85.26,31.25,21.49,Stres Amonia
+Synthetic_Stres_Amonia,25.26,70.35,34.02,24.26,Stres Amonia
+Synthetic_Stres_Amonia,24.72,61.18,54.6,23.48,Stres Amonia
+Synthetic_Stres_Amonia,26.73,79.47,36.41,25.94,Stres Amonia
+Synthetic_Stres_Amonia,22.07,85.38,31.95,21.72,Stres Amonia
+Synthetic_Stres_Amonia,21.35,66.3,47.81,20.62,Stres Amonia
+Synthetic_Stres_Amonia,25.36,79.78,47.78,24.67,Stres Amonia
+Synthetic_Stres_Amonia,22.48,85.48,35.33,22.12,Stres Amonia
+Synthetic_Stres_Amonia,25.47,55.08,54.77,23.93,Stres Amonia
+Synthetic_Stres_Amonia,22.97,57.05,36.04,21.83,Stres Amonia
+Synthetic_Stres_Amonia,21.9,60.03,42.13,20.97,Stres Amonia
+Synthetic_Stres_Amonia,23.75,85.42,31.17,23.33,Stres Amonia
+Synthetic_Stres_Amonia,26.08,70.22,43.1,25.0,Stres Amonia
+Synthetic_Stres_Amonia,25.2,70.6,53.25,24.21,Stres Amonia
+Synthetic_Stres_Amonia,23.4,60.85,43.73,22.31,Stres Amonia
+Synthetic_Stres_Amonia,26.92,56.33,35.74,25.23,Stres Amonia
+Synthetic_Stres_Amonia,27.25,79.74,54.71,26.44,Stres Amonia
+Synthetic_Stres_Amonia,24.72,76.78,30.59,23.98,Stres Amonia
+Synthetic_Stres_Amonia,27.63,67.09,45.85,26.28,Stres Amonia
+Synthetic_Stres_Amonia,23.82,73.54,45.19,23.05,Stres Amonia
+Synthetic_Stres_Amonia,24.56,84.93,34.68,24.09,Stres Amonia
+Synthetic_Stres_Amonia,25.53,66.3,34.29,24.37,Stres Amonia
+Synthetic_Stres_Amonia,24.08,59.15,23.21,22.85,Stres Amonia
+Synthetic_Stres_Amonia,25.67,76.63,43.2,24.86,Stres Amonia
+Synthetic_Stres_Amonia,21.14,65.78,26.92,20.42,Stres Amonia
+Synthetic_Stres_Amonia,26.45,83.4,28.63,25.83,Stres Amonia
+Synthetic_Stres_Amonia,25.67,59.27,29.63,24.25,Stres Amonia
+Synthetic_Stres_Amonia,21.97,64.36,43.62,21.13,Stres Amonia
+Synthetic_Stres_Amonia,27.37,61.68,38.97,25.83,Stres Amonia
+Synthetic_Stres_Amonia,25.91,86.45,41.35,25.43,Stres Amonia
+Synthetic_Stres_Amonia,22.79,75.64,31.22,22.15,Stres Amonia
+Synthetic_Stres_Amonia,27.83,68.19,43.99,26.51,Stres Amonia
+Synthetic_Stres_Amonia,21.16,68.2,50.63,20.5,Stres Amonia
+Synthetic_Stres_Amonia,25.27,69.65,52.76,24.25,Stres Amonia
+Synthetic_Stres_Amonia,26.98,65.63,39.06,25.64,Stres Amonia
+Synthetic_Stres_Amonia,24.43,75.86,31.69,23.68,Stres Amonia
+Synthetic_Stres_Amonia,22.71,85.12,52.34,22.33,Stres Amonia
+Synthetic_Stres_Amonia,26.9,87.28,46.07,26.41,Stres Amonia
+Synthetic_Stres_Amonia,26.35,80.17,36.82,25.62,Stres Amonia
+Synthetic_Stres_Amonia,24.2,62.93,42.57,23.07,Stres Amonia
+Synthetic_Stres_Amonia,23.03,63.51,40.51,22.05,Stres Amonia
+Synthetic_Stres_Amonia,23.87,62.22,48.56,22.76,Stres Amonia
+Synthetic_Stres_Amonia,27.02,60.53,20.26,25.48,Stres Amonia
+Synthetic_Stres_Amonia,23.35,81.32,49.37,22.83,Stres Amonia
+Synthetic_Stres_Amonia,21.97,80.55,24.05,21.51,Stres Amonia
+Synthetic_Stres_Amonia,23.73,87.95,26.74,23.38,Stres Amonia
+Synthetic_Stres_Amonia,22.08,68.95,41.69,21.34,Stres Amonia
+Synthetic_Stres_Amonia,21.97,81.09,29.47,21.52,Stres Amonia
+Synthetic_Stres_Amonia,27.19,76.89,23.91,26.28,Stres Amonia
+Synthetic_Stres_Amonia,26.83,60.82,34.82,25.32,Stres Amonia
+Synthetic_Stres_Amonia,24.87,71.53,44.02,23.94,Stres Amonia
+Synthetic_Stres_Amonia,25.57,87.74,54.98,25.14,Stres Amonia
+Synthetic_Stres_Amonia,24.62,58.14,45.47,23.29,Stres Amonia
+Synthetic_Stres_Amonia,27.84,65.5,36.14,26.4,Stres Amonia
+Synthetic_Stres_Amonia,23.97,56.7,43.53,22.69,Stres Amonia
+Synthetic_Stres_Amonia,23.47,80.99,49.12,22.94,Stres Amonia
+Synthetic_Stres_Amonia,26.75,68.75,31.25,25.55,Stres Amonia
+Synthetic_Stres_Amonia,26.24,81.45,37.19,25.56,Stres Amonia
+Synthetic_Stres_Amonia,27.25,59.75,50.77,25.65,Stres Amonia
+Synthetic_Stres_Amonia,21.67,60.07,38.68,20.77,Stres Amonia
+Synthetic_Stres_Amonia,21.47,56.74,20.02,20.52,Stres Amonia
+Synthetic_Stres_Amonia,24.05,80.56,21.22,23.47,Stres Amonia
+Synthetic_Stres_Amonia,25.57,82.16,25.88,24.95,Stres Amonia
+Synthetic_Stres_Amonia,22.03,83.41,48.81,21.64,Stres Amonia
+Synthetic_Stres_Amonia,24.77,82.03,23.25,24.19,Stres Amonia
+Synthetic_Stres_Amonia,23.76,79.35,29.01,23.16,Stres Amonia
+Synthetic_Stres_Amonia,26.27,71.64,46.26,25.22,Stres Amonia
+Synthetic_Stres_Amonia,24.25,67.14,27.67,23.25,Stres Amonia
+Synthetic_Stres_Amonia,22.46,79.8,24.16,21.95,Stres Amonia
+Synthetic_Stres_Amonia,21.6,60.82,26.14,20.73,Stres Amonia
+Synthetic_Stres_Amonia,26.76,68.15,54.66,25.54,Stres Amonia
+Synthetic_Stres_Amonia,21.96,76.57,35.71,21.41,Stres Amonia
+Synthetic_Stres_Amonia,23.75,83.88,54.15,23.28,Stres Amonia
+Synthetic_Stres_Amonia,27.11,61.35,27.73,25.59,Stres Amonia
+Synthetic_Stres_Amonia,25.59,64.54,45.72,24.36,Stres Amonia
+Synthetic_Stres_Amonia,24.96,73.18,49.0,24.09,Stres Amonia
+Synthetic_Stres_Amonia,25.97,55.88,21.73,24.39,Stres Amonia
+Synthetic_Stres_Amonia,25.21,71.04,29.11,24.24,Stres Amonia
+Synthetic_Stres_Amonia,23.93,80.01,48.93,23.34,Stres Amonia
+Synthetic_Stres_Amonia,24.93,67.72,29.47,23.87,Stres Amonia
+Synthetic_Stres_Amonia,24.65,65.39,39.74,23.55,Stres Amonia
+Synthetic_Stres_Amonia,25.74,57.18,20.04,24.23,Stres Amonia
+Synthetic_Stres_Amonia,22.49,84.52,42.62,22.1,Stres Amonia
+Synthetic_Stres_Amonia,22.2,84.38,36.45,21.83,Stres Amonia
+Synthetic_Stres_Amonia,24.33,85.87,22.08,23.9,Stres Amonia
+Synthetic_Stres_Amonia,22.51,74.33,26.84,21.86,Stres Amonia
+Synthetic_Stres_Amonia,25.76,62.07,23.47,24.42,Stres Amonia
+Synthetic_Stres_Amonia,22.45,68.95,26.16,21.67,Stres Amonia
+Synthetic_Stres_Amonia,21.94,83.39,31.21,21.55,Stres Amonia
+Synthetic_Stres_Amonia,23.53,56.82,32.51,22.3,Stres Amonia
+Synthetic_Stres_Amonia,22.85,75.15,27.19,22.2,Stres Amonia
+Synthetic_Stres_Amonia,27.22,85.68,23.49,26.65,Stres Amonia
+Synthetic_Stres_Amonia,21.75,58.81,41.68,20.81,Stres Amonia
+Synthetic_Stres_Amonia,21.85,83.13,46.4,21.46,Stres Amonia
+Synthetic_Stres_Amonia,26.74,72.36,54.88,25.68,Stres Amonia
+Synthetic_Stres_Amonia,21.31,68.24,31.34,20.63,Stres Amonia
+Synthetic_Stres_Amonia,27.64,74.04,48.22,26.57,Stres Amonia
+Synthetic_Stres_Amonia,22.19,87.29,37.45,21.89,Stres Amonia
+Synthetic_Stres_Amonia,24.46,87.04,33.33,24.05,Stres Amonia
+Synthetic_Stres_Amonia,23.78,74.3,24.48,23.04,Stres Amonia
+Synthetic_Stres_Amonia,23.25,61.38,23.61,22.19,Stres Amonia
+Synthetic_Stres_Amonia,27.06,74.45,32.55,26.06,Stres Amonia
+Synthetic_Stres_Amonia,23.86,69.24,42.16,22.96,Stres Amonia
+Synthetic_Stres_Amonia,27.49,85.78,33.7,26.91,Stres Amonia
+Synthetic_Stres_Amonia,23.3,69.88,39.88,22.47,Stres Amonia
+Synthetic_Stres_Amonia,24.23,76.74,39.4,23.52,Stres Amonia
+Synthetic_Stres_Amonia,23.25,66.41,33.25,22.32,Stres Amonia
+Synthetic_Stres_Amonia,21.66,60.48,45.31,20.77,Stres Amonia
+Synthetic_Stres_Amonia,23.72,62.08,39.69,22.63,Stres Amonia
+Synthetic_Stres_Amonia,26.29,63.49,48.94,24.94,Stres Amonia
+Synthetic_Stres_Amonia,27.49,74.71,43.41,26.47,Stres Amonia
+Synthetic_Stres_Amonia,21.37,86.2,33.74,21.07,Stres Amonia
+Synthetic_Stres_Amonia,27.47,74.11,20.16,26.42,Stres Amonia
+Synthetic_Stres_Amonia,21.27,77.45,39.69,20.79,Stres Amonia
+Synthetic_Stres_Amonia,21.19,79.53,49.83,20.76,Stres Amonia
+Synthetic_Stres_Amonia,24.47,70.37,20.19,23.55,Stres Amonia
+Synthetic_Stres_Amonia,26.51,65.91,50.76,25.23,Stres Amonia
+Synthetic_Stres_Amonia,23.61,73.65,29.46,22.86,Stres Amonia
+Synthetic_Stres_Amonia,22.12,80.57,37.38,21.66,Stres Amonia
+Synthetic_Stres_Amonia,24.76,86.86,53.73,24.33,Stres Amonia
+Synthetic_Stres_Amonia,26.99,61.19,40.8,25.47,Stres Amonia
+Synthetic_Stres_Amonia,27.15,67.36,23.54,25.86,Stres Amonia
+Synthetic_Stres_Amonia,26.68,70.9,39.75,25.57,Stres Amonia
+Synthetic_Stres_Amonia,27.88,75.04,34.87,26.83,Stres Amonia
+Synthetic_Stres_Amonia,23.59,68.78,24.14,22.7,Stres Amonia
+Synthetic_Stres_Amonia,26.56,82.64,29.95,25.91,Stres Amonia
+Synthetic_Stres_Amonia,23.13,83.85,20.84,22.69,Stres Amonia
+Synthetic_Stres_Amonia,24.64,70.3,44.15,23.7,Stres Amonia
+Synthetic_Stres_Amonia,22.14,77.05,33.19,21.59,Stres Amonia
+Synthetic_Stres_Amonia,25.33,56.32,36.16,23.85,Stres Amonia
+Synthetic_Stres_Amonia,24.66,62.07,24.89,23.45,Stres Amonia
+Synthetic_Stres_Amonia,22.32,66.36,23.39,21.49,Stres Amonia
+Synthetic_Stres_Amonia,27.63,68.36,48.31,26.33,Stres Amonia
+Synthetic_Stres_Amonia,27.82,57.66,42.81,26.06,Stres Amonia
+Synthetic_Stres_Amonia,27.1,75.93,35.02,26.15,Stres Amonia
+Synthetic_Stres_Amonia,24.02,56.18,38.71,22.71,Stres Amonia
+Synthetic_Stres_Amonia,25.94,64.96,51.6,24.69,Stres Amonia
+Synthetic_Stres_Amonia,21.32,85.88,49.31,21.01,Stres Amonia
+Synthetic_Stres_Amonia,21.82,56.97,49.21,20.83,Stres Amonia
+Synthetic_Stres_Amonia,22.09,72.65,52.05,21.44,Stres Amonia
+Synthetic_Stres_Amonia,24.97,68.11,35.58,23.93,Stres Amonia
+Synthetic_Stres_Amonia,21.44,86.97,30.87,21.16,Stres Amonia
+Synthetic_Stres_Amonia,22.33,64.44,53.75,21.45,Stres Amonia
+Synthetic_Stres_Amonia,21.66,83.62,44.77,21.29,Stres Amonia
+Synthetic_Stres_Amonia,26.81,87.2,49.48,26.32,Stres Amonia
+Synthetic_Stres_Amonia,27.6,59.19,47.85,25.93,Stres Amonia
+Synthetic_Stres_Amonia,24.82,72.94,51.46,23.95,Stres Amonia
+Synthetic_Stres_Amonia,27.8,78.26,36.9,26.9,Stres Amonia
+Synthetic_Stres_Amonia,24.19,67.75,32.66,23.22,Stres Amonia
+Synthetic_Stres_Amonia,23.74,57.96,22.71,22.52,Stres Amonia
+Synthetic_Stres_Amonia,26.46,69.72,52.57,25.33,Stres Amonia
+Synthetic_Stres_Amonia,25.29,56.16,25.51,23.81,Stres Amonia
+Synthetic_Stres_Amonia,22.44,87.2,27.65,22.12,Stres Amonia
+Synthetic_Stres_Amonia,24.61,85.89,54.2,24.16,Stres Amonia
+Synthetic_Stres_Amonia,22.65,56.62,25.38,21.54,Stres Amonia
+Synthetic_Stres_Amonia,21.44,61.44,39.9,20.6,Stres Amonia
+Synthetic_Stres_Amonia,27.39,72.73,41.91,26.29,Stres Amonia
+Synthetic_Stres_Amonia,22.41,81.42,41.62,21.95,Stres Amonia
+Synthetic_Stres_Amonia,27.05,86.31,32.18,26.51,Stres Amonia
+Synthetic_Stres_Amonia,21.63,62.46,35.32,20.79,Stres Amonia
+Synthetic_Stres_Amonia,27.62,67.48,46.98,26.29,Stres Amonia
+Synthetic_Stres_Amonia,24.78,61.03,31.23,23.53,Stres Amonia
+Synthetic_Stres_Amonia,25.57,77.2,35.22,24.78,Stres Amonia
+Synthetic_Stres_Amonia,22.6,78.82,25.91,22.06,Stres Amonia
+Synthetic_Stres_Amonia,27.56,61.2,23.76,25.97,Stres Amonia
+Synthetic_Stres_Amonia,24.48,72.15,37.79,23.61,Stres Amonia
+Synthetic_Stres_Amonia,24.06,87.83,37.02,23.69,Stres Amonia
+Synthetic_Stres_Amonia,24.35,68.92,22.34,23.39,Stres Amonia
+Synthetic_Stres_Amonia,25.15,62.52,42.32,23.9,Stres Amonia
+Synthetic_Stres_Amonia,21.36,87.39,36.42,21.08,Stres Amonia
+Synthetic_Stres_Amonia,27.28,70.69,22.11,26.11,Stres Amonia
+Synthetic_Stres_Amonia,26.76,76.39,47.36,25.85,Stres Amonia
+Synthetic_Stres_Amonia,24.0,76.05,49.97,23.28,Stres Amonia
+Synthetic_Stres_Amonia,25.42,66.47,43.19,24.27,Stres Amonia
+Synthetic_Stres_Amonia,25.7,86.7,32.98,25.24,Stres Amonia
+Synthetic_Stres_Amonia,23.98,81.8,37.7,23.44,Stres Amonia
+Synthetic_Stres_Amonia,26.16,70.17,27.54,25.07,Stres Amonia
+Synthetic_Stres_Amonia,26.22,59.33,26.95,24.73,Stres Amonia
+Synthetic_Stres_Amonia,25.39,79.66,51.31,24.69,Stres Amonia
+Synthetic_Stres_Amonia,22.91,58.65,53.46,21.82,Stres Amonia
+Synthetic_Stres_Amonia,22.08,61.52,30.2,21.16,Stres Amonia
+Synthetic_Stres_Amonia,24.71,84.13,46.62,24.2,Stres Amonia
+Synthetic_Stres_Amonia,25.96,60.78,32.52,24.55,Stres Amonia
+Synthetic_Stres_Amonia,24.35,59.87,29.57,23.11,Stres Amonia
+Synthetic_Stres_Amonia,23.16,59.2,39.26,22.05,Stres Amonia
+Synthetic_Stres_Amonia,25.94,57.31,36.84,24.41,Stres Amonia
+Synthetic_Stres_Amonia,26.48,79.68,48.53,25.71,Stres Amonia
+Synthetic_Stres_Amonia,24.14,82.08,28.43,23.6,Stres Amonia
+Synthetic_Stres_Amonia,23.53,60.82,36.36,22.42,Stres Amonia
+Synthetic_Stres_Amonia,23.74,62.95,46.31,22.67,Stres Amonia
+Synthetic_Stres_Amonia,23.2,64.0,24.58,22.22,Stres Amonia
+Synthetic_Stres_Amonia,24.07,65.0,32.92,23.02,Stres Amonia
+Synthetic_Stres_Amonia,22.65,80.18,52.55,22.15,Stres Amonia
+Synthetic_Stres_Amonia,24.49,76.22,50.35,23.74,Stres Amonia
+Synthetic_Stres_Amonia,27.99,75.25,51.14,26.95,Stres Amonia
+Synthetic_Stres_Amonia,27.36,81.12,36.13,26.6,Stres Amonia
+Synthetic_Stres_Amonia,21.57,55.52,36.7,20.58,Stres Amonia
+Synthetic_Stres_Amonia,24.46,68.44,39.89,23.48,Stres Amonia
+Synthetic_Stres_Amonia,24.87,82.61,23.8,24.3,Stres Amonia
+Synthetic_Stres_Amonia,22.58,81.17,49.67,22.1,Stres Amonia
+Synthetic_Stres_Amonia,23.2,68.25,29.38,22.33,Stres Amonia
+Synthetic_Stres_Amonia,25.24,85.98,32.06,24.77,Stres Amonia
+Synthetic_Stres_Amonia,24.9,64.78,25.94,23.75,Stres Amonia
+Synthetic_Stres_Amonia,22.37,56.91,53.23,21.3,Stres Amonia
+Synthetic_Stres_Amonia,23.82,82.53,43.85,23.31,Stres Amonia
+Synthetic_Stres_Amonia,22.34,60.79,48.42,21.38,Stres Amonia
+Synthetic_Stres_Amonia,22.85,85.14,24.9,22.46,Stres Amonia
+Synthetic_Stres_Amonia,25.74,81.88,28.23,25.11,Stres Amonia
+Synthetic_Stres_Amonia,22.93,86.83,29.26,22.59,Stres Amonia
+Synthetic_Stres_Amonia,24.01,69.27,28.86,23.09,Stres Amonia
+Synthetic_Stres_Amonia,26.43,80.47,33.24,25.7,Stres Amonia
+Synthetic_Stres_Amonia,26.85,62.03,20.15,25.38,Stres Amonia
+Synthetic_Stres_Amonia,25.0,87.8,21.35,24.6,Stres Amonia
+Synthetic_Stres_Amonia,22.46,72.12,48.35,21.76,Stres Amonia
+Synthetic_Stres_Amonia,21.62,68.04,46.15,20.91,Stres Amonia
+Synthetic_Stres_Amonia,23.6,61.23,26.84,22.5,Stres Amonia
+Synthetic_Stres_Amonia,23.87,70.82,50.16,23.01,Stres Amonia
+Synthetic_Stres_Amonia,25.5,77.78,54.4,24.73,Stres Amonia
+Synthetic_Stres_Amonia,23.88,68.31,52.32,22.95,Stres Amonia
+Synthetic_Stres_Amonia,22.72,79.08,46.41,22.18,Stres Amonia
+Synthetic_Stres_Amonia,21.68,70.45,27.02,21.02,Stres Amonia
+Synthetic_Stres_Amonia,22.3,70.31,30.13,21.57,Stres Amonia
+Synthetic_Stres_Amonia,26.57,84.95,48.1,26.0,Stres Amonia
+Synthetic_Stres_Amonia,22.86,64.05,28.92,21.92,Stres Amonia
+Synthetic_Stres_Amonia,21.95,86.15,34.07,21.62,Stres Amonia
+Synthetic_Stres_Amonia,22.57,82.94,33.97,22.14,Stres Amonia
+Synthetic_Stres_Amonia,21.25,60.34,42.37,20.4,Stres Amonia
+Synthetic_Stres_Amonia,26.48,61.96,52.11,25.06,Stres Amonia
+Synthetic_Stres_Amonia,26.96,83.0,27.97,26.3,Stres Amonia
+Synthetic_Stres_Amonia,21.35,83.62,30.7,21.0,Stres Amonia
+Synthetic_Stres_Amonia,25.33,80.08,24.49,24.66,Stres Amonia
+Synthetic_Stres_Amonia,26.47,85.97,45.49,25.94,Stres Amonia
+Synthetic_Stres_Amonia,24.09,83.93,38.46,23.61,Stres Amonia
+Synthetic_Stres_Amonia,26.21,82.08,46.23,25.56,Stres Amonia
+Synthetic_Stres_Amonia,23.01,58.89,28.34,21.92,Stres Amonia
+Synthetic_Stres_Amonia,24.52,71.67,40.39,23.63,Stres Amonia
+Synthetic_Stres_Amonia,23.77,80.97,51.96,23.21,Stres Amonia
+Synthetic_Stres_Amonia,22.73,79.31,43.73,22.19,Stres Amonia
+Synthetic_Stres_Amonia,24.66,61.22,47.83,23.43,Stres Amonia
+Synthetic_Stres_Amonia,27.72,78.82,52.13,26.85,Stres Amonia
+Synthetic_Stres_Amonia,27.89,66.62,42.34,26.49,Stres Amonia
+Synthetic_Stres_Amonia,24.32,87.56,23.28,23.94,Stres Amonia
+Synthetic_Stres_Amonia,23.89,83.89,29.94,23.41,Stres Amonia
+Synthetic_Stres_Amonia,26.51,67.63,54.3,25.3,Stres Amonia
+Synthetic_Stres_Amonia,27.18,64.94,46.96,25.8,Stres Amonia
+Synthetic_Stres_Amonia,23.36,75.01,43.05,22.66,Stres Amonia
+Synthetic_Stres_Amonia,26.81,55.81,27.71,25.11,Stres Amonia
+Synthetic_Stres_Amonia,25.98,73.6,37.35,25.04,Stres Amonia
+Synthetic_Stres_Amonia,21.39,66.49,50.28,20.66,Stres Amonia
+Synthetic_Stres_Amonia,21.22,68.08,53.08,20.54,Stres Amonia
+Synthetic_Stres_Amonia,21.36,79.74,29.02,20.92,Stres Amonia
+Synthetic_Stres_Amonia,27.07,79.62,51.0,26.27,Stres Amonia
+Synthetic_Stres_Amonia,22.51,72.53,47.27,21.82,Stres Amonia
+Synthetic_Stres_Amonia,22.72,62.61,20.95,21.76,Stres Amonia
+Synthetic_Stres_Amonia,27.71,78.43,42.24,26.82,Stres Amonia
+Synthetic_Stres_Amonia,26.21,72.54,36.66,25.2,Stres Amonia
+Synthetic_Stres_Amonia,24.15,76.13,27.05,23.43,Stres Amonia
+Synthetic_Stres_Amonia,27.22,81.79,32.23,26.49,Stres Amonia
+Synthetic_Stres_Amonia,25.05,59.65,54.03,23.72,Stres Amonia
+Synthetic_Stres_Amonia,27.32,85.42,31.63,26.74,Stres Amonia
+Synthetic_Stres_Amonia,22.18,61.99,23.15,21.27,Stres Amonia
+Synthetic_Stres_Amonia,21.84,57.35,54.64,20.86,Stres Amonia
+Synthetic_Stres_Amonia,21.52,59.37,48.95,20.62,Stres Amonia
+Synthetic_Stres_Amonia,25.06,80.56,42.08,24.42,Stres Amonia
+Synthetic_Stres_Amonia,27.18,76.07,38.27,26.23,Stres Amonia
+Synthetic_Stres_Amonia,25.99,69.76,32.11,24.9,Stres Amonia
+Synthetic_Stres_Amonia,24.27,60.6,47.88,23.07,Stres Amonia
+Synthetic_Stres_Amonia,22.82,60.07,28.62,21.78,Stres Amonia
+Synthetic_Stres_Amonia,26.89,65.9,44.01,25.57,Stres Amonia
+Synthetic_Stres_Amonia,26.99,57.57,46.78,25.34,Stres Amonia
+Synthetic_Stres_Amonia,23.15,62.15,44.11,22.13,Stres Amonia
+Synthetic_Stres_Amonia,27.37,64.74,39.91,25.95,Stres Amonia
+Synthetic_Stres_Amonia,23.03,73.29,41.77,22.31,Stres Amonia
+Synthetic_Stres_Amonia,25.27,75.58,24.73,24.45,Stres Amonia
+Synthetic_Stres_Amonia,25.85,77.27,43.89,25.05,Stres Amonia
+Synthetic_Stres_Amonia,21.52,69.75,34.32,20.85,Stres Amonia
+Synthetic_Stres_Amonia,21.61,62.34,35.43,20.77,Stres Amonia
+Synthetic_Stres_Amonia,26.2,62.82,49.04,24.84,Stres Amonia
+Synthetic_Stres_Amonia,24.82,80.09,36.54,24.18,Stres Amonia
+Synthetic_Stres_Amonia,24.49,75.45,52.48,23.73,Stres Amonia
+Synthetic_Stres_Amonia,24.44,72.45,41.07,23.58,Stres Amonia
+Synthetic_Stres_Amonia,26.16,57.37,38.05,24.61,Stres Amonia
+Synthetic_Stres_Amonia,24.37,85.42,37.27,23.92,Stres Amonia
+Synthetic_Stres_Amonia,24.28,86.75,35.77,23.87,Stres Amonia
+Synthetic_Stres_Amonia,22.27,62.16,23.33,21.34,Stres Amonia
+Synthetic_Stres_Amonia,21.0,69.25,46.92,20.37,Stres Amonia
+Synthetic_Stres_Amonia,26.13,56.06,39.95,24.54,Stres Amonia
+Synthetic_Stres_Amonia,22.08,86.06,25.86,21.75,Stres Amonia
+Synthetic_Stres_Amonia,25.39,65.77,42.45,24.22,Stres Amonia
+Synthetic_Stres_Amonia,23.89,80.07,28.07,23.3,Stres Amonia
+Synthetic_Stres_Amonia,27.34,71.51,46.46,26.2,Stres Amonia
+Synthetic_Stres_Amonia,26.95,87.96,27.84,26.48,Stres Amonia
+Synthetic_Stres_Amonia,23.01,63.26,29.2,22.03,Stres Amonia
+Synthetic_Stres_Amonia,25.08,87.79,54.66,24.67,Stres Amonia
+Synthetic_Stres_Amonia,24.69,76.09,50.1,23.92,Stres Amonia
+Synthetic_Stres_Amonia,27.53,61.73,38.5,25.97,Stres Amonia
+Synthetic_Stres_Amonia,26.83,65.01,35.39,25.48,Stres Amonia
+Synthetic_Stres_Amonia,26.59,63.88,31.23,25.22,Stres Amonia
+Synthetic_Stres_Amonia,24.83,73.51,37.69,23.97,Stres Amonia
+Synthetic_Stres_Amonia,25.46,68.47,46.22,24.38,Stres Amonia
+Synthetic_Stres_Amonia,23.33,65.91,24.45,22.39,Stres Amonia
+Synthetic_Stres_Amonia,22.32,83.07,35.62,21.91,Stres Amonia
+Synthetic_Stres_Amonia,22.6,80.06,39.39,22.09,Stres Amonia
+Synthetic_Stres_Amonia,21.15,65.44,26.2,20.43,Stres Amonia
+Synthetic_Stres_Amonia,25.59,64.08,22.27,24.34,Stres Amonia
+Synthetic_Stres_Amonia,21.38,74.2,20.76,20.83,Stres Amonia
+Synthetic_Stres_Amonia,26.94,60.13,41.23,25.39,Stres Amonia
+Synthetic_Stres_Amonia,24.11,69.61,22.51,23.2,Stres Amonia
+Synthetic_Stres_Amonia,26.62,84.47,20.39,26.03,Stres Amonia
+Synthetic_Stres_Amonia,22.25,84.83,39.23,21.88,Stres Amonia
+Synthetic_Stres_Amonia,22.05,61.69,43.1,21.14,Stres Amonia
+Synthetic_Stres_Amonia,26.07,74.78,53.36,25.16,Stres Amonia
+Synthetic_Stres_Amonia,24.46,64.91,36.7,23.36,Stres Amonia
+Synthetic_Stres_Amonia,23.52,62.41,21.61,22.46,Stres Amonia
+Synthetic_Stres_Amonia,23.47,78.48,20.65,22.86,Stres Amonia
+Synthetic_Stres_Amonia,24.07,76.25,41.36,23.36,Stres Amonia
+Synthetic_Stres_Amonia,26.44,81.75,44.91,25.76,Stres Amonia
+Synthetic_Stres_Amonia,21.72,70.68,41.12,21.05,Stres Amonia
+Synthetic_Stres_Amonia,22.72,56.4,27.83,21.59,Stres Amonia
+Synthetic_Stres_Amonia,24.18,68.66,26.18,23.23,Stres Amonia
+Synthetic_Stres_Amonia,26.77,85.55,27.05,26.22,Stres Amonia
+Synthetic_Stres_Amonia,27.51,55.59,52.37,25.7,Stres Amonia
+Synthetic_Stres_Amonia,27.66,55.4,46.71,25.83,Stres Amonia
+Synthetic_Stres_Amonia,24.85,57.58,49.74,23.48,Stres Amonia
+Synthetic_Stres_Amonia,25.3,75.29,34.6,24.46,Stres Amonia
+Synthetic_Stres_Amonia,25.0,60.07,45.89,23.69,Stres Amonia
+Synthetic_Stres_Amonia,21.53,79.08,49.71,21.06,Stres Amonia
+Synthetic_Stres_Amonia,24.31,71.82,30.93,23.44,Stres Amonia
+Synthetic_Stres_Amonia,27.79,79.19,32.91,26.92,Stres Amonia
+Synthetic_Stres_Amonia,22.22,62.25,36.24,21.31,Stres Amonia
+Synthetic_Stres_Amonia,27.6,79.23,27.53,26.75,Stres Amonia
+Synthetic_Stres_Amonia,27.02,67.48,49.81,25.75,Stres Amonia
+Synthetic_Stres_Amonia,22.69,75.42,52.43,22.06,Stres Amonia
+Synthetic_Stres_Amonia,22.81,77.87,54.56,22.23,Stres Amonia
+Synthetic_Stres_Amonia,22.05,57.92,43.6,21.06,Stres Amonia
+Synthetic_Stres_Amonia,23.38,57.35,36.64,22.19,Stres Amonia
+Synthetic_Stres_Amonia,26.28,64.41,31.73,24.97,Stres Amonia
+Synthetic_Stres_Amonia,26.92,72.16,49.5,25.84,Stres Amonia
+Synthetic_Stres_Amonia,24.12,86.45,42.78,23.72,Stres Amonia
+Synthetic_Stres_Amonia,21.81,84.21,37.12,21.45,Stres Amonia
+Synthetic_Stres_Amonia,21.99,60.04,44.06,21.05,Stres Amonia
+Synthetic_Stres_Amonia,21.33,64.46,24.89,20.57,Stres Amonia
+Synthetic_Stres_Amonia,24.09,68.67,38.27,23.15,Stres Amonia
+Synthetic_Stres_Amonia,22.96,56.06,41.5,21.79,Stres Amonia
+Synthetic_Stres_Amonia,23.62,76.49,23.8,22.94,Stres Amonia
+Synthetic_Stres_Amonia,21.1,63.19,35.98,20.33,Stres Amonia
+Synthetic_Stres_Amonia,23.76,81.74,33.22,23.23,Stres Amonia
+Synthetic_Stres_Amonia,24.71,74.59,20.76,23.9,Stres Amonia
+Synthetic_Stres_Amonia,24.61,66.38,34.74,23.54,Stres Amonia
+Synthetic_Stres_Amonia,21.7,80.83,52.98,21.27,Stres Amonia
+Synthetic_Stres_Amonia,21.16,74.85,46.73,20.63,Stres Amonia
+Synthetic_Stres_Amonia,22.99,80.99,42.13,22.49,Stres Amonia
+Synthetic_Stres_Amonia,27.5,87.37,21.48,26.99,Stres Amonia
+Synthetic_Stres_Amonia,24.11,73.05,25.14,23.3,Stres Amonia
+Synthetic_Stres_Amonia,23.35,87.59,20.57,23.01,Stres Amonia
+Synthetic_Stres_Amonia,24.17,82.81,31.34,23.65,Stres Amonia
+Synthetic_Stres_Amonia,24.36,87.28,36.62,23.97,Stres Amonia
+Synthetic_Stres_Amonia,21.92,56.71,53.09,20.91,Stres Amonia
+Synthetic_Stres_Amonia,22.86,71.63,23.17,22.12,Stres Amonia
+Synthetic_Stres_Amonia,23.97,85.69,37.58,23.54,Stres Amonia
+Synthetic_Stres_Amonia,27.8,63.54,37.66,26.28,Stres Amonia
+Synthetic_Stres_Amonia,27.02,69.79,29.78,25.84,Stres Amonia
+Synthetic_Stres_Amonia,26.99,67.87,38.58,25.73,Stres Amonia
+Synthetic_Stres_Amonia,27.84,61.15,30.55,26.22,Stres Amonia
+Synthetic_Stres_Amonia,21.22,67.93,27.01,20.54,Stres Amonia
+Synthetic_Stres_Amonia,25.76,60.98,43.62,24.39,Stres Amonia
+Synthetic_Stres_Amonia,22.84,66.72,32.21,21.97,Stres Amonia
+Synthetic_Stres_Amonia,26.02,70.39,32.65,24.95,Stres Amonia
+Synthetic_Stres_Amonia,26.97,73.87,27.48,25.95,Stres Amonia
+Synthetic_Stres_Amonia,27.3,66.31,21.36,25.95,Stres Amonia
+Synthetic_Stres_Amonia,24.46,59.09,28.35,23.19,Stres Amonia
+Synthetic_Stres_Amonia,26.23,59.31,48.24,24.74,Stres Amonia
+Synthetic_Stres_Amonia,27.56,75.02,44.86,26.54,Stres Amonia
+Synthetic_Stres_Amonia,26.0,87.76,31.95,25.56,Stres Amonia
+Synthetic_Stres_Amonia,22.14,72.13,38.66,21.47,Stres Amonia
+Synthetic_Stres_Amonia,22.25,75.23,20.49,21.64,Stres Amonia
+Synthetic_Stres_Amonia,27.49,63.73,21.38,26.02,Stres Amonia
+Synthetic_Stres_Amonia,21.76,62.93,29.59,20.91,Stres Amonia
+Synthetic_Stres_Amonia,21.23,64.22,26.75,20.47,Stres Amonia
+Synthetic_Stres_Amonia,23.65,67.71,31.87,22.72,Stres Amonia
+Synthetic_Stres_Amonia,23.3,57.96,20.88,22.14,Stres Amonia
+Synthetic_Stres_Amonia,22.41,79.97,54.68,21.92,Stres Amonia
+Synthetic_Stres_Amonia,27.5,71.64,38.61,26.35,Stres Amonia
+Synthetic_Stres_Amonia,23.2,80.54,46.77,22.67,Stres Amonia
+Synthetic_Stres_Amonia,26.91,84.55,35.2,26.31,Stres Amonia
+Synthetic_Stres_Amonia,26.37,81.61,30.8,25.69,Stres Amonia
+Synthetic_Stres_Amonia,27.5,58.11,54.8,25.8,Stres Amonia
+Synthetic_Stres_Amonia,26.39,58.08,42.97,24.83,Stres Amonia
+Synthetic_Stres_Amonia,21.24,80.42,47.97,20.82,Stres Amonia
+Synthetic_Stres_Amonia,25.22,83.28,23.43,24.66,Stres Amonia
+Synthetic_Stres_Amonia,22.93,68.67,21.49,22.1,Stres Amonia
+Synthetic_Stres_Amonia,24.14,63.75,33.75,23.04,Stres Amonia
+Synthetic_Stres_Amonia,23.98,84.02,29.46,23.5,Stres Amonia
+Synthetic_Stres_Amonia,27.26,69.06,31.47,26.02,Stres Amonia
+Synthetic_Stres_Amonia,24.52,68.79,29.01,23.54,Stres Amonia
+Synthetic_Stres_Amonia,24.52,60.01,32.32,23.26,Stres Amonia
+Synthetic_Stres_Amonia,24.96,68.64,48.84,23.93,Stres Amonia
+Synthetic_Stres_Amonia,22.8,87.0,47.47,22.46,Stres Amonia
+Synthetic_Stres_Amonia,24.69,60.61,48.64,23.43,Stres Amonia
+Synthetic_Stres_Amonia,25.09,63.69,52.54,23.89,Stres Amonia
+Synthetic_Stres_Amonia,21.81,73.61,45.24,21.2,Stres Amonia
+Synthetic_Stres_Amonia,21.41,74.73,48.56,20.86,Stres Amonia
+Synthetic_Stres_Amonia,21.47,71.9,29.05,20.86,Stres Amonia
+Synthetic_Stres_Amonia,25.64,58.92,52.8,24.21,Stres Amonia
+Synthetic_Stres_Amonia,27.26,61.14,31.31,25.71,Stres Amonia
+Synthetic_Stres_Amonia,25.11,78.7,35.49,24.41,Stres Amonia
+Synthetic_Stres_Amonia,22.09,58.44,54.99,21.1,Stres Amonia
+Synthetic_Stres_Amonia,24.19,83.79,36.88,23.7,Stres Amonia
+Synthetic_Stres_Amonia,27.46,57.9,23.99,25.75,Stres Amonia
+Synthetic_Stres_Amonia,27.51,86.27,31.02,26.95,Stres Amonia
+Synthetic_Stres_Amonia,23.49,69.93,34.57,22.64,Stres Amonia
+Synthetic_Stres_Amonia,22.33,84.65,28.87,21.95,Stres Amonia
+Synthetic_Stres_Amonia,25.94,57.22,21.36,24.41,Stres Amonia
+Synthetic_Stres_Amonia,25.58,66.19,42.94,24.4,Stres Amonia
+Synthetic_Stres_Amonia,21.66,86.35,46.2,21.35,Stres Amonia
+Synthetic_Stres_Amonia,27.13,59.5,31.21,25.54,Stres Amonia
+Synthetic_Stres_Amonia,23.58,72.73,30.39,22.8,Stres Amonia
+Synthetic_Stres_Amonia,21.42,67.17,28.91,20.71,Stres Amonia
+Synthetic_Stres_Amonia,23.7,61.5,29.17,22.59,Stres Amonia
+Synthetic_Stres_Amonia,25.39,67.81,32.09,24.29,Stres Amonia
+Synthetic_Stres_Amonia,24.74,80.47,33.26,24.11,Stres Amonia
+Synthetic_Stres_Amonia,25.11,86.88,38.27,24.68,Stres Amonia
+Synthetic_Stres_Amonia,27.37,81.19,22.06,26.61,Stres Amonia
+Synthetic_Stres_Amonia,24.0,78.04,54.53,23.35,Stres Amonia
+Synthetic_Stres_Amonia,24.21,58.06,39.67,22.93,Stres Amonia
+Synthetic_Bahaya,29.64,81.3,40.31,28.76,Bahaya
+Synthetic_Bahaya,35.01,85.43,45.16,34.08,Bahaya
+Synthetic_Bahaya,34.01,81.41,53.7,32.88,Bahaya
+Synthetic_Bahaya,36.32,56.28,42.25,33.35,Bahaya
+Synthetic_Bahaya,30.45,85.11,45.94,29.71,Bahaya
+Synthetic_Bahaya,32.28,61.58,33.56,30.15,Bahaya
+Synthetic_Bahaya,34.83,62.15,23.74,32.44,Bahaya
+Synthetic_Bahaya,36.49,81.75,27.99,35.24,Bahaya
+Synthetic_Bahaya,31.13,89.02,48.33,30.56,Bahaya
+Synthetic_Bahaya,33.99,65.77,31.97,31.92,Bahaya
+Synthetic_Bahaya,28.86,80.5,21.73,27.98,Bahaya
+Synthetic_Bahaya,28.54,80.53,57.95,27.69,Bahaya
+Synthetic_Bahaya,35.31,71.51,39.44,33.46,Bahaya
+Synthetic_Bahaya,32.43,66.36,40.87,30.55,Bahaya
+Synthetic_Bahaya,32.38,75.94,55.92,31.04,Bahaya
+Synthetic_Bahaya,37.46,57.76,35.39,34.44,Bahaya
+Synthetic_Bahaya,30.13,67.32,31.5,28.53,Bahaya
+Synthetic_Bahaya,30.07,81.74,39.85,29.18,Bahaya
+Synthetic_Bahaya,36.77,56.14,22.68,33.73,Bahaya
+Synthetic_Bahaya,32.13,57.81,30.51,29.81,Bahaya
+Synthetic_Bahaya,37.37,62.31,27.92,34.69,Bahaya
+Synthetic_Bahaya,33.66,72.43,43.22,32.02,Bahaya
+Synthetic_Bahaya,31.89,83.94,25.54,31.02,Bahaya
+Synthetic_Bahaya,32.36,79.14,54.73,31.19,Bahaya
+Synthetic_Bahaya,31.83,74.87,22.77,30.47,Bahaya
+Synthetic_Bahaya,30.03,57.42,49.12,27.97,Bahaya
+Synthetic_Bahaya,31.09,80.33,22.66,30.07,Bahaya
+Synthetic_Bahaya,36.26,84.24,23.56,35.2,Bahaya
+Synthetic_Bahaya,30.61,74.19,37.05,29.32,Bahaya
+Synthetic_Bahaya,35.66,72.11,40.03,33.82,Bahaya
+Synthetic_Bahaya,37.4,60.25,53.23,34.57,Bahaya
+Synthetic_Bahaya,28.97,71.72,55.45,27.69,Bahaya
+Synthetic_Bahaya,34.49,78.98,30.53,33.18,Bahaya
+Synthetic_Bahaya,32.27,67.83,40.86,30.49,Bahaya
+Synthetic_Bahaya,32.66,66.44,32.22,30.76,Bahaya
+Synthetic_Bahaya,30.76,67.78,26.0,29.12,Bahaya
+Synthetic_Bahaya,36.35,76.07,25.35,34.72,Bahaya
+Synthetic_Bahaya,34.74,84.67,29.5,33.78,Bahaya
+Synthetic_Bahaya,29.86,55.3,21.89,27.71,Bahaya
+Synthetic_Bahaya,35.36,89.55,21.8,34.68,Bahaya
+Synthetic_Bahaya,35.23,57.52,43.69,32.49,Bahaya
+Synthetic_Bahaya,35.3,67.57,20.44,33.2,Bahaya
+Synthetic_Bahaya,33.86,89.69,30.3,33.24,Bahaya
+Synthetic_Bahaya,30.21,59.34,42.21,28.21,Bahaya
+Synthetic_Bahaya,33.87,82.73,50.12,32.83,Bahaya
+Synthetic_Bahaya,36.53,83.2,29.89,35.38,Bahaya
+Synthetic_Bahaya,33.5,65.41,33.19,31.45,Bahaya
+Synthetic_Bahaya,36.89,78.87,58.98,35.41,Bahaya
+Synthetic_Bahaya,32.25,73.81,39.48,30.8,Bahaya
+Synthetic_Bahaya,29.47,63.28,41.11,27.75,Bahaya
+Synthetic_Bahaya,29.11,87.6,24.95,28.54,Bahaya
+Synthetic_Bahaya,30.28,81.79,23.88,29.39,Bahaya
+Synthetic_Bahaya,36.6,80.4,22.74,35.25,Bahaya
+Synthetic_Bahaya,34.73,77.11,50.29,33.28,Bahaya
+Synthetic_Bahaya,35.95,80.14,43.45,34.63,Bahaya
+Synthetic_Bahaya,31.4,79.4,58.28,30.32,Bahaya
+Synthetic_Bahaya,33.79,78.25,37.49,32.48,Bahaya
+Synthetic_Bahaya,35.31,89.92,26.42,34.65,Bahaya
+Synthetic_Bahaya,30.32,73.88,39.26,29.03,Bahaya
+Synthetic_Bahaya,33.64,56.72,36.17,31.06,Bahaya
+Synthetic_Bahaya,33.75,75.48,46.29,32.28,Bahaya
+Synthetic_Bahaya,34.98,77.45,51.61,33.54,Bahaya
+Synthetic_Bahaya,34.12,73.81,44.25,32.52,Bahaya
+Synthetic_Bahaya,29.41,64.56,41.1,27.76,Bahaya
+Synthetic_Bahaya,36.36,78.77,23.62,34.91,Bahaya
+Synthetic_Bahaya,33.83,62.76,49.36,31.59,Bahaya
+Synthetic_Bahaya,35.95,75.77,43.65,34.33,Bahaya
+Synthetic_Bahaya,31.55,70.62,54.56,29.99,Bahaya
+Synthetic_Bahaya,35.01,73.19,34.73,33.3,Bahaya
+Synthetic_Bahaya,28.95,60.01,27.72,27.15,Bahaya
+Synthetic_Bahaya,31.86,88.05,40.21,31.21,Bahaya
+Synthetic_Bahaya,30.61,58.7,33.53,28.54,Bahaya
+Synthetic_Bahaya,35.84,68.42,50.9,33.74,Bahaya
+Synthetic_Bahaya,35.72,58.88,44.35,33.01,Bahaya
+Synthetic_Bahaya,37.13,69.07,22.04,34.95,Bahaya
+Synthetic_Bahaya,36.81,85.93,40.89,35.83,Bahaya
+Synthetic_Bahaya,33.47,62.41,52.78,31.25,Bahaya
+Synthetic_Bahaya,32.99,56.19,47.32,30.46,Bahaya
+Synthetic_Bahaya,37.05,84.02,31.09,35.93,Bahaya
+Synthetic_Bahaya,28.98,87.91,57.48,28.43,Bahaya
+Synthetic_Bahaya,33.29,77.48,38.5,31.97,Bahaya
+Synthetic_Bahaya,32.28,59.18,23.87,30.02,Bahaya
+Synthetic_Bahaya,30.59,84.28,25.83,29.81,Bahaya
+Synthetic_Bahaya,30.54,74.2,28.61,29.25,Bahaya
+Synthetic_Bahaya,29.97,74.72,34.72,28.75,Bahaya
+Synthetic_Bahaya,34.14,86.93,26.04,33.34,Bahaya
+Synthetic_Bahaya,36.72,86.59,53.16,35.79,Bahaya
+Synthetic_Bahaya,34.18,76.71,45.57,32.75,Bahaya
+Synthetic_Bahaya,34.71,55.58,58.32,31.92,Bahaya
+Synthetic_Bahaya,33.77,82.35,35.09,32.71,Bahaya
+Synthetic_Bahaya,28.61,72.84,40.29,27.42,Bahaya
+Synthetic_Bahaya,32.43,66.89,29.99,30.58,Bahaya
+Synthetic_Bahaya,33.25,68.13,58.8,31.39,Bahaya
+Synthetic_Bahaya,30.06,66.19,31.76,28.42,Bahaya
+Synthetic_Bahaya,33.39,72.47,45.75,31.77,Bahaya
+Synthetic_Bahaya,37.05,64.98,47.71,34.59,Bahaya
+Synthetic_Bahaya,28.73,64.18,38.55,27.13,Bahaya
+Synthetic_Bahaya,28.78,76.62,47.13,27.74,Bahaya
+Synthetic_Bahaya,35.22,73.08,44.16,33.48,Bahaya
+Synthetic_Bahaya,32.06,56.44,24.0,29.68,Bahaya
+Synthetic_Bahaya,34.39,89.84,20.63,33.77,Bahaya
+Synthetic_Bahaya,33.52,81.29,53.07,32.41,Bahaya
+Synthetic_Bahaya,33.41,76.7,47.87,32.03,Bahaya
+Synthetic_Bahaya,36.23,59.28,57.05,33.47,Bahaya
+Synthetic_Bahaya,28.73,84.27,23.07,28.04,Bahaya
+Synthetic_Bahaya,30.25,55.14,37.81,28.05,Bahaya
+Synthetic_Bahaya,31.51,60.81,38.04,29.43,Bahaya
+Synthetic_Bahaya,32.12,81.87,55.73,31.13,Bahaya
+Synthetic_Bahaya,34.37,59.35,31.82,31.86,Bahaya
+Synthetic_Bahaya,36.72,58.11,36.27,33.82,Bahaya
+Synthetic_Bahaya,36.98,88.27,36.45,36.16,Bahaya
+Synthetic_Bahaya,34.51,70.99,50.14,32.7,Bahaya
+Synthetic_Bahaya,28.78,60.05,44.57,27.0,Bahaya
+Synthetic_Bahaya,30.59,78.31,34.05,29.5,Bahaya
+Synthetic_Bahaya,36.48,83.67,39.71,35.36,Bahaya
+Synthetic_Bahaya,35.46,64.49,39.77,33.14,Bahaya
+Synthetic_Bahaya,30.28,85.13,52.92,29.55,Bahaya
+Synthetic_Bahaya,36.62,85.71,58.38,35.64,Bahaya
+Synthetic_Bahaya,30.56,87.61,42.85,29.93,Bahaya
+Synthetic_Bahaya,32.3,74.61,33.7,30.89,Bahaya
+Synthetic_Bahaya,31.1,63.45,23.3,29.2,Bahaya
+Synthetic_Bahaya,32.97,86.07,45.21,32.17,Bahaya
+Synthetic_Bahaya,33.19,70.0,38.58,31.44,Bahaya
+Synthetic_Bahaya,30.38,83.8,27.94,29.58,Bahaya
+Synthetic_Bahaya,34.95,81.6,42.99,33.78,Bahaya
+Synthetic_Bahaya,36.27,65.19,55.26,33.91,Bahaya
+Synthetic_Bahaya,35.06,82.96,46.58,33.97,Bahaya
+Synthetic_Bahaya,36.12,89.76,36.81,35.43,Bahaya
+Synthetic_Bahaya,35.83,81.06,38.11,34.57,Bahaya
+Synthetic_Bahaya,36.84,68.8,42.62,34.67,Bahaya
+Synthetic_Bahaya,29.45,62.9,53.63,27.72,Bahaya
+Synthetic_Bahaya,32.07,68.79,29.84,30.36,Bahaya
+Synthetic_Bahaya,32.92,83.2,55.81,31.96,Bahaya
+Synthetic_Bahaya,29.13,75.12,38.69,27.99,Bahaya
+Synthetic_Bahaya,34.03,70.65,35.95,32.24,Bahaya
+Synthetic_Bahaya,32.75,75.37,40.04,31.35,Bahaya
+Synthetic_Bahaya,32.75,83.62,49.83,31.82,Bahaya
+Synthetic_Bahaya,31.57,83.02,54.15,30.67,Bahaya
+Synthetic_Bahaya,29.88,75.39,31.41,28.7,Bahaya
+Synthetic_Bahaya,35.15,63.36,46.86,32.8,Bahaya
+Synthetic_Bahaya,30.8,72.89,57.95,29.42,Bahaya
+Synthetic_Bahaya,31.93,85.65,59.48,31.15,Bahaya
+Synthetic_Bahaya,36.37,60.81,52.79,33.7,Bahaya
+Synthetic_Bahaya,28.79,68.77,54.83,27.4,Bahaya
+Synthetic_Bahaya,34.7,73.65,35.51,33.04,Bahaya
+Synthetic_Bahaya,35.81,79.83,38.74,34.47,Bahaya
+Synthetic_Bahaya,36.53,63.05,26.82,34.0,Bahaya
+Synthetic_Bahaya,34.29,89.02,29.89,33.61,Bahaya
+Synthetic_Bahaya,30.75,59.88,54.42,28.71,Bahaya
+Synthetic_Bahaya,30.54,72.61,59.63,29.17,Bahaya
+Synthetic_Bahaya,28.61,74.48,40.49,27.49,Bahaya
+Synthetic_Bahaya,35.77,67.43,36.41,33.61,Bahaya
+Synthetic_Bahaya,30.01,80.93,51.39,29.09,Bahaya
+Synthetic_Bahaya,29.73,68.77,55.72,28.25,Bahaya
+Synthetic_Bahaya,28.52,65.46,42.2,27.01,Bahaya
+Synthetic_Bahaya,31.51,64.52,38.4,29.63,Bahaya
+Synthetic_Bahaya,30.13,73.54,48.27,28.84,Bahaya
+Synthetic_Bahaya,33.68,58.26,53.78,31.18,Bahaya
+Synthetic_Bahaya,30.07,81.77,34.42,29.19,Bahaya
+Synthetic_Bahaya,35.54,62.22,27.47,33.07,Bahaya
+Synthetic_Bahaya,32.97,56.15,29.01,30.45,Bahaya
+Synthetic_Bahaya,35.02,84.31,23.23,34.01,Bahaya
+Synthetic_Bahaya,36.44,82.91,54.79,35.27,Bahaya
+Synthetic_Bahaya,34.79,78.6,41.0,33.43,Bahaya
+Synthetic_Bahaya,34.38,87.17,24.02,33.58,Bahaya
+Synthetic_Bahaya,31.34,57.54,57.79,29.11,Bahaya
+Synthetic_Bahaya,32.51,78.64,53.64,31.31,Bahaya
+Synthetic_Bahaya,37.42,60.66,51.98,34.61,Bahaya
+Synthetic_Bahaya,36.49,56.71,50.16,33.52,Bahaya
+Synthetic_Bahaya,31.69,77.7,40.56,30.5,Bahaya
+Synthetic_Bahaya,30.84,59.73,24.68,28.79,Bahaya
+Synthetic_Bahaya,29.43,77.32,34.06,28.37,Bahaya
+Synthetic_Bahaya,30.45,79.22,47.47,29.42,Bahaya
+Synthetic_Bahaya,33.35,87.72,35.42,32.63,Bahaya
+Synthetic_Bahaya,36.02,57.63,49.59,33.18,Bahaya
+Synthetic_Bahaya,37.4,84.63,43.19,36.3,Bahaya
+Synthetic_Bahaya,34.14,67.37,47.18,32.14,Bahaya
+Synthetic_Bahaya,35.43,89.94,39.7,34.78,Bahaya
+Synthetic_Bahaya,29.05,75.86,24.76,27.96,Bahaya
+Synthetic_Bahaya,30.7,66.51,49.24,29.01,Bahaya
+Synthetic_Bahaya,30.15,60.8,21.8,28.24,Bahaya
+Synthetic_Bahaya,36.36,79.27,21.6,34.95,Bahaya
+Synthetic_Bahaya,28.75,74.55,31.3,27.62,Bahaya
+Synthetic_Bahaya,33.87,70.21,56.93,32.07,Bahaya
+Synthetic_Bahaya,31.09,78.77,22.16,29.99,Bahaya
+Synthetic_Bahaya,37.1,89.33,49.56,36.35,Bahaya
+Synthetic_Bahaya,32.69,62.7,52.5,30.57,Bahaya
+Synthetic_Bahaya,35.13,62.77,38.05,32.73,Bahaya
+Synthetic_Bahaya,32.67,83.92,47.35,31.75,Bahaya
+Synthetic_Bahaya,34.29,77.74,30.82,32.92,Bahaya
+Synthetic_Bahaya,31.85,56.6,51.48,29.5,Bahaya
+Synthetic_Bahaya,32.4,70.34,29.81,30.74,Bahaya
+Synthetic_Bahaya,30.38,75.57,29.3,29.17,Bahaya
+Synthetic_Bahaya,29.08,81.86,35.06,28.25,Bahaya
+Synthetic_Bahaya,31.92,70.1,52.6,30.3,Bahaya
+Synthetic_Bahaya,31.39,81.53,57.58,30.41,Bahaya
+Synthetic_Bahaya,34.45,70.11,49.91,32.59,Bahaya
+Synthetic_Bahaya,32.62,69.5,41.01,30.9,Bahaya
+Synthetic_Bahaya,31.36,58.65,36.59,29.19,Bahaya
+Synthetic_Bahaya,29.61,69.37,42.28,28.17,Bahaya
+Synthetic_Bahaya,36.88,56.27,44.86,33.83,Bahaya
+Synthetic_Bahaya,32.62,55.71,29.98,30.12,Bahaya
+Synthetic_Bahaya,29.57,62.59,30.98,27.81,Bahaya
+Synthetic_Bahaya,32.11,73.52,20.04,30.66,Bahaya
+Synthetic_Bahaya,29.96,58.27,41.99,27.94,Bahaya
+Synthetic_Bahaya,31.46,74.19,28.87,30.1,Bahaya
+Synthetic_Bahaya,28.72,87.95,24.33,28.18,Bahaya
+Synthetic_Bahaya,29.64,60.13,59.25,27.76,Bahaya
+Synthetic_Bahaya,34.06,76.36,59.47,32.62,Bahaya
+Synthetic_Bahaya,29.3,89.11,28.16,28.79,Bahaya
+Synthetic_Bahaya,34.11,69.7,35.36,32.26,Bahaya
+Synthetic_Bahaya,36.88,60.22,59.88,34.11,Bahaya
+Synthetic_Bahaya,31.91,77.71,58.72,30.7,Bahaya
+Synthetic_Bahaya,29.02,87.3,42.71,28.44,Bahaya
+Synthetic_Bahaya,34.84,60.22,41.34,32.32,Bahaya
+Synthetic_Bahaya,34.56,70.97,26.2,32.75,Bahaya
+Synthetic_Bahaya,30.7,84.9,21.38,29.93,Bahaya
+Synthetic_Bahaya,34.88,89.98,20.3,34.24,Bahaya
+Synthetic_Bahaya,29.95,78.6,22.4,28.92,Bahaya
+Synthetic_Bahaya,33.81,78.94,43.53,32.54,Bahaya
+Synthetic_Bahaya,31.79,79.4,43.77,30.68,Bahaya
+Synthetic_Bahaya,30.37,74.71,55.28,29.12,Bahaya
+Synthetic_Bahaya,34.5,71.51,32.86,32.73,Bahaya
+Synthetic_Bahaya,29.27,63.56,20.45,27.59,Bahaya
+Synthetic_Bahaya,37.38,62.79,52.6,34.73,Bahaya
+Synthetic_Bahaya,30.02,64.93,36.73,28.32,Bahaya
+Synthetic_Bahaya,31.42,82.94,58.31,30.52,Bahaya
+Synthetic_Bahaya,36.38,60.38,51.07,33.68,Bahaya
+Synthetic_Bahaya,29.83,86.97,40.72,29.21,Bahaya
+Synthetic_Bahaya,31.53,60.5,20.47,29.43,Bahaya
+Synthetic_Bahaya,30.73,86.99,51.89,30.07,Bahaya
+Synthetic_Bahaya,37.23,58.53,43.69,34.29,Bahaya
+Synthetic_Bahaya,30.81,74.0,32.82,29.49,Bahaya
+Synthetic_Bahaya,31.05,75.08,27.33,29.77,Bahaya
+Synthetic_Bahaya,32.72,77.78,25.13,31.46,Bahaya
+Synthetic_Bahaya,36.88,72.7,52.78,34.97,Bahaya
+Synthetic_Bahaya,34.39,79.85,48.65,33.14,Bahaya
+Synthetic_Bahaya,36.38,76.48,31.13,34.77,Bahaya
+Synthetic_Bahaya,29.4,76.22,22.65,28.29,Bahaya
+Synthetic_Bahaya,30.67,57.12,41.96,28.51,Bahaya
+Synthetic_Bahaya,29.94,76.36,51.63,28.8,Bahaya
+Synthetic_Bahaya,35.9,65.83,41.96,33.62,Bahaya
+Synthetic_Bahaya,33.57,71.55,46.2,31.88,Bahaya
+Synthetic_Bahaya,30.39,89.27,23.92,29.86,Bahaya
+Synthetic_Bahaya,35.96,75.79,29.79,34.34,Bahaya
+Synthetic_Bahaya,35.21,57.96,50.98,32.5,Bahaya
+Synthetic_Bahaya,33.81,58.88,23.18,31.34,Bahaya
+Synthetic_Bahaya,35.26,65.25,55.57,33.01,Bahaya
+Synthetic_Bahaya,35.36,79.44,31.14,34.02,Bahaya
+Synthetic_Bahaya,34.88,88.19,23.66,34.13,Bahaya
+Synthetic_Bahaya,31.44,63.21,35.73,29.49,Bahaya
+Synthetic_Bahaya,35.18,71.6,42.83,33.35,Bahaya
+Synthetic_Bahaya,31.33,59.95,30.68,29.23,Bahaya
+Synthetic_Bahaya,36.24,76.08,35.12,34.62,Bahaya
+Synthetic_Bahaya,35.61,57.26,30.16,32.8,Bahaya
+Synthetic_Bahaya,30.57,89.49,48.24,30.04,Bahaya
+Synthetic_Bahaya,34.06,55.17,27.37,31.33,Bahaya
+Synthetic_Bahaya,34.22,68.29,56.97,32.27,Bahaya
+Synthetic_Bahaya,35.38,70.66,49.98,33.47,Bahaya
+Synthetic_Bahaya,37.28,71.13,45.7,35.23,Bahaya
+Synthetic_Bahaya,36.77,63.7,55.46,34.25,Bahaya
+Synthetic_Bahaya,29.38,77.7,51.31,28.34,Bahaya
+Synthetic_Bahaya,34.03,72.34,44.69,32.35,Bahaya
+Synthetic_Bahaya,29.86,62.54,30.8,28.07,Bahaya
+Synthetic_Bahaya,33.88,70.47,29.78,32.1,Bahaya
+Synthetic_Bahaya,36.45,68.09,37.84,34.26,Bahaya
+Synthetic_Bahaya,32.19,61.37,49.27,30.06,Bahaya
+Synthetic_Bahaya,32.54,55.57,58.56,30.04,Bahaya
+Synthetic_Bahaya,35.84,80.32,54.76,34.53,Bahaya
+Synthetic_Bahaya,36.66,66.81,44.44,34.37,Bahaya
+Synthetic_Bahaya,33.98,64.36,28.88,31.82,Bahaya
+Synthetic_Bahaya,29.53,78.08,51.24,28.5,Bahaya
+Synthetic_Bahaya,35.35,66.07,28.21,33.15,Bahaya
+Synthetic_Bahaya,32.58,74.14,56.76,31.12,Bahaya
+Synthetic_Bahaya,36.37,87.06,54.01,35.49,Bahaya
+Synthetic_Bahaya,37.18,71.29,21.9,35.15,Bahaya
+Synthetic_Bahaya,29.25,68.66,30.31,27.81,Bahaya
+Synthetic_Bahaya,30.03,88.36,27.82,29.47,Bahaya
+Synthetic_Bahaya,37.13,81.63,45.64,35.84,Bahaya
+Synthetic_Bahaya,34.58,66.6,45.86,32.49,Bahaya
+Synthetic_Bahaya,30.18,87.82,32.07,29.58,Bahaya
+Synthetic_Bahaya,30.8,79.89,46.26,29.77,Bahaya
+Synthetic_Bahaya,32.56,77.14,26.38,31.27,Bahaya
+Synthetic_Bahaya,34.56,64.47,30.91,32.34,Bahaya
+Synthetic_Bahaya,29.96,66.63,33.25,28.35,Bahaya
+Synthetic_Bahaya,32.59,61.66,27.72,30.43,Bahaya
+Synthetic_Bahaya,33.38,59.51,47.56,30.99,Bahaya
+Synthetic_Bahaya,37.0,69.94,56.04,34.89,Bahaya
+Synthetic_Bahaya,29.38,56.5,48.85,27.36,Bahaya
+Synthetic_Bahaya,35.35,84.51,22.27,34.34,Bahaya
+Synthetic_Bahaya,35.49,68.18,32.13,33.41,Bahaya
+Synthetic_Bahaya,30.06,89.86,22.55,29.57,Bahaya
+Synthetic_Bahaya,35.94,77.38,49.4,34.43,Bahaya
+Synthetic_Bahaya,34.91,85.05,27.35,33.95,Bahaya
+Synthetic_Bahaya,28.51,75.95,34.15,27.46,Bahaya
+Synthetic_Bahaya,29.61,61.51,33.27,27.8,Bahaya
+Synthetic_Bahaya,29.13,56.99,56.64,27.17,Bahaya
+Synthetic_Bahaya,31.31,89.38,58.57,30.75,Bahaya
+Synthetic_Bahaya,29.78,80.02,44.03,28.83,Bahaya
+Synthetic_Bahaya,34.72,58.37,27.54,32.09,Bahaya
+Synthetic_Bahaya,29.19,76.14,59.46,28.1,Bahaya
+Synthetic_Bahaya,34.55,79.88,59.38,33.29,Bahaya
+Synthetic_Bahaya,34.6,56.41,54.68,31.87,Bahaya
+Synthetic_Bahaya,31.78,55.15,40.29,29.37,Bahaya
+Synthetic_Bahaya,36.93,64.01,39.66,34.42,Bahaya
+Synthetic_Bahaya,30.06,57.02,23.22,27.98,Bahaya
+Synthetic_Bahaya,35.04,85.24,25.73,34.1,Bahaya
+Synthetic_Bahaya,31.09,61.83,21.07,29.12,Bahaya
+Synthetic_Bahaya,33.48,79.5,45.92,32.27,Bahaya
+Synthetic_Bahaya,31.99,74.43,23.76,30.6,Bahaya
+Synthetic_Bahaya,29.89,87.61,50.46,29.29,Bahaya
+Synthetic_Bahaya,36.8,87.08,45.98,35.91,Bahaya
+Synthetic_Bahaya,36.85,69.58,20.14,34.74,Bahaya
+Synthetic_Bahaya,29.06,58.83,23.81,27.19,Bahaya
+Synthetic_Bahaya,31.67,79.54,51.63,30.57,Bahaya
+Synthetic_Bahaya,33.81,60.13,49.92,31.41,Bahaya
+Synthetic_Bahaya,31.69,55.45,31.22,29.31,Bahaya
+Synthetic_Bahaya,31.48,64.6,52.47,29.6,Bahaya
+Synthetic_Bahaya,35.34,79.34,25.56,34.0,Bahaya
+Synthetic_Bahaya,35.77,78.7,27.79,34.36,Bahaya
+Synthetic_Bahaya,34.33,71.92,37.57,32.6,Bahaya
+Synthetic_Bahaya,29.51,73.14,24.0,28.25,Bahaya
+Synthetic_Bahaya,29.98,59.64,58.16,28.03,Bahaya
+Synthetic_Bahaya,31.06,67.43,32.88,29.38,Bahaya
+Synthetic_Bahaya,36.58,74.7,56.77,34.84,Bahaya
+Synthetic_Bahaya,31.2,59.02,42.25,29.07,Bahaya
+Synthetic_Bahaya,31.61,83.07,55.18,30.71,Bahaya
+Synthetic_Bahaya,32.75,89.0,42.12,32.13,Bahaya
+Synthetic_Bahaya,30.94,72.11,21.49,29.51,Bahaya
+Synthetic_Bahaya,35.74,58.55,32.35,32.99,Bahaya
+Synthetic_Bahaya,33.59,56.5,23.17,31.0,Bahaya
+Synthetic_Bahaya,34.77,57.51,39.08,32.08,Bahaya
+Synthetic_Bahaya,31.55,62.98,27.55,29.58,Bahaya
+Synthetic_Bahaya,35.37,88.3,25.61,34.61,Bahaya
+Synthetic_Bahaya,37.14,75.82,45.67,35.43,Bahaya
+Synthetic_Bahaya,34.89,79.64,52.79,33.6,Bahaya
+Synthetic_Bahaya,32.85,73.67,32.95,31.35,Bahaya
+Synthetic_Bahaya,29.45,78.26,21.34,28.43,Bahaya
+Synthetic_Bahaya,30.98,58.3,27.63,28.84,Bahaya
+Synthetic_Bahaya,34.25,77.0,36.84,32.83,Bahaya
+Synthetic_Bahaya,29.31,70.17,34.11,27.93,Bahaya
+Synthetic_Bahaya,34.98,75.27,39.66,33.41,Bahaya
+Synthetic_Bahaya,32.88,88.82,50.25,32.24,Bahaya
+Synthetic_Bahaya,32.97,71.77,21.06,31.35,Bahaya
+Synthetic_Bahaya,36.98,66.17,30.24,34.61,Bahaya
+Synthetic_Bahaya,37.49,80.15,21.89,36.07,Bahaya
+Synthetic_Bahaya,29.06,55.89,43.98,27.05,Bahaya
+Synthetic_Bahaya,29.14,87.67,57.48,28.58,Bahaya
+Synthetic_Bahaya,33.41,76.58,31.68,32.03,Bahaya
+Synthetic_Bahaya,29.08,80.81,24.07,28.2,Bahaya
+Synthetic_Bahaya,29.27,65.89,20.5,27.7,Bahaya
+Synthetic_Bahaya,32.41,79.77,52.05,31.28,Bahaya
+Synthetic_Bahaya,33.94,84.64,36.26,33.01,Bahaya
+Synthetic_Bahaya,36.14,72.73,28.92,34.3,Bahaya
+Synthetic_Bahaya,37.0,64.62,21.05,34.52,Bahaya
+Synthetic_Bahaya,30.68,67.83,34.05,29.06,Bahaya
+Synthetic_Bahaya,33.22,85.91,31.69,32.4,Bahaya
+Synthetic_Bahaya,33.19,66.9,52.87,31.26,Bahaya
+Synthetic_Bahaya,29.92,58.62,40.12,27.93,Bahaya
+Synthetic_Bahaya,34.55,82.84,43.58,33.48,Bahaya
+Synthetic_Bahaya,35.46,68.74,21.31,33.42,Bahaya
+Synthetic_Bahaya,29.54,56.36,33.16,27.5,Bahaya
+Synthetic_Bahaya,32.96,67.47,42.42,31.09,Bahaya
+Synthetic_Bahaya,32.83,78.73,46.68,31.61,Bahaya
+Synthetic_Bahaya,31.36,67.12,43.41,29.63,Bahaya
+Synthetic_Bahaya,33.87,66.01,33.21,31.82,Bahaya
+Synthetic_Bahaya,34.75,77.66,25.4,33.34,Bahaya
+Synthetic_Bahaya,32.47,86.24,21.45,31.7,Bahaya
+Synthetic_Bahaya,36.2,60.71,40.29,33.54,Bahaya
+Synthetic_Bahaya,32.32,55.35,56.62,29.84,Bahaya
+Synthetic_Bahaya,32.59,88.4,31.47,31.94,Bahaya
+Synthetic_Bahaya,36.3,87.28,42.27,35.43,Bahaya
+Synthetic_Bahaya,30.32,78.98,41.96,29.29,Bahaya
+Synthetic_Bahaya,37.0,70.37,30.74,34.93,Bahaya
+Synthetic_Bahaya,29.74,79.45,58.96,28.77,Bahaya
+Synthetic_Bahaya,28.76,80.92,57.08,27.91,Bahaya
+Synthetic_Bahaya,29.17,58.86,47.68,27.29,Bahaya
+Synthetic_Bahaya,34.33,57.41,53.38,31.7,Bahaya
+Synthetic_Bahaya,33.21,86.75,55.12,32.44,Bahaya
+Synthetic_Bahaya,35.81,73.06,30.07,34.02,Bahaya
+Synthetic_Bahaya,33.05,58.53,46.35,30.66,Bahaya
+Synthetic_Bahaya,29.71,72.89,22.18,28.42,Bahaya
+Synthetic_Bahaya,31.2,63.12,44.8,29.28,Bahaya
+Synthetic_Bahaya,35.58,57.01,54.01,32.76,Bahaya
+Synthetic_Bahaya,36.25,66.98,46.36,34.01,Bahaya
+Synthetic_Bahaya,32.12,60.4,41.15,29.95,Bahaya
+Synthetic_Bahaya,29.28,85.75,56.97,28.62,Bahaya
+Synthetic_Bahaya,35.89,74.69,42.3,34.21,Bahaya
+Synthetic_Bahaya,37.36,63.68,23.04,34.78,Bahaya
+Synthetic_Bahaya,33.56,66.51,32.89,31.57,Bahaya
+Synthetic_Bahaya,28.56,75.87,30.56,27.5,Bahaya
+Synthetic_Bahaya,30.19,56.42,34.57,28.06,Bahaya
+Synthetic_Bahaya,36.41,66.78,47.16,34.14,Bahaya
+Synthetic_Bahaya,35.31,66.48,52.87,33.14,Bahaya
+Synthetic_Bahaya,34.73,74.57,20.04,33.12,Bahaya
+Synthetic_Bahaya,28.82,89.68,51.29,28.35,Bahaya
+Synthetic_Bahaya,36.94,86.58,20.82,36.0,Bahaya
+Synthetic_Bahaya,35.63,70.79,51.58,33.7,Bahaya
+Synthetic_Bahaya,28.56,65.09,50.05,27.03,Bahaya
+Synthetic_Bahaya,35.64,76.69,32.05,34.1,Bahaya
+Synthetic_Bahaya,31.29,88.84,37.57,30.71,Bahaya
+Synthetic_Bahaya,32.52,74.33,36.38,31.08,Bahaya
+Synthetic_Bahaya,33.47,70.13,53.07,31.71,Bahaya
+Synthetic_Bahaya,36.68,87.62,42.57,35.83,Bahaya
+Synthetic_Bahaya,32.48,79.68,53.53,31.34,Bahaya
+Synthetic_Bahaya,33.57,79.5,49.99,32.35,Bahaya
+Synthetic_Bahaya,34.59,81.11,28.35,33.41,Bahaya
+Synthetic_Bahaya,32.99,75.59,20.1,31.58,Bahaya
+Synthetic_Bahaya,36.2,76.35,25.17,34.61,Bahaya
+Synthetic_Bahaya,35.85,80.1,50.33,34.52,Bahaya
+Synthetic_Bahaya,32.03,84.9,36.56,31.2,Bahaya
+Synthetic_Bahaya,33.63,55.02,45.79,30.95,Bahaya
+Synthetic_Bahaya,34.96,74.85,39.86,33.36,Bahaya
+Synthetic_Bahaya,35.79,78.85,31.12,34.39,Bahaya
+Synthetic_Bahaya,37.13,79.75,59.52,35.7,Bahaya
+Synthetic_Bahaya,37.24,87.16,50.21,36.33,Bahaya
+Synthetic_Bahaya,33.98,61.03,41.73,31.62,Bahaya
+Synthetic_Bahaya,35.39,73.23,54.73,33.65,Bahaya
+Synthetic_Bahaya,29.49,68.33,40.24,28.01,Bahaya
+Synthetic_Bahaya,32.39,58.8,26.14,30.09,Bahaya
+Synthetic_Bahaya,36.04,71.95,21.95,34.16,Bahaya
+Synthetic_Bahaya,28.65,71.57,26.58,27.39,Bahaya
+Synthetic_Bahaya,34.85,82.84,29.13,33.76,Bahaya
+Synthetic_Bahaya,33.83,60.41,32.14,31.44,Bahaya
+Synthetic_Bahaya,36.5,74.04,55.44,34.72,Bahaya
+Synthetic_Bahaya,30.53,66.55,38.84,28.85,Bahaya
+Synthetic_Bahaya,32.82,89.92,24.58,32.24,Bahaya
+Synthetic_Bahaya,36.17,85.23,42.13,35.17,Bahaya
+Synthetic_Bahaya,31.6,73.17,31.7,30.17,Bahaya
+Synthetic_Bahaya,35.69,72.44,57.03,33.87,Bahaya
+Synthetic_Bahaya,34.1,73.0,48.44,32.46,Bahaya
+Synthetic_Bahaya,33.04,86.66,27.38,32.26,Bahaya
+Synthetic_Bahaya,37.26,83.43,54.43,36.09,Bahaya
+Synthetic_Bahaya,32.85,84.3,32.27,31.95,Bahaya
+Synthetic_Bahaya,35.36,59.92,32.28,32.75,Bahaya
+Synthetic_Bahaya,32.51,66.28,35.48,30.62,Bahaya
+Synthetic_Bahaya,35.88,63.98,49.81,33.48,Bahaya
+Synthetic_Bahaya,29.16,81.8,51.68,28.33,Bahaya
+Synthetic_Bahaya,32.12,80.29,56.61,31.03,Bahaya
+Synthetic_Bahaya,35.71,68.67,39.37,33.64,Bahaya
+Synthetic_Bahaya,35.51,65.24,52.16,33.24,Bahaya
+Synthetic_Bahaya,31.45,83.21,23.47,30.57,Bahaya
+Synthetic_Bahaya,28.9,89.92,54.78,28.45,Bahaya
+Synthetic_Bahaya,36.45,88.29,37.53,35.65,Bahaya
+Synthetic_Bahaya,31.08,59.55,40.05,28.99,Bahaya
+Synthetic_Bahaya,30.48,87.74,20.16,29.87,Bahaya
+Synthetic_Bahaya,29.79,63.63,27.96,28.05,Bahaya
+Synthetic_Bahaya,30.53,77.96,33.1,29.43,Bahaya
+Synthetic_Bahaya,34.04,86.16,44.1,33.19,Bahaya
+Synthetic_Bahaya,34.75,67.79,26.39,32.72,Bahaya
+Synthetic_Bahaya,31.39,88.75,44.87,30.79,Bahaya
+Synthetic_Bahaya,31.0,70.78,53.42,29.49,Bahaya
+Synthetic_Bahaya,34.52,74.62,55.41,32.93,Bahaya
+Synthetic_Bahaya,34.55,77.5,27.59,33.15,Bahaya
+Synthetic_Bahaya,29.46,88.78,43.95,28.93,Bahaya
+Synthetic_Bahaya,32.24,75.62,22.47,30.89,Bahaya
+Synthetic_Bahaya,35.9,62.58,52.18,33.41,Bahaya
+Synthetic_Bahaya,33.31,64.68,21.21,31.24,Bahaya
+Synthetic_Bahaya,35.84,61.18,22.07,33.26,Bahaya
+Synthetic_Bahaya,35.3,67.25,35.57,33.18,Bahaya
+Synthetic_Bahaya,30.72,85.07,31.89,29.97,Bahaya
+Synthetic_Bahaya,30.39,65.82,28.13,28.7,Bahaya
+Synthetic_Bahaya,31.36,57.9,26.34,29.15,Bahaya
+Synthetic_Bahaya,32.25,85.78,22.29,31.47,Bahaya
+Synthetic_Bahaya,30.41,86.79,55.6,29.76,Bahaya
+Synthetic_Bahaya,34.62,63.42,36.79,32.32,Bahaya
+Synthetic_Bahaya,30.4,59.5,35.2,28.39,Bahaya
+Synthetic_Bahaya,33.68,67.6,44.43,31.75,Bahaya
+Synthetic_Bahaya,31.17,67.1,51.63,29.46,Bahaya
+Synthetic_Bahaya,36.4,66.27,42.86,34.1,Bahaya
+Synthetic_Bahaya,31.0,56.87,49.51,28.78,Bahaya
+Synthetic_Bahaya,30.04,69.9,39.48,28.58,Bahaya
+Synthetic_Bahaya,30.16,58.31,33.92,28.12,Bahaya
+Synthetic_Bahaya,37.07,76.53,35.26,35.42,Bahaya
+Synthetic_Bahaya,28.85,76.01,23.69,27.78,Bahaya
+Synthetic_Bahaya,33.38,81.32,36.94,32.28,Bahaya
+Synthetic_Bahaya,31.19,56.66,20.99,28.94,Bahaya
+Synthetic_Bahaya,32.37,85.92,29.76,31.59,Bahaya
+Synthetic_Bahaya,33.67,78.95,22.43,32.41,Bahaya
+Synthetic_Bahaya,29.88,66.59,46.8,28.28,Bahaya
+Synthetic_Bahaya,32.45,80.7,54.7,31.37,Bahaya
+Synthetic_Bahaya,35.33,89.73,50.17,34.66,Bahaya
+Synthetic_Bahaya,36.17,84.13,49.21,35.1,Bahaya
+Synthetic_Bahaya,35.72,87.71,39.01,34.9,Bahaya
+Synthetic_Bahaya,34.24,73.02,54.04,32.58,Bahaya
+Synthetic_Bahaya,32.38,83.69,51.97,31.47,Bahaya
+Synthetic_Bahaya,37.16,63.71,48.38,34.6,Bahaya
+Synthetic_Bahaya,35.31,87.77,56.28,34.52,Bahaya
+Synthetic_Bahaya,33.66,75.27,26.69,32.19,Bahaya
+Synthetic_Bahaya,37.27,63.93,48.99,34.72,Bahaya
+Synthetic_Bahaya,35.66,70.44,28.45,33.71,Bahaya
+Synthetic_Bahaya,30.2,84.98,40.43,29.46,Bahaya
+Synthetic_Bahaya,29.31,80.1,30.01,28.39,Bahaya
+Synthetic_Bahaya,36.39,65.84,28.01,34.06,Bahaya
+Synthetic_Bahaya,29.26,72.9,38.03,28.02,Bahaya
+Synthetic_Bahaya,35.26,71.26,33.75,33.4,Bahaya
+Synthetic_Bahaya,30.85,64.74,57.11,29.06,Bahaya
+Synthetic_Bahaya,29.99,89.59,33.08,29.48,Bahaya
+Synthetic_Bahaya,29.3,63.7,22.34,27.62,Bahaya
+Synthetic_Bahaya,35.61,72.94,33.48,33.83,Bahaya

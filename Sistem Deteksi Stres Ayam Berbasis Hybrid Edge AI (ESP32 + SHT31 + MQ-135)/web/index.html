@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartCoop Edge AI — Monitoring & Kontrol Kandang Ayam</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="text-slate-100 antialiased">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 space-y-6">
+
+    <!-- Header -->
+    <header class="glass-card rounded-2xl px-5 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="flex items-center gap-3.5">
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-emerald-500 to-cyan-500 flex items-center justify-center text-xl font-extrabold text-slate-950 shadow-lg shadow-emerald-500/20">
+          AI
+        </div>
+        <div>
+          <h1 class="text-lg sm:text-xl font-bold tracking-tight text-white">SmartCoop Edge AI</h1>
+          <p class="text-xs sm:text-sm text-slate-400">Sistem Deteksi Stres Ayam • ESP32-S3 TinyML + SHT31 + MQ-135</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <span id="connectionBadge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">
+          <span id="connectionDot" class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+          <span id="connectionText">Mode Simulasi Lokal</span>
+        </span>
+        <button id="openSettingsBtn" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition cursor-pointer">
+          ⚙️ Pengaturan Firebase
+        </button>
+      </div>
+    </header>
+
+    <!-- Demo Mode Bar -->
+    <section id="demoBanner" class="glass-card rounded-2xl px-5 py-3.5 border-amber-500/30 bg-amber-950/20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
+      <div class="text-xs sm:text-sm text-amber-200">
+        <span class="font-bold">Mode Demo Aktif:</span> Firebase belum dikonfigurasi. Kamu bisa langsung uji skenario TinyML di sini atau klik <b>Pengaturan Firebase</b> untuk koneksi Live ESP32-S3.
+      </div>
+      <div class="flex flex-wrap items-center gap-1.5">
+        <button data-scenario="auto" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-600 text-white cursor-pointer">Auto-Cycle</button>
+        <button data-scenario="normal" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Normal</button>
+        <button data-scenario="dingin" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Dingin</button>
+        <button data-scenario="amonia" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Stres Amonia</button>
+        <button data-scenario="heat" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Heat Stress</button>
+        <button data-scenario="bahaya" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-rose-900/70 hover:bg-rose-800 text-rose-100 cursor-pointer">Bahaya</button>
+      </div>
+    </section>
+
+    <!-- Emergency Alert Banner -->
+    <section id="emergencyBanner" class="hidden rounded-2xl px-5 py-4 bg-rose-600/20 border border-rose-500/60 emergency-glow flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <span class="text-2xl">🚨</span>
+        <div>
+          <h2 class="text-sm sm:text-base font-extrabold text-rose-200 uppercase tracking-wide">Peringatan Darurat — Kondisi Bahaya Terdeteksi!</h2>
+          <p class="text-xs sm:text-sm text-rose-100/90">Suhu/THI tinggi disertai gas amonia (NH₃) melewati ambang batas aman. Exhaust & Air Intake diaktifkan penuh.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 1: Kondisi Lingkungan AI + 3 Sensor KPIs -->
+    <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+      <!-- Feature 4: Kondisi Lingkungan (AI) -->
+      <div id="statusCard" class="glass-card rounded-2xl p-5 flex flex-col justify-between border-emerald-500/30">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Kondisi Lingkungan (TinyML)</span>
+          <span id="statusEmoji" class="text-xl">✅</span>
+        </div>
+        <div class="my-3">
+          <div id="statusLabel" class="text-2xl font-extrabold text-emerald-400">Normal</div>
+          <p id="statusDesc" class="text-xs text-slate-400 mt-1">Mikroklimat kandang dalam zona nyaman ayam.</p>
+        </div>
+        <div class="flex items-center justify-between text-xs pt-3 border-t border-slate-800">
+          <span class="text-slate-400">Indeks THI: <b id="thiValue" class="text-slate-100">24.80</b></span>
+          <span id="lastUpdateText" class="text-slate-500">Baru saja</span>
+        </div>
+      </div>
+
+      <!-- Feature 2: Baca Suhu -->
+      <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Suhu Kandang (SHT31)</span>
+          <span class="text-xs px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 font-medium">GPIO 8/9</span>
+        </div>
+        <div class="my-3 flex items-baseline gap-1.5">
+          <span id="tempValue" class="text-3xl font-extrabold text-white">26.4</span>
+          <span class="text-base font-semibold text-slate-400">°C</span>
+        </div>
+        <div class="space-y-1.5">
+          <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+            <div id="tempBar" class="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-rose-500 transition-all duration-500" style="width: 55%"></div>
+          </div>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span>15°C (Dingin)</span>
+            <span id="tempTag" class="text-emerald-400 font-semibold">Ideal</span>
+            <span>40°C (Panas)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 1: Baca Kelembapan -->
+      <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Kelembapan (SHT31)</span>
+          <span class="text-xs px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-300 font-medium">I2C 0x44</span>
+        </div>
+        <div class="my-3 flex items-baseline gap-1.5">
+          <span id="humValue" class="text-3xl font-extrabold text-white">61.2</span>
+          <span class="text-base font-semibold text-slate-400">% RH</span>
+        </div>
+        <div class="space-y-1.5">
+          <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+            <div id="humBar" class="h-full rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-500" style="width: 61%"></div>
+          </div>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span>0%</span>
+            <span id="humTag" class="text-sky-400 font-semibold">Optimal (50-70%)</span>
+            <span>100%</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Feature 3: Baca Tingkat Amoniak -->
+      <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
+        <div class="flex items-center justify-between">
+          <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Gas Amoniak (MQ-135)</span>
+          <span id="mqStatusBadge" class="text-xs px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 font-medium whitespace-nowrap">Ready • GPIO 4</span>
+        </div>
+        <div class="my-3 flex items-baseline gap-1.5">
+          <span id="nh3Value" class="text-3xl font-extrabold text-white">8.4</span>
+          <span class="text-base font-semibold text-slate-400">ppm</span>
+        </div>
+        <div class="space-y-1.5">
+          <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
+            <div id="nh3Bar" class="h-full rounded-full bg-gradient-to-r from-emerald-400 via-amber-400 to-rose-500 transition-all duration-500" style="width: 14%"></div>
+          </div>
+          <div class="flex justify-between text-[11px] text-slate-500">
+            <span>0 ppm</span>
+            <span id="nh3Tag" class="text-emerald-400 font-semibold">Aman (&lt;20 ppm)</span>
+            <span>60+ ppm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 2: Kontrol Aktuator (Auto/Manual) + Grafik Real-Time -->
+    <section class="grid grid-cols-1 lg:grid-cols-12 gap-5">
+      <!-- Features 5, 6, 7: Panel Kontrol Aktuator -->
+      <div class="lg:col-span-5 glass-card rounded-2xl p-5 flex flex-col justify-between space-y-5">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-4">
+            <div>
+              <h2 class="text-base font-bold text-white">Kontrol Aktuator Kandang</h2>
+              <p class="text-xs text-slate-400">Pilih Mode Otomatis (TinyML) atau Manual Override</p>
+            </div>
+          </div>
+
+          <!-- Mode Switcher -->
+          <div class="grid grid-cols-2 p-1 rounded-xl bg-slate-900/90 border border-slate-800 mb-5">
+            <button id="btnModeAuto" class="py-2 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer bg-emerald-500 text-slate-950 shadow">
+              🤖 AUTO (Edge AI)
+            </button>
+            <button id="btnModeManual" class="py-2 rounded-lg text-xs sm:text-sm font-bold transition cursor-pointer text-slate-400 hover:text-white">
+              🎛️ MANUAL Override
+            </button>
+          </div>
+
+          <!-- 3 Actuator Cards -->
+          <div class="space-y-3">
+            <!-- Feature 5: Exhaust -->
+            <div class="rounded-xl p-4 bg-slate-900/70 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div id="iconExhaust" class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-xl">🌀</div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-semibold text-sm text-white">Exhaust (2× DC Fan 12V)</span>
+                    <span id="badgeExhaust" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">OFF</span>
+                  </div>
+                  <p class="text-xs text-slate-400">GPIO 10 &amp; 11 • Buang panas &amp; gas amonia</p>
+                </div>
+              </div>
+              <label class="switch" title="Kontrol Manual Exhaust">
+                <input type="checkbox" id="toggleExhaust" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <!-- Feature 6: Air Intake -->
+            <div class="rounded-xl p-4 bg-slate-900/70 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div id="iconIntake" class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-xl">💨</div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-semibold text-sm text-white">Air Intake (2× Motor DC)</span>
+                    <span id="badgeIntake" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">OFF</span>
+                  </div>
+                  <p class="text-xs text-slate-400">L298N GPIO 12–17 • Sirkulasi udara segar</p>
+                </div>
+              </div>
+              <label class="switch" title="Kontrol Manual Air Intake">
+                <input type="checkbox" id="toggleIntake" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+
+            <!-- Feature 7: Lampu -->
+            <div class="rounded-xl p-4 bg-slate-900/70 border border-slate-800 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3.5">
+                <div id="iconLamp" class="w-10 h-10 rounded-xl bg-slate-800 flex items-center justify-center text-xl">💡</div>
+                <div>
+                  <div class="flex items-center gap-2">
+                    <span class="font-semibold text-sm text-white">Lampu Kandang</span>
+                    <span id="badgeLamp" class="text-[11px] font-bold px-2 py-0.5 rounded-full bg-slate-800 text-slate-400">OFF</span>
+                  </div>
+                  <p class="text-xs text-slate-400">Relay GPIO 18 • Penghangat otomatis saat dingin</p>
+                </div>
+              </div>
+              <label class="switch" title="Kontrol Manual Lampu">
+                <input type="checkbox" id="toggleLamp" disabled />
+                <span class="slider"></span>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <p id="modeHint" class="text-xs text-slate-400 bg-slate-900/60 border border-slate-800 rounded-xl px-3.5 py-2.5">
+          ℹ️ Dalam mode <b>AUTO</b>, keputusan ON/OFF dikendalikan langsung oleh model <b>Decision Tree (model.h)</b> di ESP32-S3. Pindah ke <b>MANUAL</b> untuk mengendalikan aktuator dari Web GUI.
+        </p>
+      </div>
+
+      <!-- Real-time Chart -->
+      <div class="lg:col-span-7 glass-card rounded-2xl p-5 flex flex-col">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h2 class="text-base font-bold text-white">Grafik Histori Sensor Real-Time</h2>
+            <p class="text-xs text-slate-400">30 pembacaan terakhir (Suhu °C, Kelembapan %, Amonia ppm)</p>
+          </div>
+          <button id="exportCsvBtn" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition cursor-pointer">
+            ⬇️ Export CSV
+          </button>
+        </div>
+        <div class="relative flex-1 min-h-[280px]">
+          <canvas id="sensorChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- Row 3: Tabel Log Histori -->
+    <section class="glass-card rounded-2xl p-5">
+      <div class="flex items-center justify-between mb-3">
+        <div>
+          <h2 class="text-base font-bold text-white">Log Pembacaan Terbaru</h2>
+          <p class="text-xs text-slate-400">Riwayat telemetri sensor &amp; keputusan aktuator</p>
+        </div>
+        <span id="deviceInfoBadge" class="text-xs text-slate-400">Device: ESP32-S3-DEMO</span>
+      </div>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm">
+          <thead>
+            <tr class="text-slate-400 border-b border-slate-800">
+              <th class="py-2.5 px-3">Waktu</th>
+              <th class="py-2.5 px-3">Suhu (°C)</th>
+              <th class="py-2.5 px-3">Kelembapan (%)</th>
+              <th class="py-2.5 px-3">Amonia (ppm)</th>
+              <th class="py-2.5 px-3">THI</th>
+              <th class="py-2.5 px-3">Kondisi AI</th>
+              <th class="py-2.5 px-3">Mode</th>
+              <th class="py-2.5 px-3">Exhaust</th>
+              <th class="py-2.5 px-3">Intake</th>
+              <th class="py-2.5 px-3">Lampu</th>
+            </tr>
+          </thead>
+          <tbody id="logTableBody" class="divide-y divide-slate-800/70 text-slate-200">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-slate-500 pb-4">
+      SmartCoop Hybrid Edge AI • ESP32-S3 TinyML (Decision Tree 99.72% Acc) + Firebase RTDB + Vercel
+    </footer>
+  </div>
+
+  <!-- Modal Pengaturan Firebase -->
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-2xl max-w-lg w-full p-6 space-y-4 border-slate-700">
+      <div class="flex items-center justify-between">
+        <h3 class="text-lg font-bold text-white">⚙️ Pengaturan Firebase Realtime Database</h3>
+        <button id="closeSettingsBtn" class="text-slate-400 hover:text-white text-xl cursor-pointer">&times;</button>
+      </div>
+      <p class="text-xs text-slate-400">
+        Masukkan konfigurasi dari <b>Firebase Console → Project Settings → Web App</b>, atau cukup isi <b>Database URL</b> untuk mulai koneksi RTDB.
+      </p>
+
+      <div class="space-y-3 text-xs">
+        <div>
+          <label class="block text-slate-300 font-semibold mb-1">Database URL (Wajib)</label>
+          <input id="cfgDatabaseURL" type="url" placeholder="https://project-id-default-rtdb.asia-southeast1.firebasedatabase.app"
+                 class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-emerald-500" />
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-slate-300 font-semibold mb-1">API Key</label>
+            <input id="cfgApiKey" type="text" placeholder="AIzaSy..."
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-emerald-500" />
+          </div>
+          <div>
+            <label class="block text-slate-300 font-semibold mb-1">Project ID</label>
+            <input id="cfgProjectId" type="text" placeholder="smart-coop-xxx"
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-emerald-500" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-slate-300 font-semibold mb-1">Auth Domain</label>
+            <input id="cfgAuthDomain" type="text" placeholder="smart-coop-xxx.firebaseapp.com"
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-emerald-500" />
+          </div>
+          <div>
+            <label class="block text-slate-300 font-semibold mb-1">App ID</label>
+            <input id="cfgAppId" type="text" placeholder="1:123456:web:abcdef"
+                   class="w-full px-3 py-2 rounded-xl bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-emerald-500" />
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800">
+        <button id="resetDemoBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-amber-300 cursor-pointer">
+          Kembali ke Mode Demo
+        </button>
+        <div class="flex gap-2">
+          <button id="cancelSettingsBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 cursor-pointer">
+            Batal
+          </button>
+          <button id="saveSettingsBtn" class="px-4 py-2 rounded-xl text-xs font-bold bg-emerald-500 hover:bg-emerald-400 text-slate-950 cursor-pointer">
+            Simpan &amp; Hubungkan
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

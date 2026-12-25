@@ -1,0 +1,6 @@
+Algoritma,Test_Accuracy_%,CV_Accuracy_%,Precision_%,Recall_%,F1_Score_%,Infer_ms_per_1k,Estimasi_Memori_ESP32
+MLP (Neural Net),99.59,99.90 ± 0.14,99.78,99.48,99.62,1.12,"~2.0 KB (245 params, TFLite Micro)"
+Random Forest,99.17,98.42 ± 0.72,99.5,99.23,99.36,2.78,"~78.2 KB (C++ micromlgen, 977 nodes)"
+Decision Tree,99.04,99.04 ± 0.23,99.21,99.13,99.16,0.2,"~3.6 KB (C++ if-else, 45 nodes)"
+KNN (k=5),99.04,98.66 ± 0.50,99.25,99.08,99.16,4.38,~125.0 KB (simpan seluruh data train — berat di ESP32)
+SVM (RBF),98.49,99.07 ± 0.53,98.9,98.63,98.76,34.51,~7.9 KB (314 support vectors)

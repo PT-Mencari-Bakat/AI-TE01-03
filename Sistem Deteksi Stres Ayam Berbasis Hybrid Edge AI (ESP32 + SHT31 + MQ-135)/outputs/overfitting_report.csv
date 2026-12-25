@@ -1,0 +1,6 @@
+Algoritma,Train_Acc_%,CV_Mean_%,CV_Std_%,Test_Acc_%,Gap_Train_Test_%,Macro_F1_%,Status_Fit
+Decision Tree,99.72,98.97,0.38,99.72,-0.0,99.72,Good Fit (Tidak Overfit)
+SVM (RBF),99.21,98.66,0.48,99.17,0.03,99.33,Good Fit (Tidak Overfit)
+KNN (k=5),99.28,98.76,0.33,98.9,0.38,98.99,Good Fit (Tidak Overfit)
+MLP (Neural Net),97.49,96.73,0.76,98.49,-1.0,98.64,Good Fit (Gap Sangat Kecil)
+Random Forest,98.76,98.59,0.51,98.35,0.41,98.73,Good Fit (Tidak Overfit)

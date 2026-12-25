@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "kandang": {
+      ".read": true,
+      ".write": true
+    }
+  }
+}

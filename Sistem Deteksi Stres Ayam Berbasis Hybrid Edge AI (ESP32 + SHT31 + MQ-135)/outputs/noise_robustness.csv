@@ -1,0 +1,5 @@
+Skenario,Decision Tree,Random Forest,SVM (RBF),KNN (k=5),MLP (Neural Net)
+Clean (0x),99.72,98.35,99.17,98.9,98.49
+"Ringan (±0.3°C, ±2%RH, ±1ppm)",96.56,96.29,95.87,94.91,95.46
+"Sedang (±0.5°C, ±3%RH, ±2ppm)",92.71,93.26,93.12,92.43,91.2
+"Berat (±1.0°C, ±5%RH, ±4ppm)",87.35,86.66,88.72,86.38,87.9

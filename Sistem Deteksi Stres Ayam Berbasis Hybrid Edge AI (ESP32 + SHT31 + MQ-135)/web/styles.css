@@ -82,3 +82,13 @@ body {
   opacity: 0.45;
   cursor: not-allowed;
 }
+
+@keyframes shakeX {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-7px); }
+  40%, 80% { transform: translateX(7px); }
+}
+
+.shake-error {
+  animation: shakeX 0.35s ease-in-out;
+}

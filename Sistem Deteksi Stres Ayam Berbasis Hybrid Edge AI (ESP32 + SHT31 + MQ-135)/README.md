@@ -67,11 +67,11 @@ python simulator/simulate_esp32.py --url https://PROJECT_ID-default-rtdb.asia-so
 3. Buka `esp32/smart_coop_esp32s3/smart_coop_esp32s3.ino`, sesuaikan `WIFI_SSID`, `WIFI_PASSWORD`, dan `FIREBASE_DB_URL`, lalu klik **Upload**.
 
 ### Pemetaan Pin ESP32-S3
-| Komponen | Pin ESP32-S3 | Keterangan |
-| :--- | :--- | :--- |
-| SHT31 (SDA / SCL) | `GPIO 8` / `GPIO 9` | I2C 3.3V |
-| MQ-135 (AO) | `GPIO 4` (`ADC1_CH3`) | Wajib voltage divider 5V → 3.3V |
-| Exhaust Fan #1 & #2 | `GPIO 10` & `GPIO 11` | MOSFET PWM / Relay |
-| Air Intake Motor #1 (L298N) | `IN1=12`, `IN2=13`, `ENA=14` | Kontrol kecepatan PWM |
-| Air Intake Motor #2 (L298N) | `IN3=15`, `IN4=16`, `ENB=17` | Kontrol kecepatan PWM |
-| Lampu Kandang (Relay) | `GPIO 18` | Bisa disesuaikan di `#define PIN_LAMP` |
+| Komponen | Pin Komponen | Pin ESP32-S3 | Keterangan |
+| :--- | :--- | :--- | :--- |
+| SHT31 | VCC / GND / SDA / SCL | `3V3 / GND / GPIO 8 / GPIO 9` | I2C 3.3V |
+| MQ-135 | VCC / GND / AO | `5V (VIN) / GND / GPIO 4` | `ADC1_CH3` (wajib voltage divider 5V → 3.3V) |
+| Relay 4 CH | IN1 (Fan 1) & IN2 (Fan 2) | `GPIO 38` & `GPIO 39` | Exhaust (2× Fan) |
+| Relay 4 CH | IN3 (Motor 1) & IN4 (Motor 2) | `GPIO 40` & `GPIO 41` | Air Intake (2× Motor/Fan) |
+| Relay 1 CH | IN (Tambahan) | `GPIO 42` | Lampu Kandang |
+| Relay 4CH + 1CH | VCC / GND | `5V (VIN) / GND` | Gunakan adaptor 5V ≥ 2A agar stabil |

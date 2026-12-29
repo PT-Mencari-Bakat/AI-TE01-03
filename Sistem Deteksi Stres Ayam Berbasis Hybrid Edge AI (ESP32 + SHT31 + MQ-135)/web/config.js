@@ -1,17 +1,13 @@
 // Konfigurasi Firebase Web App untuk Dashboard Smart Coop
-// ---------------------------------------------------------------------------
-// Isi dengan firebaseConfig dari Firebase Console:
-//   Project Settings -> General -> Your apps -> Web App (</>)
-// Catatan: Kamu juga bisa mengisi/mengubah konfigurasi ini langsung dari
-// tombol "Pengaturan Firebase" di Web GUI (tersimpan di browser localStorage).
-// ---------------------------------------------------------------------------
+// Terhubung ke project: chiken-stress-monitoring (asia-southeast1)
 
 window.DEFAULT_FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  databaseURL: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
+  apiKey: "AIzaSyBTxBGJmFyrN-jXj_-sDrwSMmLVwUMHvds",
+  authDomain: "chiken-stress-monitoring.firebaseapp.com",
+  databaseURL: "https://chiken-stress-monitoring-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "chiken-stress-monitoring",
+  storageBucket: "chiken-stress-monitoring.firebasestorage.app",
+  messagingSenderId: "993323095482",
+  appId: "1:993323095482:web:a3597e35573fc8d1c07983",
+  measurementId: "G-7Z6BH8MF1J"
 };

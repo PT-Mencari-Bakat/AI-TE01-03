@@ -24,7 +24,6 @@ async function sha256Hex(message) {
       .map((b) => b.toString(16).padStart(2, "0"))
       .join("");
   }
-  // Fallback pure-JS SHA-256 for non-HTTPS LAN access
   const K = [
     0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
     0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
@@ -72,45 +71,8 @@ async function sha256Hex(message) {
   return H.map((v) => v.toString(16).padStart(8, "0")).join("");
 }
 
-// ======================= TINYML DECISION TREE (DEMO MIRROR) ==================
 function computeThi(t, rh) {
   return t - ((0.31 - 0.31 * (rh / 100.0)) * (t - 14.4));
-}
-
-function predictStressId(temp_c, humidity_pct, ammonia_ppm) {
-  if (temp_c <= 29.235001) {
-    if (ammonia_ppm <= 19.96) {
-      if (temp_c <= 22.349999) {
-        if (temp_c <= 22.150001) {
-          if (temp_c <= 22.05) return 0;
-          return humidity_pct <= 52.9 ? 0 : 1;
-        }
-        return humidity_pct <= 50.65 ? 0 : 1;
-      } else {
-        if (temp_c <= 29.150001) {
-          if (temp_c <= 29.05) return 1;
-          return humidity_pct <= 53.599998 ? 1 : 3;
-        }
-        return humidity_pct <= 52.4 ? 1 : 3;
-      }
-    } else {
-      return temp_c <= 28.255 ? 2 : 4;
-    }
-  } else {
-    if (ammonia_ppm <= 18.820001) {
-      if (temp_c <= 29.45) {
-        if (humidity_pct <= 50.15) {
-          if (ammonia_ppm <= 5.15) return humidity_pct <= 48.800001 ? 1 : 3;
-          return 1;
-        }
-        return 3;
-      } else {
-        if (humidity_pct <= 45.950001) return temp_c <= 29.55 ? 1 : 3;
-        return 3;
-      }
-    }
-    return 4;
-  }
 }
 
 const STATUS_META = {
@@ -152,21 +114,16 @@ const STATUS_META = {
 };
 
 // ======================= APP STATE ===========================================
-let isLiveFirebase = false;
 let db = null;
 let unsubscribers = [];
-let demoTimer = null;
-let demoScenario = "auto";
-let demoStep = 0;
-
 let controlState = {
   mode: "AUTO",
   manual_exhaust: false,
   manual_intake: false,
   manual_lampu: false
 };
-
 let historyLog = [];
+let lastLatestSignature = "";
 
 // ======================= DOM REFS ============================================
 const el = {
@@ -185,7 +142,6 @@ const el = {
   connectionBadge: document.getElementById("connectionBadge"),
   connectionDot: document.getElementById("connectionDot"),
   connectionText: document.getElementById("connectionText"),
-  demoBanner: document.getElementById("demoBanner"),
   emergencyBanner: document.getElementById("emergencyBanner"),
 
   statusCard: document.getElementById("statusCard"),
@@ -233,7 +189,7 @@ const el = {
   closeSettingsBtn: document.getElementById("closeSettingsBtn"),
   cancelSettingsBtn: document.getElementById("cancelSettingsBtn"),
   saveSettingsBtn: document.getElementById("saveSettingsBtn"),
-  resetDemoBtn: document.getElementById("resetDemoBtn"),
+  resetDefaultBtn: document.getElementById("resetDefaultBtn"),
 
   cfgDatabaseURL: document.getElementById("cfgDatabaseURL"),
   cfgApiKey: document.getElementById("cfgApiKey"),
@@ -298,6 +254,23 @@ function formatTime(ts) {
   return d.toLocaleTimeString("id-ID", { hour12: false });
 }
 
+function setConnectionStatus(state, label) {
+  if (state === "connected") {
+    el.connectionBadge.className =
+      "inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30";
+    el.connectionDot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
+  } else if (state === "error") {
+    el.connectionBadge.className =
+      "inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-rose-500/15 text-rose-300 border border-rose-500/30";
+    el.connectionDot.className = "w-2 h-2 rounded-full bg-rose-400";
+  } else {
+    el.connectionBadge.className =
+      "inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30";
+    el.connectionDot.className = "w-2 h-2 rounded-full bg-amber-400 animate-pulse";
+  }
+  el.connectionText.textContent = label;
+}
+
 function setActuatorBadge(badgeEl, iconEl, isOn, isFan) {
   badgeEl.textContent = isOn ? "ON" : "OFF";
   badgeEl.className = isOn
@@ -333,8 +306,11 @@ function renderControlModeUI() {
     el.toggleExhaust.checked = Boolean(controlState.manual_exhaust);
     el.toggleIntake.checked = Boolean(controlState.manual_intake);
     el.toggleLamp.checked = Boolean(controlState.manual_lampu);
+    setActuatorBadge(el.badgeExhaust, el.iconExhaust, Boolean(controlState.manual_exhaust), true);
+    setActuatorBadge(el.badgeIntake, el.iconIntake, Boolean(controlState.manual_intake), true);
+    setActuatorBadge(el.badgeLamp, el.iconLamp, Boolean(controlState.manual_lampu), false);
     el.modeHint.innerHTML =
-      "🎛️ <b>Mode MANUAL Aktif:</b> Saklar di atas langsung mengendalikan Exhaust, Air Intake, dan Lampu (mengabaikan keputusan otomatis AI).";
+      "🎛️ <b>Mode MANUAL Aktif:</b> Saklar di atas langsung mengirim perintah ON/OFF ke Firebase untuk ESP32-S3 (mengabaikan keputusan otomatis AI).";
   } else {
     el.modeHint.innerHTML =
       "ℹ️ Dalam mode <b>AUTO</b>, keputusan ON/OFF dikendalikan langsung oleh model <b>Decision Tree (model.h)</b> di ESP32-S3. Pindah ke <b>MANUAL</b> untuk mengendalikan aktuator dari Web GUI.";
@@ -433,21 +409,24 @@ function renderTelemetry(data, appendToChart = true) {
   el.deviceInfoBadge.textContent = `Device: ${data.device || "ESP32-S3"}`;
 
   if (appendToChart) {
-    const entry = {
-      time: formatTime(data.timestamp),
-      suhu: temp,
-      kelembapan: hum,
-      amonia_ppm: nh3,
-      thi,
-      kondisi_lingkungan: label,
-      mode: data.mode || controlState.mode,
-      exhaust: exhOn,
-      intake: intOn,
-      lampu: lmpOn
-    };
-    historyLog.push(entry);
-    if (historyLog.length > MAX_POINTS) historyLog.shift();
-    refreshChartAndTable();
+    const sig = `${data.timestamp || ""}-${data.uptime_sec || ""}-${temp}-${hum}-${nh3}`;
+    if (sig !== lastLatestSignature) {
+      lastLatestSignature = sig;
+      historyLog.push({
+        time: formatTime(data.timestamp),
+        suhu: temp,
+        kelembapan: hum,
+        amonia_ppm: nh3,
+        thi,
+        kondisi_lingkungan: label,
+        mode: data.mode || controlState.mode,
+        exhaust: exhOn,
+        intake: intOn,
+        lampu: lmpOn
+      });
+      if (historyLog.length > MAX_POINTS) historyLog.shift();
+      refreshChartAndTable();
+    }
   }
 }
 
@@ -457,6 +436,16 @@ function refreshChartAndTable() {
   sensorChart.data.datasets[1].data = historyLog.map((d) => d.kelembapan);
   sensorChart.data.datasets[2].data = historyLog.map((d) => d.amonia_ppm);
   sensorChart.update("none");
+
+  if (historyLog.length === 0) {
+    el.logTableBody.innerHTML = `
+      <tr>
+        <td colspan="10" class="py-6 px-3 text-center text-slate-500 text-xs">
+          Belum ada data masuk dari ESP32-S3 di Firebase RTDB.
+        </td>
+      </tr>`;
+    return;
+  }
 
   const recent = [...historyLog].reverse().slice(0, 10);
   el.logTableBody.innerHTML = recent
@@ -483,8 +472,8 @@ function refreshChartAndTable() {
     .join("");
 }
 
-// ======================= FIREBASE CONNECTION =================================
-function loadSavedConfig() {
+// ======================= FIREBASE CONNECTION (LIVE ONLY) =====================
+function loadFirebaseConfig() {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (raw) {
@@ -504,44 +493,31 @@ function cleanupFirebaseListeners() {
 }
 
 async function connectFirebase(cfg) {
-  stopDemoLoop();
   cleanupFirebaseListeners();
+  if (!cfg || !cfg.databaseURL) {
+    setConnectionStatus("error", "Firebase Belum Dikonfigurasi");
+    return;
+  }
+
+  setConnectionStatus("connecting", "Menghubungkan Firebase...");
   try {
     for (const existing of getApps()) {
       await deleteApp(existing);
     }
     const app = initializeApp(cfg);
     db = getDatabase(app);
-    isLiveFirebase = true;
-
-    el.demoBanner.classList.add("hidden");
-    el.connectionBadge.className =
-      "inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30";
-    el.connectionDot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
-    el.connectionText.textContent = "Live Firebase RTDB";
 
     historyLog = [];
+    lastLatestSignature = "";
+    refreshChartAndTable();
 
-    // Listen to latest sensor reading
+    // Real-time Firebase connection monitor
     unsubscribers.push(
-      onValue(ref(db, "kandang/latest"), (snap) => {
-        const val = snap.val();
-        if (val) renderTelemetry(val, true);
-      })
-    );
-
-    // Listen to control state
-    unsubscribers.push(
-      onValue(ref(db, "kandang/control"), (snap) => {
-        const val = snap.val();
-        if (val) {
-          controlState = {
-            mode: val.mode || "AUTO",
-            manual_exhaust: Boolean(val.manual_exhaust),
-            manual_intake: Boolean(val.manual_intake),
-            manual_lampu: Boolean(val.manual_lampu)
-          };
-          renderControlModeUI();
+      onValue(ref(db, ".info/connected"), (snap) => {
+        if (snap.val() === true) {
+          setConnectionStatus("connected", "Live Firebase RTDB");
+        } else {
+          setConnectionStatus("connecting", "Menghubungkan Firebase...");
         }
       })
     );
@@ -569,102 +545,43 @@ async function connectFirebase(cfg) {
       },
       { onlyOnce: true }
     );
+
+    // Listen to latest sensor reading
+    unsubscribers.push(
+      onValue(ref(db, "kandang/latest"), (snap) => {
+        const val = snap.val();
+        if (val) renderTelemetry(val, true);
+      })
+    );
+
+    // Listen to control state
+    unsubscribers.push(
+      onValue(ref(db, "kandang/control"), (snap) => {
+        const val = snap.val();
+        if (val) {
+          controlState = {
+            mode: val.mode || "AUTO",
+            manual_exhaust: Boolean(val.manual_exhaust),
+            manual_intake: Boolean(val.manual_intake),
+            manual_lampu: Boolean(val.manual_lampu)
+          };
+          renderControlModeUI();
+        }
+      })
+    );
   } catch (err) {
-    alert("Gagal menghubungkan ke Firebase: " + err.message);
-    startDemoLoop();
+    setConnectionStatus("error", "Koneksi Firebase Gagal");
+    console.error("Gagal menghubungkan ke Firebase:", err);
   }
 }
 
 async function pushControlState() {
   renderControlModeUI();
-  if (isLiveFirebase && db) {
-    try {
-      await set(ref(db, "kandang/control"), controlState);
-    } catch (err) {
-      console.error("Gagal update /kandang/control:", err);
-    }
-  } else {
-    // Immediate feedback in Demo mode
-    tickDemo(false);
-  }
-}
-
-// ======================= DEMO SIMULATOR LOOP =================================
-const DEMO_RANGES = {
-  normal: [25.2, 27.6, 56, 68, 4.5, 11.5],
-  dingin: [18.5, 21.0, 62, 76, 3.0, 9.5],
-  amonia: [24.8, 27.2, 62, 75, 24.0, 42.0],
-  heat: [31.2, 35.4, 65, 82, 6.0, 15.0],
-  bahaya: [32.8, 36.5, 72, 88, 28.0, 52.0]
-};
-const DEMO_CYCLE = ["normal", "normal", "dingin", "amonia", "heat", "bahaya"];
-const DEMO_ACTIONS = [
-  { label: "Dingin", exhaust: false, intake: false, lampu: true, emergency: false },
-  { label: "Normal", exhaust: false, intake: false, lampu: false, emergency: false },
-  { label: "Stres Amonia", exhaust: true, intake: true, lampu: false, emergency: false },
-  { label: "Heat Stress", exhaust: true, intake: true, lampu: false, emergency: false },
-  { label: "Bahaya", exhaust: true, intake: true, lampu: false, emergency: true }
-];
-
-let lastDemoSample = { temp: 26.4, hum: 61.2, nh3: 8.4 };
-
-function rand(min, max) {
-  return min + Math.random() * (max - min);
-}
-
-function tickDemo(generateNew = true) {
-  if (generateNew) {
-    const key = demoScenario === "auto" ? DEMO_CYCLE[Math.floor(demoStep / 3) % DEMO_CYCLE.length] : demoScenario;
-    const [t0, t1, h0, h1, a0, a1] = DEMO_RANGES[key];
-    lastDemoSample = { temp: rand(t0, t1), hum: rand(h0, h1), nh3: rand(a0, a1) };
-    demoStep++;
-  }
-
-  const { temp, hum, nh3 } = lastDemoSample;
-  const thi = computeThi(temp, hum);
-  const classId = predictStressId(temp, hum, nh3);
-  const ai = DEMO_ACTIONS[classId];
-
-  const isManual = controlState.mode === "MANUAL";
-  renderTelemetry(
-    {
-      suhu: temp,
-      kelembapan: hum,
-      amonia_ppm: nh3,
-      thi,
-      status_id: classId,
-      kondisi_lingkungan: ai.label,
-      emergency_alert: ai.emergency,
-      mode: controlState.mode,
-      exhaust: isManual ? controlState.manual_exhaust : ai.exhaust,
-      intake: isManual ? controlState.manual_intake : ai.intake,
-      lampu: isManual ? controlState.manual_lampu : ai.lampu,
-      mq135_ready: true,
-      timestamp: Date.now(),
-      device: "ESP32-S3-DEMO"
-    },
-    generateNew
-  );
-}
-
-function startDemoLoop() {
-  stopDemoLoop();
-  isLiveFirebase = false;
-  el.demoBanner.classList.remove("hidden");
-  el.connectionBadge.className =
-    "inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30";
-  el.connectionDot.className = "w-2 h-2 rounded-full bg-amber-400 animate-pulse";
-  el.connectionText.textContent = "Mode Simulasi Lokal";
-
-  historyLog = [];
-  for (let i = 0; i < 6; i++) tickDemo(true);
-  demoTimer = setInterval(() => tickDemo(true), 2500);
-}
-
-function stopDemoLoop() {
-  if (demoTimer) {
-    clearInterval(demoTimer);
-    demoTimer = null;
+  if (!db) return;
+  try {
+    await set(ref(db, "kandang/control"), controlState);
+  } catch (err) {
+    console.error("Gagal update /kandang/control:", err);
   }
 }
 
@@ -697,19 +614,6 @@ el.toggleLamp.addEventListener("change", () => {
   pushControlState();
 });
 
-document.querySelectorAll(".demo-btn").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    demoScenario = btn.dataset.scenario;
-    document.querySelectorAll(".demo-btn").forEach((b) => {
-      b.classList.remove("bg-emerald-600", "text-white");
-      if (b.dataset.scenario !== "bahaya") b.classList.add("bg-slate-800", "text-slate-200");
-    });
-    btn.classList.remove("bg-slate-800", "text-slate-200");
-    btn.classList.add("bg-emerald-600", "text-white");
-    tickDemo(true);
-  });
-});
-
 // Export CSV
 el.exportCsvBtn.addEventListener("click", () => {
   const header = "Waktu,Suhu_C,Kelembapan_pct,Amonia_ppm,THI,Kondisi_AI,Mode,Exhaust,Intake,Lampu\n";
@@ -728,7 +632,7 @@ el.exportCsvBtn.addEventListener("click", () => {
 
 // Settings Modal
 function openModal() {
-  const cfg = loadSavedConfig() || {};
+  const cfg = loadFirebaseConfig() || {};
   el.cfgDatabaseURL.value = cfg.databaseURL || "";
   el.cfgApiKey.value = cfg.apiKey || "";
   el.cfgProjectId.value = cfg.projectId || "";
@@ -763,10 +667,10 @@ el.saveSettingsBtn.addEventListener("click", () => {
   connectFirebase(cfg);
 });
 
-el.resetDemoBtn.addEventListener("click", () => {
+el.resetDefaultBtn.addEventListener("click", () => {
   localStorage.removeItem(STORAGE_KEY);
   closeModal();
-  startDemoLoop();
+  connectFirebase(loadFirebaseConfig());
 });
 
 // ======================= AUTH & BOOT =========================================
@@ -786,16 +690,10 @@ function showDashboard(username) {
   el.loginError.classList.add("hidden");
 
   renderControlModeUI();
-  const savedCfg = loadSavedConfig();
-  if (savedCfg && savedCfg.databaseURL) {
-    connectFirebase(savedCfg);
-  } else {
-    startDemoLoop();
-  }
+  connectFirebase(loadFirebaseConfig());
 }
 
 function showLoginScreen() {
-  stopDemoLoop();
   cleanupFirebaseListeners();
   localStorage.removeItem(AUTH_SESSION_KEY);
   localStorage.removeItem(AUTH_USER_KEY);

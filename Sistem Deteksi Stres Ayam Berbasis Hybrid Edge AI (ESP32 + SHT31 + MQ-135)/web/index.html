@@ -101,7 +101,7 @@
       <div class="flex flex-wrap items-center gap-2.5">
         <span id="connectionBadge" class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full text-xs font-semibold bg-amber-500/15 text-amber-300 border border-amber-500/30">
           <span id="connectionDot" class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-          <span id="connectionText">Mode Simulasi Lokal</span>
+          <span id="connectionText">Menghubungkan Firebase...</span>
         </span>
         <button id="openSettingsBtn" class="px-3.5 py-1.5 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 transition cursor-pointer">
           ⚙️ Pengaturan Firebase
@@ -114,21 +114,6 @@
         </button>
       </div>
     </header>
-
-    <!-- Demo Mode Bar -->
-    <section id="demoBanner" class="glass-card rounded-2xl px-5 py-3.5 border-amber-500/30 bg-amber-950/20 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-3">
-      <div class="text-xs sm:text-sm text-amber-200">
-        <span class="font-bold">Mode Demo Aktif:</span> Firebase belum dikonfigurasi. Kamu bisa langsung uji skenario TinyML di sini atau klik <b>Pengaturan Firebase</b> untuk koneksi Live ESP32-S3.
-      </div>
-      <div class="flex flex-wrap items-center gap-1.5">
-        <button data-scenario="auto" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-emerald-600 text-white cursor-pointer">Auto-Cycle</button>
-        <button data-scenario="normal" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Normal</button>
-        <button data-scenario="dingin" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Dingin</button>
-        <button data-scenario="amonia" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Stres Amonia</button>
-        <button data-scenario="heat" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-200 cursor-pointer">Heat Stress</button>
-        <button data-scenario="bahaya" class="demo-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-rose-900/70 hover:bg-rose-800 text-rose-100 cursor-pointer">Bahaya</button>
-      </div>
-    </section>
 
     <!-- Emergency Alert Banner -->
     <section id="emergencyBanner" class="hidden rounded-2xl px-5 py-4 bg-rose-600/20 border border-rose-500/60 emergency-glow flex items-center justify-between gap-4">
@@ -144,18 +129,18 @@
     <!-- Row 1: Kondisi Lingkungan AI + 3 Sensor KPIs -->
     <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
       <!-- Feature 4: Kondisi Lingkungan (AI) -->
-      <div id="statusCard" class="glass-card rounded-2xl p-5 flex flex-col justify-between border-emerald-500/30">
+      <div id="statusCard" class="glass-card rounded-2xl p-5 flex flex-col justify-between border-slate-700/60">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Kondisi Lingkungan (TinyML)</span>
-          <span id="statusEmoji" class="text-xl">✅</span>
+          <span id="statusEmoji" class="text-xl">⏳</span>
         </div>
         <div class="my-3">
-          <div id="statusLabel" class="text-2xl font-extrabold text-emerald-400">Normal</div>
-          <p id="statusDesc" class="text-xs text-slate-400 mt-1">Mikroklimat kandang dalam zona nyaman ayam.</p>
+          <div id="statusLabel" class="text-2xl font-extrabold text-slate-300">Menunggu Data</div>
+          <p id="statusDesc" class="text-xs text-slate-400 mt-1">Menunggu pembacaan sensor real-time dari ESP32-S3.</p>
         </div>
         <div class="flex items-center justify-between text-xs pt-3 border-t border-slate-800">
-          <span class="text-slate-400">Indeks THI: <b id="thiValue" class="text-slate-100">24.80</b></span>
-          <span id="lastUpdateText" class="text-slate-500">Baru saja</span>
+          <span class="text-slate-400">Indeks THI: <b id="thiValue" class="text-slate-100">--</b></span>
+          <span id="lastUpdateText" class="text-slate-500">--:--:--</span>
         </div>
       </div>
 
@@ -166,16 +151,16 @@
           <span class="text-xs px-2 py-0.5 rounded-md bg-rose-500/15 text-rose-300 font-medium">GPIO 8/9</span>
         </div>
         <div class="my-3 flex items-baseline gap-1.5">
-          <span id="tempValue" class="text-3xl font-extrabold text-white">26.4</span>
+          <span id="tempValue" class="text-3xl font-extrabold text-white">--</span>
           <span class="text-base font-semibold text-slate-400">°C</span>
         </div>
         <div class="space-y-1.5">
           <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
-            <div id="tempBar" class="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-rose-500 transition-all duration-500" style="width: 55%"></div>
+            <div id="tempBar" class="h-full rounded-full bg-gradient-to-r from-sky-400 via-emerald-400 to-rose-500 transition-all duration-500" style="width: 0%"></div>
           </div>
           <div class="flex justify-between text-[11px] text-slate-500">
             <span>15°C (Dingin)</span>
-            <span id="tempTag" class="text-emerald-400 font-semibold">Ideal</span>
+            <span id="tempTag" class="text-slate-400 font-semibold">--</span>
             <span>40°C (Panas)</span>
           </div>
         </div>
@@ -188,16 +173,16 @@
           <span class="text-xs px-2 py-0.5 rounded-md bg-sky-500/15 text-sky-300 font-medium">I2C 0x44</span>
         </div>
         <div class="my-3 flex items-baseline gap-1.5">
-          <span id="humValue" class="text-3xl font-extrabold text-white">61.2</span>
+          <span id="humValue" class="text-3xl font-extrabold text-white">--</span>
           <span class="text-base font-semibold text-slate-400">% RH</span>
         </div>
         <div class="space-y-1.5">
           <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
-            <div id="humBar" class="h-full rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-500" style="width: 61%"></div>
+            <div id="humBar" class="h-full rounded-full bg-gradient-to-r from-cyan-400 to-blue-500 transition-all duration-500" style="width: 0%"></div>
           </div>
           <div class="flex justify-between text-[11px] text-slate-500">
             <span>0%</span>
-            <span id="humTag" class="text-sky-400 font-semibold">Optimal (50-70%)</span>
+            <span id="humTag" class="text-slate-400 font-semibold">--</span>
             <span>100%</span>
           </div>
         </div>
@@ -207,19 +192,19 @@
       <div class="glass-card rounded-2xl p-5 flex flex-col justify-between">
         <div class="flex items-center justify-between">
           <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Gas Amoniak (MQ-135)</span>
-          <span id="mqStatusBadge" class="text-xs px-2 py-0.5 rounded-md bg-emerald-500/15 text-emerald-300 font-medium whitespace-nowrap">Ready • GPIO 4</span>
+          <span id="mqStatusBadge" class="text-xs px-2 py-0.5 rounded-md bg-slate-700/60 text-slate-300 font-medium whitespace-nowrap">GPIO 4</span>
         </div>
         <div class="my-3 flex items-baseline gap-1.5">
-          <span id="nh3Value" class="text-3xl font-extrabold text-white">8.4</span>
+          <span id="nh3Value" class="text-3xl font-extrabold text-white">--</span>
           <span class="text-base font-semibold text-slate-400">ppm</span>
         </div>
         <div class="space-y-1.5">
           <div class="w-full h-2 rounded-full bg-slate-800 overflow-hidden">
-            <div id="nh3Bar" class="h-full rounded-full bg-gradient-to-r from-emerald-400 via-amber-400 to-rose-500 transition-all duration-500" style="width: 14%"></div>
+            <div id="nh3Bar" class="h-full rounded-full bg-gradient-to-r from-emerald-400 via-amber-400 to-rose-500 transition-all duration-500" style="width: 0%"></div>
           </div>
           <div class="flex justify-between text-[11px] text-slate-500">
             <span>0 ppm</span>
-            <span id="nh3Tag" class="text-emerald-400 font-semibold">Aman (&lt;20 ppm)</span>
+            <span id="nh3Tag" class="text-slate-400 font-semibold">--</span>
             <span>60+ ppm</span>
           </div>
         </div>
@@ -335,7 +320,7 @@
           <h2 class="text-base font-bold text-white">Log Pembacaan Terbaru</h2>
           <p class="text-xs text-slate-400">Riwayat telemetri sensor &amp; keputusan aktuator</p>
         </div>
-        <span id="deviceInfoBadge" class="text-xs text-slate-400">Device: ESP32-S3-DEMO</span>
+        <span id="deviceInfoBadge" class="text-xs text-slate-400">Device: Menunggu ESP32-S3...</span>
       </div>
       <div class="overflow-x-auto">
         <table class="w-full text-left text-xs sm:text-sm">
@@ -409,8 +394,8 @@
       </div>
 
       <div class="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-800">
-        <button id="resetDemoBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-amber-300 cursor-pointer">
-          Kembali ke Mode Demo
+        <button id="resetDefaultBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 cursor-pointer">
+          Reset ke Config Default
         </button>
         <div class="flex gap-2">
           <button id="cancelSettingsBtn" class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-slate-800 hover:bg-slate-700 text-slate-300 cursor-pointer">
